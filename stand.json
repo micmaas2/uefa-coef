@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:03:48+00:00",
+ "generated_at": "2026-12-08T18:06:18+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-08",
@@ -171,7 +171,7 @@
     "date": "2026-12-08",
     "competition": "UCL",
     "status": "live",
-    "match": "Viking FK 1-0 Feyenoord Rotterdam",
+    "match": "Viking FK 2-0 Feyenoord Rotterdam",
     "club": "Feyenoord Rotterdam",
     "delta": 0.0
    }
@@ -265,8 +265,8 @@
    "time": "18:45",
    "competition": "UCL",
    "status": "live",
-   "clock": "18'",
-   "match": "Viking FK 1-0 Feyenoord Rotterdam",
+   "clock": "21'",
+   "match": "Viking FK 2-0 Feyenoord Rotterdam",
    "club": "Feyenoord Rotterdam",
    "delta": 0.0
   }
@@ -286,15 +286,15 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "18'",
-   "match": "Viking FK 1-0 Feyenoord Rotterdam",
+   "clock": "21'",
+   "match": "Viking FK 2-0 Feyenoord Rotterdam",
    "assocs": [
     "NED"
    ]
   },
   {
    "competition": "UCL",
-   "clock": "19'",
+   "clock": "21'",
    "match": "Villarreal 2-0 Sabah FK",
    "assocs": [
     "ESP"

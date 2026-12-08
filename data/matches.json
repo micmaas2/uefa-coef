@@ -2359,10 +2359,10 @@
   "stage": "LP",
   "home": "Viking FK",
   "away": "Feyenoord Rotterdam",
-  "home_goals": 1,
+  "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "18'",
+  "clock": "21'",
   "decided_on_penalties": false
  },
  {
@@ -2390,7 +2390,7 @@
   "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "19'",
+  "clock": "21'",
   "decided_on_penalties": false
  },
  {
