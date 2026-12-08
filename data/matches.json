@@ -2278,7 +2278,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "2'",
+  "clock": "4'",
   "decided_on_penalties": false
  },
  {
@@ -2292,7 +2292,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "1'",
+  "clock": "2'",
   "decided_on_penalties": false
  },
  {
@@ -2306,7 +2306,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "1'",
+  "clock": "4'",
   "decided_on_penalties": false
  },
  {
@@ -2319,8 +2319,8 @@
   "away": "Club Brugge",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {
@@ -2333,8 +2333,8 @@
   "away": "Sporting CP",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "2'",
   "decided_on_penalties": false
  },
  {
@@ -2348,7 +2348,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "1'",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {
@@ -2375,8 +2375,8 @@
   "away": "RB Leipzig",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "2'",
   "decided_on_penalties": false
  },
  {
