@@ -2278,7 +2278,7 @@
   "home_goals": 2,
   "away_goals": 3,
   "status": "live",
-  "clock": "53'",
+  "clock": "55'",
   "decided_on_penalties": false
  },
  {
@@ -2292,7 +2292,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "54'",
+  "clock": "56'",
   "decided_on_penalties": false
  },
  {
@@ -2306,7 +2306,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "54'",
+  "clock": "56'",
   "decided_on_penalties": false
  },
  {
@@ -2320,7 +2320,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "53'",
+  "clock": "56'",
   "decided_on_penalties": false
  },
  {
@@ -2334,7 +2334,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "50'",
+  "clock": "52'",
   "decided_on_penalties": false
  },
  {
@@ -2346,9 +2346,9 @@
   "home": "AEK Athens",
   "away": "Galatasaray",
   "home_goals": 1,
-  "away_goals": 1,
+  "away_goals": 2,
   "status": "live",
-  "clock": "48'",
+  "clock": "51'",
   "decided_on_penalties": false
  },
  {
@@ -2376,7 +2376,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "53'",
+  "clock": "55'",
   "decided_on_penalties": false
  },
  {
