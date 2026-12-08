@@ -2360,9 +2360,9 @@
   "home": "Viking FK",
   "away": "Feyenoord Rotterdam",
   "home_goals": 3,
-  "away_goals": 1,
+  "away_goals": 2,
   "status": "live",
-  "clock": "87'",
+  "clock": "89'",
   "decided_on_penalties": false
  },
  {
@@ -2390,7 +2390,7 @@
   "home_goals": 3,
   "away_goals": 2,
   "status": "live",
-  "clock": "86'",
+  "clock": "89'",
   "decided_on_penalties": false
  },
  {
