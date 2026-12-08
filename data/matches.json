@@ -2278,7 +2278,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "33'",
+  "clock": "36'",
   "decided_on_penalties": false
  },
  {
@@ -2289,10 +2289,10 @@
   "stage": "LP",
   "home": "Barcelona",
   "away": "Manchester City",
-  "home_goals": 0,
+  "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "33'",
+  "clock": "35'",
   "decided_on_penalties": false
  },
  {
@@ -2306,7 +2306,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "33'",
+  "clock": "36'",
   "decided_on_penalties": false
  },
  {
@@ -2320,7 +2320,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "33'",
+  "clock": "35'",
   "decided_on_penalties": false
  },
  {
@@ -2334,7 +2334,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "33'",
+  "clock": "35'",
   "decided_on_penalties": false
  },
  {
@@ -2348,7 +2348,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "34'",
+  "clock": "36'",
   "decided_on_penalties": false
  },
  {
@@ -2373,10 +2373,10 @@
   "stage": "LP",
   "home": "Manchester United",
   "away": "RB Leipzig",
-  "home_goals": 0,
+  "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "32'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
