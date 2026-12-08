@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:51:10+00:00",
+ "generated_at": "2026-12-08T20:53:37+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-08",
@@ -322,7 +322,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "45'+4'",
+   "clock": "HT",
    "match": "AS Roma 0-0 Sporting CP",
    "assocs": [
     "ITA",
@@ -331,7 +331,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "45'+5'",
+   "clock": "HT",
    "match": "AEK Athens 1-1 Galatasaray",
    "assocs": [
     "GRE",
