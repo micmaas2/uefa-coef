@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:04:17+00:00",
+ "generated_at": "2026-12-08T20:06:46+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-08",
@@ -286,8 +286,8 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "4'",
-   "match": "Bayern Munich 0-0 Slavia Prague",
+   "clock": "7'",
+   "match": "Bayern Munich 1-0 Slavia Prague",
    "assocs": [
     "CZE",
     "GER"
@@ -295,7 +295,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "2'",
+   "clock": "6'",
    "match": "Barcelona 0-0 Manchester City",
    "assocs": [
     "ENG",
@@ -304,7 +304,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "4'",
+   "clock": "6'",
    "match": "Aston Villa 0-0 Paris Saint-Germain",
    "assocs": [
     "ENG",
@@ -313,7 +313,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "3'",
+   "clock": "5'",
    "match": "Napoli 0-0 Club Brugge",
    "assocs": [
     "BEL",
@@ -322,7 +322,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "2'",
+   "clock": "5'",
    "match": "AS Roma 0-0 Sporting CP",
    "assocs": [
     "ITA",
@@ -331,7 +331,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "3'",
+   "clock": "6'",
    "match": "AEK Athens 0-0 Galatasaray",
    "assocs": [
     "GRE",
@@ -340,7 +340,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "2'",
+   "clock": "4'",
    "match": "Manchester United 0-0 RB Leipzig",
    "assocs": [
     "ENG",
@@ -403,9 +403,9 @@
    "clubs": 7,
    "season": 9.57,
    "total": 86.258,
-   "projected": 86.544,
-   "live_delta": 0.285,
-   "week_delta": 0.285,
+   "projected": 86.687,
+   "live_delta": 0.428,
+   "week_delta": 0.428,
    "played_week": true,
    "rank": 4,
    "rank_confirmed": 4,
@@ -515,9 +515,9 @@
    "clubs": 5,
    "season": 5.3,
    "total": 47.125,
-   "projected": 47.325,
-   "live_delta": 0.2,
-   "week_delta": 0.2,
+   "projected": 47.125,
+   "live_delta": 0.0,
+   "week_delta": 0.0,
    "played_week": true,
    "rank": 11,
    "rank_confirmed": 11,
