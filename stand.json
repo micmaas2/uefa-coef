@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:38:48+00:00",
+ "generated_at": "2026-12-08T21:41:14+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-08",
@@ -18,7 +18,7 @@
   "week_start_total": 57.395,
   "live_delta": 0.0,
   "week_delta": 0.0,
-  "gap_up": 8.055,
+  "gap_up": 7.855,
   "gap_up_to": "België",
   "gap_down": 2.32,
   "gap_down_to": "Turkije",
@@ -200,9 +200,9 @@
    "clubs": 5,
    "season": 9.6,
    "total": 65.25,
-   "projected": 65.45,
-   "live_delta": 0.2,
-   "week_delta": 0.2,
+   "projected": 65.25,
+   "live_delta": 0.0,
+   "week_delta": 0.0,
    "played_week": true,
    "rank": 7,
    "rank_confirmed": 7,
@@ -286,7 +286,7 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "80'",
+   "clock": "83'",
    "match": "Bayern Munich 3-5 Slavia Prague",
    "assocs": [
     "CZE",
@@ -295,7 +295,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "81'",
+   "clock": "83'",
    "match": "Barcelona 2-1 Manchester City",
    "assocs": [
     "ENG",
@@ -304,7 +304,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "82'",
+   "clock": "85'",
    "match": "Aston Villa 1-0 Paris Saint-Germain",
    "assocs": [
     "ENG",
@@ -313,8 +313,8 @@
   },
   {
    "competition": "UCL",
-   "clock": "80'",
-   "match": "Napoli 1-1 Club Brugge",
+   "clock": "83'",
+   "match": "Napoli 2-1 Club Brugge",
    "assocs": [
     "BEL",
     "ITA"
@@ -322,7 +322,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "77'",
+   "clock": "80'",
    "match": "AS Roma 0-0 Sporting CP",
    "assocs": [
     "ITA",
@@ -331,7 +331,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "76'",
+   "clock": "79'",
    "match": "AEK Athens 2-3 Galatasaray",
    "assocs": [
     "GRE",
@@ -340,7 +340,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "80'",
+   "clock": "83'",
    "match": "Manchester United 1-1 RB Leipzig",
    "assocs": [
     "ENG",
@@ -371,9 +371,9 @@
    "clubs": 7,
    "season": 9.214,
    "total": 93.446,
-   "projected": 93.731,
-   "live_delta": 0.285,
-   "week_delta": 0.285,
+   "projected": 93.874,
+   "live_delta": 0.428,
+   "week_delta": 0.428,
    "played_week": true,
    "rank": 2,
    "rank_confirmed": 2,
@@ -451,9 +451,9 @@
    "clubs": 5,
    "season": 9.6,
    "total": 65.25,
-   "projected": 65.45,
-   "live_delta": 0.2,
-   "week_delta": 0.2,
+   "projected": 65.25,
+   "live_delta": 0.0,
+   "week_delta": 0.0,
    "played_week": true,
    "rank": 7,
    "rank_confirmed": 7,
