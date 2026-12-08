@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T22:00:53+00:00",
+ "generated_at": "2026-12-08T22:03:23+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-08",
  "week": "7 dec – 13 dec",
- "live": true,
+ "live": false,
  "focus": {
   "assoc": "NED",
   "rank": 8,
@@ -230,10 +230,10 @@
    "assoc": "TUR",
    "name": "Turkije",
    "clubs": 5,
-   "season": 9.5,
-   "total": 54.675,
+   "season": 9.7,
+   "total": 54.875,
    "projected": 54.875,
-   "live_delta": 0.2,
+   "live_delta": 0.0,
    "week_delta": 0.2,
    "played_week": true,
    "rank": 9,
@@ -246,10 +246,10 @@
    "assoc": "GRE",
    "name": "Griekenland",
    "clubs": 5,
-   "season": 7.2,
-   "total": 47.612,
+   "season": 7.4,
+   "total": 47.812,
    "projected": 47.812,
-   "live_delta": 0.2,
+   "live_delta": 0.0,
    "week_delta": 0.2,
    "played_week": true,
    "rank": 10,
@@ -283,17 +283,7 @@
    "delta": 0.0
   }
  ],
- "live_matches": [
-  {
-   "competition": "UCL",
-   "clock": "90'+8'",
-   "match": "AEK Athens 3-3 Galatasaray",
-   "assocs": [
-    "GRE",
-    "TUR"
-   ]
-  }
- ],
+ "live_matches": [],
  "ranking": [
   {
    "assoc": "ENG",
@@ -427,10 +417,10 @@
    "assoc": "TUR",
    "name": "Turkije",
    "clubs": 5,
-   "season": 9.5,
-   "total": 54.675,
+   "season": 9.7,
+   "total": 54.875,
    "projected": 54.875,
-   "live_delta": 0.2,
+   "live_delta": 0.0,
    "week_delta": 0.2,
    "played_week": true,
    "rank": 9,
@@ -443,10 +433,10 @@
    "assoc": "GRE",
    "name": "Griekenland",
    "clubs": 5,
-   "season": 7.2,
-   "total": 47.612,
+   "season": 7.4,
+   "total": 47.812,
    "projected": 47.812,
-   "live_delta": 0.2,
+   "live_delta": 0.0,
    "week_delta": 0.2,
    "played_week": true,
    "rank": 10,
