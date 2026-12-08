@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:51:06+00:00",
+ "generated_at": "2026-12-08T21:53:33+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-08",
@@ -286,34 +286,7 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "90'+2'",
-   "match": "Bayern Munich 3-5 Slavia Prague",
-   "assocs": [
-    "CZE",
-    "GER"
-   ]
-  },
-  {
-   "competition": "UCL",
-   "clock": "90'+4'",
-   "match": "Barcelona 2-1 Manchester City",
-   "assocs": [
-    "ENG",
-    "ESP"
-   ]
-  },
-  {
-   "competition": "UCL",
-   "clock": "90'+4'",
-   "match": "Aston Villa 1-1 Paris Saint-Germain",
-   "assocs": [
-    "ENG",
-    "FRA"
-   ]
-  },
-  {
-   "competition": "UCL",
-   "clock": "90'+3'",
+   "clock": "90'+6'",
    "match": "Napoli 2-1 Club Brugge",
    "assocs": [
     "BEL",
@@ -322,7 +295,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "90'+1'",
+   "clock": "90'+3'",
    "match": "AS Roma 0-0 Sporting CP",
    "assocs": [
     "ITA",
@@ -331,20 +304,11 @@
   },
   {
    "competition": "UCL",
-   "clock": "88'",
+   "clock": "90'",
    "match": "AEK Athens 2-3 Galatasaray",
    "assocs": [
     "GRE",
     "TUR"
-   ]
-  },
-  {
-   "competition": "UCL",
-   "clock": "90'+3'",
-   "match": "Manchester United 1-1 RB Leipzig",
-   "assocs": [
-    "ENG",
-    "GER"
    ]
   }
  ],
@@ -353,10 +317,10 @@
    "assoc": "ENG",
    "name": "Engeland",
    "clubs": 9,
-   "season": 10.499,
-   "total": 109.018,
+   "season": 10.722,
+   "total": 109.241,
    "projected": 109.241,
-   "live_delta": 0.222,
+   "live_delta": 0.0,
    "week_delta": 0.222,
    "played_week": true,
    "rank": 1,
@@ -385,10 +349,10 @@
    "assoc": "ESP",
    "name": "Spanje",
    "clubs": 8,
-   "season": 9.375,
-   "total": 87.993,
+   "season": 9.625,
+   "total": 88.243,
    "projected": 88.243,
-   "live_delta": 0.25,
+   "live_delta": 0.0,
    "week_delta": 0.5,
    "played_week": true,
    "rank": 3,
@@ -401,10 +365,10 @@
    "assoc": "GER",
    "name": "Duitsland",
    "clubs": 7,
-   "season": 9.57,
-   "total": 86.258,
+   "season": 9.713,
+   "total": 86.401,
    "projected": 86.401,
-   "live_delta": 0.142,
+   "live_delta": 0.0,
    "week_delta": 0.142,
    "played_week": true,
    "rank": 4,
@@ -417,10 +381,10 @@
    "assoc": "FRA",
    "name": "Frankrijk",
    "clubs": 7,
-   "season": 8.356,
-   "total": 73.438,
+   "season": 8.499,
+   "total": 73.581,
    "projected": 73.581,
-   "live_delta": 0.142,
+   "live_delta": 0.0,
    "week_delta": 0.142,
    "played_week": true,
    "rank": 5,
@@ -513,10 +477,10 @@
    "assoc": "CZE",
    "name": "Tsjechië",
    "clubs": 5,
-   "season": 5.3,
-   "total": 47.125,
+   "season": 5.7,
+   "total": 47.525,
    "projected": 47.525,
-   "live_delta": 0.4,
+   "live_delta": 0.0,
    "week_delta": 0.4,
    "played_week": true,
    "rank": 11,

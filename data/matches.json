@@ -2277,8 +2277,8 @@
   "away": "Slavia Prague",
   "home_goals": 3,
   "away_goals": 5,
-  "status": "live",
-  "clock": "90'+2'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2291,8 +2291,8 @@
   "away": "Manchester City",
   "home_goals": 2,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2305,8 +2305,8 @@
   "away": "Paris Saint-Germain",
   "home_goals": 1,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2320,7 +2320,7 @@
   "home_goals": 2,
   "away_goals": 1,
   "status": "live",
-  "clock": "90'+3'",
+  "clock": "90'+6'",
   "decided_on_penalties": false
  },
  {
@@ -2334,7 +2334,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "90'+1'",
+  "clock": "90'+3'",
   "decided_on_penalties": false
  },
  {
@@ -2348,7 +2348,7 @@
   "home_goals": 2,
   "away_goals": 3,
   "status": "live",
-  "clock": "88'",
+  "clock": "90'",
   "decided_on_penalties": false
  },
  {
@@ -2375,8 +2375,8 @@
   "away": "RB Leipzig",
   "home_goals": 1,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+3'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
