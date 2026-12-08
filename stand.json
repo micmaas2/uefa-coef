@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:19:14+00:00",
+ "generated_at": "2026-12-08T20:21:42+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-08",
@@ -286,8 +286,8 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "19'",
-   "match": "Bayern Munich 1-0 Slavia Prague",
+   "clock": "21'",
+   "match": "Bayern Munich 1-1 Slavia Prague",
    "assocs": [
     "CZE",
     "GER"
@@ -295,7 +295,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "18'",
+   "clock": "20'",
    "match": "Barcelona 0-0 Manchester City",
    "assocs": [
     "ENG",
@@ -304,7 +304,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "19'",
+   "clock": "21'",
    "match": "Aston Villa 0-0 Paris Saint-Germain",
    "assocs": [
     "ENG",
@@ -313,7 +313,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "18'",
+   "clock": "20'",
    "match": "Napoli 1-0 Club Brugge",
    "assocs": [
     "BEL",
@@ -322,7 +322,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "17'",
+   "clock": "20'",
    "match": "AS Roma 0-0 Sporting CP",
    "assocs": [
     "ITA",
@@ -331,7 +331,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "18'",
+   "clock": "21'",
    "match": "AEK Athens 0-0 Galatasaray",
    "assocs": [
     "GRE",
@@ -340,7 +340,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "17'",
+   "clock": "19'",
    "match": "Manchester United 0-0 RB Leipzig",
    "assocs": [
     "ENG",
@@ -403,9 +403,9 @@
    "clubs": 7,
    "season": 9.57,
    "total": 86.258,
-   "projected": 86.687,
-   "live_delta": 0.428,
-   "week_delta": 0.428,
+   "projected": 86.544,
+   "live_delta": 0.285,
+   "week_delta": 0.285,
    "played_week": true,
    "rank": 4,
    "rank_confirmed": 4,
@@ -515,9 +515,9 @@
    "clubs": 5,
    "season": 5.3,
    "total": 47.125,
-   "projected": 47.125,
-   "live_delta": 0.0,
-   "week_delta": 0.0,
+   "projected": 47.325,
+   "live_delta": 0.2,
+   "week_delta": 0.2,
    "played_week": true,
    "rank": 11,
    "rank_confirmed": 11,
