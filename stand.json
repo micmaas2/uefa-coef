@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T19:39:40+00:00",
+ "generated_at": "2026-12-08T19:42:14+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-08",
  "week": "7 dec – 13 dec",
- "live": true,
+ "live": false,
  "focus": {
   "assoc": "NED",
   "rank": 8,
@@ -170,7 +170,7 @@
    {
     "date": "2026-12-08",
     "competition": "UCL",
-    "status": "live",
+    "status": "final",
     "match": "Viking FK 3-2 Feyenoord Rotterdam",
     "club": "Feyenoord Rotterdam",
     "delta": 0.0
@@ -264,8 +264,8 @@
    "date": "2026-12-08",
    "time": "18:45",
    "competition": "UCL",
-   "status": "live",
-   "clock": "90'+6'",
+   "status": "final",
+   "clock": "FT",
    "match": "Viking FK 3-2 Feyenoord Rotterdam",
    "club": "Feyenoord Rotterdam",
    "delta": 0.0
@@ -283,24 +283,7 @@
    "delta": 0.0
   }
  ],
- "live_matches": [
-  {
-   "competition": "UCL",
-   "clock": "90'+6'",
-   "match": "Viking FK 3-2 Feyenoord Rotterdam",
-   "assocs": [
-    "NED"
-   ]
-  },
-  {
-   "competition": "UCL",
-   "clock": "90'+6'",
-   "match": "Villarreal 4-2 Sabah FK",
-   "assocs": [
-    "ESP"
-   ]
-  }
- ],
+ "live_matches": [],
  "ranking": [
   {
    "assoc": "ENG",
@@ -338,10 +321,10 @@
    "assoc": "ESP",
    "name": "Spanje",
    "clubs": 8,
-   "season": 9.125,
-   "total": 87.743,
+   "season": 9.375,
+   "total": 87.993,
    "projected": 87.993,
-   "live_delta": 0.25,
+   "live_delta": 0.0,
    "week_delta": 0.25,
    "played_week": true,
    "rank": 3,

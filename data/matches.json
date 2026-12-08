@@ -2361,8 +2361,8 @@
   "away": "Feyenoord Rotterdam",
   "home_goals": 3,
   "away_goals": 2,
-  "status": "live",
-  "clock": "90'+6'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2389,8 +2389,8 @@
   "away": "Sabah FK",
   "home_goals": 4,
   "away_goals": 2,
-  "status": "live",
-  "clock": "90'+6'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
