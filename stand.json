@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:43:49+00:00",
+ "generated_at": "2026-12-08T20:46:14+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-08",
@@ -286,7 +286,7 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "44'",
+   "clock": "45'+1'",
    "match": "Bayern Munich 1-2 Slavia Prague",
    "assocs": [
     "CZE",
@@ -295,7 +295,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "43'",
+   "clock": "45'",
    "match": "Barcelona 1-0 Manchester City",
    "assocs": [
     "ENG",
@@ -304,7 +304,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "43'",
+   "clock": "HT",
    "match": "Aston Villa 1-0 Paris Saint-Germain",
    "assocs": [
     "ENG",
@@ -313,7 +313,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "43'",
+   "clock": "45'",
    "match": "Napoli 1-1 Club Brugge",
    "assocs": [
     "BEL",
@@ -322,7 +322,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "42'",
+   "clock": "45'",
    "match": "AS Roma 0-0 Sporting CP",
    "assocs": [
     "ITA",
@@ -331,7 +331,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "43'",
+   "clock": "45'",
    "match": "AEK Athens 1-1 Galatasaray",
    "assocs": [
     "GRE",
@@ -340,7 +340,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "42'",
+   "clock": "43'",
    "match": "Manchester United 1-0 RB Leipzig",
    "assocs": [
     "ENG",
