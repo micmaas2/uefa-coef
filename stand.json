@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:28:25+00:00",
+ "generated_at": "2026-12-08T21:31:12+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-08",
@@ -20,7 +20,7 @@
   "week_delta": 0.0,
   "gap_up": 8.055,
   "gap_up_to": "België",
-  "gap_down": 2.32,
+  "gap_down": 2.52,
   "gap_down_to": "Turkije",
   "log": [
    {
@@ -232,9 +232,9 @@
    "clubs": 5,
    "season": 9.5,
    "total": 54.675,
-   "projected": 55.075,
-   "live_delta": 0.4,
-   "week_delta": 0.4,
+   "projected": 54.875,
+   "live_delta": 0.2,
+   "week_delta": 0.2,
    "played_week": true,
    "rank": 9,
    "rank_confirmed": 9,
@@ -248,9 +248,9 @@
    "clubs": 5,
    "season": 7.2,
    "total": 47.612,
-   "projected": 47.612,
-   "live_delta": 0.0,
-   "week_delta": 0.0,
+   "projected": 47.812,
+   "live_delta": 0.2,
+   "week_delta": 0.2,
    "played_week": true,
    "rank": 10,
    "rank_confirmed": 10,
@@ -286,7 +286,7 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "70'",
+   "clock": "73'",
    "match": "Bayern Munich 2-4 Slavia Prague",
    "assocs": [
     "CZE",
@@ -295,8 +295,8 @@
   },
   {
    "competition": "UCL",
-   "clock": "70'",
-   "match": "Barcelona 1-0 Manchester City",
+   "clock": "74'",
+   "match": "Barcelona 1-1 Manchester City",
    "assocs": [
     "ENG",
     "ESP"
@@ -304,7 +304,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "72'",
+   "clock": "74'",
    "match": "Aston Villa 1-0 Paris Saint-Germain",
    "assocs": [
     "ENG",
@@ -313,7 +313,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "71'",
+   "clock": "73'",
    "match": "Napoli 1-1 Club Brugge",
    "assocs": [
     "BEL",
@@ -322,7 +322,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "67'",
+   "clock": "70'",
    "match": "AS Roma 0-0 Sporting CP",
    "assocs": [
     "ITA",
@@ -331,8 +331,8 @@
   },
   {
    "competition": "UCL",
-   "clock": "66'",
-   "match": "AEK Athens 1-2 Galatasaray",
+   "clock": "69'",
+   "match": "AEK Athens 2-2 Galatasaray",
    "assocs": [
     "GRE",
     "TUR"
@@ -340,7 +340,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "71'",
+   "clock": "73'",
    "match": "Manchester United 1-1 RB Leipzig",
    "assocs": [
     "ENG",
@@ -355,9 +355,9 @@
    "clubs": 9,
    "season": 10.499,
    "total": 109.018,
-   "projected": 109.352,
-   "live_delta": 0.333,
-   "week_delta": 0.333,
+   "projected": 109.463,
+   "live_delta": 0.444,
+   "week_delta": 0.444,
    "played_week": true,
    "rank": 1,
    "rank_confirmed": 1,
@@ -387,9 +387,9 @@
    "clubs": 8,
    "season": 9.375,
    "total": 87.993,
-   "projected": 88.243,
-   "live_delta": 0.25,
-   "week_delta": 0.5,
+   "projected": 88.118,
+   "live_delta": 0.125,
+   "week_delta": 0.375,
    "played_week": true,
    "rank": 3,
    "rank_confirmed": 3,
@@ -483,9 +483,9 @@
    "clubs": 5,
    "season": 9.5,
    "total": 54.675,
-   "projected": 55.075,
-   "live_delta": 0.4,
-   "week_delta": 0.4,
+   "projected": 54.875,
+   "live_delta": 0.2,
+   "week_delta": 0.2,
    "played_week": true,
    "rank": 9,
    "rank_confirmed": 9,
@@ -499,9 +499,9 @@
    "clubs": 5,
    "season": 7.2,
    "total": 47.612,
-   "projected": 47.612,
-   "live_delta": 0.0,
-   "week_delta": 0.0,
+   "projected": 47.812,
+   "live_delta": 0.2,
+   "week_delta": 0.2,
    "played_week": true,
    "rank": 10,
    "rank_confirmed": 10,
