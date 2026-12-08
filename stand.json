@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:38:58+00:00",
+ "generated_at": "2026-12-08T20:41:25+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-08",
@@ -286,8 +286,8 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "39'",
-   "match": "Bayern Munich 1-1 Slavia Prague",
+   "clock": "41'",
+   "match": "Bayern Munich 1-2 Slavia Prague",
    "assocs": [
     "CZE",
     "GER"
@@ -295,7 +295,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "38'",
+   "clock": "40'",
    "match": "Barcelona 1-0 Manchester City",
    "assocs": [
     "ENG",
@@ -304,7 +304,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "38'",
+   "clock": "41'",
    "match": "Aston Villa 1-0 Paris Saint-Germain",
    "assocs": [
     "ENG",
@@ -313,7 +313,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "37'",
+   "clock": "40'",
    "match": "Napoli 1-1 Club Brugge",
    "assocs": [
     "BEL",
@@ -322,7 +322,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "37'",
+   "clock": "40'",
    "match": "AS Roma 0-0 Sporting CP",
    "assocs": [
     "ITA",
@@ -331,7 +331,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "38'",
+   "clock": "41'",
    "match": "AEK Athens 1-0 Galatasaray",
    "assocs": [
     "GRE",
@@ -340,7 +340,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "37'",
+   "clock": "39'",
    "match": "Manchester United 1-0 RB Leipzig",
    "assocs": [
     "ENG",
@@ -403,13 +403,13 @@
    "clubs": 7,
    "season": 9.57,
    "total": 86.258,
-   "projected": 86.401,
-   "live_delta": 0.142,
-   "week_delta": 0.142,
+   "projected": 86.258,
+   "live_delta": 0.0,
+   "week_delta": 0.0,
    "played_week": true,
    "rank": 4,
    "rank_confirmed": 4,
-   "week_start_total": 86.259,
+   "week_start_total": 86.258,
    "rank_week_start": 4,
    "rank_change": 0
   },
@@ -515,9 +515,9 @@
    "clubs": 5,
    "season": 5.3,
    "total": 47.125,
-   "projected": 47.325,
-   "live_delta": 0.2,
-   "week_delta": 0.2,
+   "projected": 47.525,
+   "live_delta": 0.4,
+   "week_delta": 0.4,
    "played_week": true,
    "rank": 11,
    "rank_confirmed": 11,
