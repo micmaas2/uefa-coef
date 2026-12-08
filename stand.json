@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:36:27+00:00",
+ "generated_at": "2026-12-08T20:38:58+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-08",
@@ -18,7 +18,7 @@
   "week_start_total": 57.395,
   "live_delta": 0.0,
   "week_delta": 0.0,
-  "gap_up": 7.855,
+  "gap_up": 8.055,
   "gap_up_to": "België",
   "gap_down": 2.72,
   "gap_down_to": "Turkije",
@@ -200,9 +200,9 @@
    "clubs": 5,
    "season": 9.6,
    "total": 65.25,
-   "projected": 65.25,
-   "live_delta": 0.0,
-   "week_delta": 0.0,
+   "projected": 65.45,
+   "live_delta": 0.2,
+   "week_delta": 0.2,
    "played_week": true,
    "rank": 7,
    "rank_confirmed": 7,
@@ -286,7 +286,7 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "36'",
+   "clock": "39'",
    "match": "Bayern Munich 1-1 Slavia Prague",
    "assocs": [
     "CZE",
@@ -295,7 +295,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "35'",
+   "clock": "38'",
    "match": "Barcelona 1-0 Manchester City",
    "assocs": [
     "ENG",
@@ -304,8 +304,8 @@
   },
   {
    "competition": "UCL",
-   "clock": "36'",
-   "match": "Aston Villa 0-0 Paris Saint-Germain",
+   "clock": "38'",
+   "match": "Aston Villa 1-0 Paris Saint-Germain",
    "assocs": [
     "ENG",
     "FRA"
@@ -313,8 +313,8 @@
   },
   {
    "competition": "UCL",
-   "clock": "35'",
-   "match": "Napoli 1-0 Club Brugge",
+   "clock": "37'",
+   "match": "Napoli 1-1 Club Brugge",
    "assocs": [
     "BEL",
     "ITA"
@@ -322,7 +322,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "35'",
+   "clock": "37'",
    "match": "AS Roma 0-0 Sporting CP",
    "assocs": [
     "ITA",
@@ -331,7 +331,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "36'",
+   "clock": "38'",
    "match": "AEK Athens 1-0 Galatasaray",
    "assocs": [
     "GRE",
@@ -340,7 +340,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "34'",
+   "clock": "37'",
    "match": "Manchester United 1-0 RB Leipzig",
    "assocs": [
     "ENG",
@@ -355,9 +355,9 @@
    "clubs": 9,
    "season": 10.499,
    "total": 109.018,
-   "projected": 109.352,
-   "live_delta": 0.333,
-   "week_delta": 0.333,
+   "projected": 109.463,
+   "live_delta": 0.444,
+   "week_delta": 0.444,
    "played_week": true,
    "rank": 1,
    "rank_confirmed": 1,
@@ -371,9 +371,9 @@
    "clubs": 7,
    "season": 9.214,
    "total": 93.446,
-   "projected": 93.874,
-   "live_delta": 0.428,
-   "week_delta": 0.428,
+   "projected": 93.731,
+   "live_delta": 0.285,
+   "week_delta": 0.285,
    "played_week": true,
    "rank": 2,
    "rank_confirmed": 2,
@@ -419,13 +419,13 @@
    "clubs": 7,
    "season": 8.356,
    "total": 73.438,
-   "projected": 73.581,
-   "live_delta": 0.142,
-   "week_delta": 0.142,
+   "projected": 73.438,
+   "live_delta": 0.0,
+   "week_delta": 0.0,
    "played_week": true,
    "rank": 5,
    "rank_confirmed": 5,
-   "week_start_total": 73.439,
+   "week_start_total": 73.438,
    "rank_week_start": 5,
    "rank_change": 0
   },
@@ -451,9 +451,9 @@
    "clubs": 5,
    "season": 9.6,
    "total": 65.25,
-   "projected": 65.25,
-   "live_delta": 0.0,
-   "week_delta": 0.0,
+   "projected": 65.45,
+   "live_delta": 0.2,
+   "week_delta": 0.2,
    "played_week": true,
    "rank": 7,
    "rank_confirmed": 7,
