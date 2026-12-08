@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:43:39+00:00",
+ "generated_at": "2026-12-08T21:46:08+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-08",
@@ -286,7 +286,7 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "85'",
+   "clock": "88'",
    "match": "Bayern Munich 3-5 Slavia Prague",
    "assocs": [
     "CZE",
@@ -295,7 +295,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "86'",
+   "clock": "88'",
    "match": "Barcelona 2-1 Manchester City",
    "assocs": [
     "ENG",
@@ -304,8 +304,8 @@
   },
   {
    "competition": "UCL",
-   "clock": "87'",
-   "match": "Aston Villa 1-0 Paris Saint-Germain",
+   "clock": "89'",
+   "match": "Aston Villa 1-1 Paris Saint-Germain",
    "assocs": [
     "ENG",
     "FRA"
@@ -313,7 +313,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "85'",
+   "clock": "88'",
    "match": "Napoli 2-1 Club Brugge",
    "assocs": [
     "BEL",
@@ -322,7 +322,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "82'",
+   "clock": "85'",
    "match": "AS Roma 0-0 Sporting CP",
    "assocs": [
     "ITA",
@@ -331,7 +331,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "81'",
+   "clock": "84'",
    "match": "AEK Athens 2-3 Galatasaray",
    "assocs": [
     "GRE",
@@ -340,7 +340,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "85'",
+   "clock": "88'",
    "match": "Manchester United 1-1 RB Leipzig",
    "assocs": [
     "ENG",
@@ -355,9 +355,9 @@
    "clubs": 9,
    "season": 10.499,
    "total": 109.018,
-   "projected": 109.352,
-   "live_delta": 0.333,
-   "week_delta": 0.333,
+   "projected": 109.241,
+   "live_delta": 0.222,
+   "week_delta": 0.222,
    "played_week": true,
    "rank": 1,
    "rank_confirmed": 1,
@@ -419,13 +419,13 @@
    "clubs": 7,
    "season": 8.356,
    "total": 73.438,
-   "projected": 73.438,
-   "live_delta": 0.0,
-   "week_delta": 0.0,
+   "projected": 73.581,
+   "live_delta": 0.142,
+   "week_delta": 0.142,
    "played_week": true,
    "rank": 5,
    "rank_confirmed": 5,
-   "week_start_total": 73.438,
+   "week_start_total": 73.439,
    "rank_week_start": 5,
    "rank_change": 0
   },
