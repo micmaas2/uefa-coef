@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:17:44+00:00",
+ "generated_at": "2026-12-09T21:20:11+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-09",
@@ -192,9 +192,9 @@
    "clubs": 5,
    "season": 10.1,
    "total": 70.35,
-   "projected": 70.55,
-   "live_delta": 0.2,
-   "week_delta": 0.4,
+   "projected": 70.35,
+   "live_delta": 0.0,
+   "week_delta": 0.2,
    "played_week": true,
    "rank": 6,
    "rank_confirmed": 6,
@@ -283,7 +283,7 @@
    "time": "21:00",
    "competition": "UCL",
    "status": "live",
-   "clock": "57'",
+   "clock": "60'",
    "match": "PSV Eindhoven 0-1 Atlético Madrid",
    "club": "PSV Eindhoven",
    "delta": 0.0
@@ -334,7 +334,7 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "60'",
+   "clock": "62'",
    "match": "LASK Linz 1-1 Fenerbahce",
    "assocs": [
     "TUR"
@@ -342,7 +342,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "61'",
+   "clock": "64'",
    "match": "VfB Stuttgart 0-1 Lille",
    "assocs": [
     "FRA",
@@ -351,7 +351,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "57'",
+   "clock": "60'",
    "match": "PSV Eindhoven 0-1 Atlético Madrid",
    "assocs": [
     "ESP",
@@ -360,7 +360,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "57'",
+   "clock": "60'",
    "match": "Arsenal 2-4 Real Madrid",
    "assocs": [
     "ENG",
@@ -369,7 +369,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "55'",
+   "clock": "58'",
    "match": "Borussia Dortmund 0-1 Internazionale",
    "assocs": [
     "GER",
@@ -378,8 +378,8 @@
   },
   {
    "competition": "UCL",
-   "clock": "59'",
-   "match": "Liverpool 0-0 FC Porto",
+   "clock": "61'",
+   "match": "Liverpool 1-0 FC Porto",
    "assocs": [
     "ENG",
     "POR"
@@ -387,8 +387,8 @@
   },
   {
    "competition": "UCL",
-   "clock": "59'",
-   "match": "Lens 2-0 Bodo/Glimt",
+   "clock": "61'",
+   "match": "Lens 3-0 Bodo/Glimt",
    "assocs": [
     "FRA"
    ]
@@ -401,9 +401,9 @@
    "clubs": 9,
    "season": 10.722,
    "total": 109.241,
-   "projected": 109.352,
-   "live_delta": 0.111,
-   "week_delta": 0.333,
+   "projected": 109.463,
+   "live_delta": 0.222,
+   "week_delta": 0.444,
    "played_week": true,
    "rank": 1,
    "rank_confirmed": 1,
@@ -481,9 +481,9 @@
    "clubs": 5,
    "season": 10.1,
    "total": 70.35,
-   "projected": 70.55,
-   "live_delta": 0.2,
-   "week_delta": 0.4,
+   "projected": 70.35,
+   "live_delta": 0.0,
+   "week_delta": 0.2,
    "played_week": true,
    "rank": 6,
    "rank_confirmed": 6,
