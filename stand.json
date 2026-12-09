@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:43:43+00:00",
+ "generated_at": "2026-12-09T20:46:08+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-09",
@@ -283,7 +283,7 @@
    "time": "21:00",
    "competition": "UCL",
    "status": "live",
-   "clock": "43'",
+   "clock": "45'+1'",
    "match": "PSV Eindhoven 0-1 Atlético Madrid",
    "club": "PSV Eindhoven",
    "delta": 0.0
@@ -334,7 +334,7 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "43'",
+   "clock": "45'",
    "match": "LASK Linz 0-1 Fenerbahce",
    "assocs": [
     "TUR"
@@ -342,7 +342,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "43'",
+   "clock": "45'+1'",
    "match": "VfB Stuttgart 0-1 Lille",
    "assocs": [
     "FRA",
@@ -351,7 +351,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "43'",
+   "clock": "45'+1'",
    "match": "PSV Eindhoven 0-1 Atlético Madrid",
    "assocs": [
     "ESP",
@@ -360,7 +360,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "42'",
+   "clock": "45'",
    "match": "Arsenal 2-3 Real Madrid",
    "assocs": [
     "ENG",
@@ -369,7 +369,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "42'",
+   "clock": "44'",
    "match": "Borussia Dortmund 0-0 Internazionale",
    "assocs": [
     "GER",
@@ -378,7 +378,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "41'",
+   "clock": "44'",
    "match": "Liverpool 0-0 FC Porto",
    "assocs": [
     "ENG",
@@ -387,7 +387,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "42'",
+   "clock": "45'",
    "match": "Lens 2-0 Bodo/Glimt",
    "assocs": [
     "FRA"
