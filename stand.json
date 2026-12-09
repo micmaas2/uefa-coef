@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:48:33+00:00",
+ "generated_at": "2026-12-09T20:51:02+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-09",
@@ -283,7 +283,7 @@
    "time": "21:00",
    "competition": "UCL",
    "status": "live",
-   "clock": "45'+3'",
+   "clock": "HT",
    "match": "PSV Eindhoven 0-1 Atlético Madrid",
    "club": "PSV Eindhoven",
    "delta": 0.0
@@ -351,7 +351,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "45'+3'",
+   "clock": "HT",
    "match": "PSV Eindhoven 0-1 Atlético Madrid",
    "assocs": [
     "ESP",
@@ -360,8 +360,8 @@
   },
   {
    "competition": "UCL",
-   "clock": "45'+2'",
-   "match": "Arsenal 2-3 Real Madrid",
+   "clock": "HT",
+   "match": "Arsenal 2-4 Real Madrid",
    "assocs": [
     "ENG",
     "ESP"
@@ -369,7 +369,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "45'+2'",
+   "clock": "HT",
    "match": "Borussia Dortmund 0-1 Internazionale",
    "assocs": [
     "GER",
