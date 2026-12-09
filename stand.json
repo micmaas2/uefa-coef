@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:49:16+00:00",
+ "generated_at": "2026-12-09T21:51:41+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-09",
@@ -238,10 +238,10 @@
    "assoc": "TUR",
    "name": "Turkije",
    "clubs": 5,
-   "season": 9.7,
-   "total": 54.875,
+   "season": 9.9,
+   "total": 55.075,
    "projected": 55.075,
-   "live_delta": 0.2,
+   "live_delta": 0.0,
    "week_delta": 0.4,
    "played_week": true,
    "rank": 9,
@@ -283,7 +283,7 @@
    "time": "21:00",
    "competition": "UCL",
    "status": "live",
-   "clock": "89'",
+   "clock": "90'+2'",
    "match": "PSV Eindhoven 1-1 Atlético Madrid",
    "club": "PSV Eindhoven",
    "delta": 0.166
@@ -334,15 +334,7 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "90'+1'",
-   "match": "LASK Linz 2-2 Fenerbahce",
-   "assocs": [
-    "TUR"
-   ]
-  },
-  {
-   "competition": "UCL",
-   "clock": "90'+3'",
+   "clock": "90'+5'",
    "match": "VfB Stuttgart 0-1 Lille",
    "assocs": [
     "FRA",
@@ -351,7 +343,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "89'",
+   "clock": "90'+2'",
    "match": "PSV Eindhoven 1-1 Atlético Madrid",
    "assocs": [
     "ESP",
@@ -360,7 +352,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "89'",
+   "clock": "90'+1'",
    "match": "Arsenal 2-4 Real Madrid",
    "assocs": [
     "ENG",
@@ -369,7 +361,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "87'",
+   "clock": "90'",
    "match": "Borussia Dortmund 1-1 Internazionale",
    "assocs": [
     "GER",
@@ -378,19 +370,11 @@
   },
   {
    "competition": "UCL",
-   "clock": "90'",
+   "clock": "90'+3'",
    "match": "Liverpool 1-2 FC Porto",
    "assocs": [
     "ENG",
     "POR"
-   ]
-  },
-  {
-   "competition": "UCL",
-   "clock": "90'",
-   "match": "Lens 4-0 Bodo/Glimt",
-   "assocs": [
-    "FRA"
    ]
   }
  ],
@@ -463,10 +447,10 @@
    "assoc": "FRA",
    "name": "Frankrijk",
    "clubs": 7,
-   "season": 8.499,
-   "total": 73.581,
+   "season": 8.785,
+   "total": 73.867,
    "projected": 74.153,
-   "live_delta": 0.571,
+   "live_delta": 0.285,
    "week_delta": 0.714,
    "played_week": true,
    "rank": 5,
@@ -527,10 +511,10 @@
    "assoc": "TUR",
    "name": "Turkije",
    "clubs": 5,
-   "season": 9.7,
-   "total": 54.875,
+   "season": 9.9,
+   "total": 55.075,
    "projected": 55.075,
-   "live_delta": 0.2,
+   "live_delta": 0.0,
    "week_delta": 0.4,
    "played_week": true,
    "rank": 9,
