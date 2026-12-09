@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-09T19:42:46+00:00",
+ "generated_at": "2026-12-09T20:01:08+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-09",
  "week": "7 dec – 13 dec",
- "live": false,
+ "live": true,
  "focus": {
   "assoc": "NED",
   "rank": 8,
@@ -12,15 +12,15 @@
   "rank_week_start": 8,
   "rank_change": 0,
   "total": 57.395,
-  "projected": 57.395,
+  "projected": 57.562,
   "season": 8.666,
   "clubs": 6,
-  "week_start_total": 57.395,
-  "live_delta": 0.0,
-  "week_delta": 0.0,
-  "gap_up": 7.855,
+  "week_start_total": 57.396,
+  "live_delta": 0.166,
+  "week_delta": 0.166,
+  "gap_up": 7.688,
   "gap_up_to": "België",
-  "gap_down": 2.52,
+  "gap_down": 2.687,
   "gap_down_to": "Turkije",
   "log": [
    {
@@ -174,6 +174,14 @@
     "match": "Viking FK 3-2 Feyenoord Rotterdam",
     "club": "Feyenoord Rotterdam",
     "delta": 0.0
+   },
+   {
+    "date": "2026-12-09",
+    "competition": "UCL",
+    "status": "live",
+    "match": "PSV Eindhoven 0-0 Atlético Madrid",
+    "club": "PSV Eindhoven",
+    "delta": 0.166
    }
   ]
  },
@@ -216,13 +224,13 @@
    "clubs": 6,
    "season": 8.666,
    "total": 57.395,
-   "projected": 57.395,
-   "live_delta": 0.0,
-   "week_delta": 0.0,
+   "projected": 57.562,
+   "live_delta": 0.166,
+   "week_delta": 0.166,
    "played_week": true,
    "rank": 8,
    "rank_confirmed": 8,
-   "week_start_total": 57.395,
+   "week_start_total": 57.396,
    "rank_week_start": 8,
    "rank_change": 0
   },
@@ -269,21 +277,80 @@
    "match": "Viking FK 3-2 Feyenoord Rotterdam",
    "club": "Feyenoord Rotterdam",
    "delta": 0.0
-  }
- ],
- "next_matches": [
+  },
   {
    "date": "2026-12-09",
    "time": "21:00",
    "competition": "UCL",
-   "status": "pre",
-   "clock": "Scheduled",
+   "status": "live",
+   "clock": "1'",
    "match": "PSV Eindhoven 0-0 Atlético Madrid",
    "club": "PSV Eindhoven",
+   "delta": 0.166
+  }
+ ],
+ "next_matches": [
+  {
+   "date": "2026-12-10",
+   "time": "18:45",
+   "competition": "UEL",
+   "status": "pre",
+   "clock": "Scheduled",
+   "match": "AZ Alkmaar 0-0 SK Sturm Graz",
+   "club": "AZ Alkmaar",
+   "delta": 0.0
+  },
+  {
+   "date": "2026-12-10",
+   "time": "18:45",
+   "competition": "UEL",
+   "status": "pre",
+   "clock": "Scheduled",
+   "match": "Ararat-Armenia 0-0 NEC Nijmegen",
+   "club": "NEC Nijmegen",
+   "delta": 0.0
+  },
+  {
+   "date": "2026-12-10",
+   "time": "21:00",
+   "competition": "UECL",
+   "status": "pre",
+   "clock": "Scheduled",
+   "match": "Sint-Truidense 0-0 Ajax Amsterdam",
+   "club": "Ajax Amsterdam",
+   "delta": 0.0
+  },
+  {
+   "date": "2026-12-10",
+   "time": "21:00",
+   "competition": "UECL",
+   "status": "pre",
+   "clock": "Scheduled",
+   "match": "AGF 0-0 FC Twente",
+   "club": "FC Twente",
    "delta": 0.0
   }
  ],
- "live_matches": [],
+ "live_matches": [
+  {
+   "competition": "UCL",
+   "clock": "1'",
+   "match": "VfB Stuttgart 0-0 Lille",
+   "assocs": [
+    "FRA",
+    "GER"
+   ]
+  },
+  {
+   "competition": "UCL",
+   "clock": "1'",
+   "match": "PSV Eindhoven 0-0 Atlético Madrid",
+   "assocs": [
+    "ESP",
+    "NED"
+   ]
+  }
+ ],
  "ranking": [
   {
    "assoc": "ENG",
@@ -323,9 +390,9 @@
    "clubs": 8,
    "season": 9.75,
    "total": 88.368,
-   "projected": 88.368,
-   "live_delta": 0.0,
-   "week_delta": 0.625,
+   "projected": 88.493,
+   "live_delta": 0.125,
+   "week_delta": 0.75,
    "played_week": true,
    "rank": 3,
    "rank_confirmed": 3,
@@ -339,9 +406,9 @@
    "clubs": 7,
    "season": 9.713,
    "total": 86.401,
-   "projected": 86.401,
-   "live_delta": 0.0,
-   "week_delta": 0.142,
+   "projected": 86.544,
+   "live_delta": 0.142,
+   "week_delta": 0.285,
    "played_week": true,
    "rank": 4,
    "rank_confirmed": 4,
@@ -355,9 +422,9 @@
    "clubs": 7,
    "season": 8.499,
    "total": 73.581,
-   "projected": 73.581,
-   "live_delta": 0.0,
-   "week_delta": 0.142,
+   "projected": 73.724,
+   "live_delta": 0.142,
+   "week_delta": 0.285,
    "played_week": true,
    "rank": 5,
    "rank_confirmed": 5,
@@ -403,13 +470,13 @@
    "clubs": 6,
    "season": 8.666,
    "total": 57.395,
-   "projected": 57.395,
-   "live_delta": 0.0,
-   "week_delta": 0.0,
+   "projected": 57.562,
+   "live_delta": 0.166,
+   "week_delta": 0.166,
    "played_week": true,
    "rank": 8,
    "rank_confirmed": 8,
-   "week_start_total": 57.395,
+   "week_start_total": 57.396,
    "rank_week_start": 8,
    "rank_change": 0
   },
