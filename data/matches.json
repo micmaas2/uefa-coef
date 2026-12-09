@@ -2403,8 +2403,8 @@
   "away": "Fenerbahce",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {
@@ -2446,7 +2446,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "1'",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {
@@ -2460,7 +2460,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "1'",
+  "clock": "2'",
   "decided_on_penalties": false
  },
  {
@@ -2473,8 +2473,8 @@
   "away": "Real Madrid",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "2'",
   "decided_on_penalties": false
  },
  {
@@ -2487,8 +2487,8 @@
   "away": "Internazionale",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "2'",
   "decided_on_penalties": false
  },
  {
@@ -2501,8 +2501,8 @@
   "away": "FC Porto",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "2'",
   "decided_on_penalties": false
  },
  {
@@ -2515,8 +2515,8 @@
   "away": "Bodo/Glimt",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:01:08+00:00",
+ "generated_at": "2026-12-09T20:03:26+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-09",
@@ -20,7 +20,7 @@
   "week_delta": 0.166,
   "gap_up": 7.688,
   "gap_up_to": "België",
-  "gap_down": 2.687,
+  "gap_down": 2.487,
   "gap_down_to": "Turkije",
   "log": [
    {
@@ -192,9 +192,9 @@
    "clubs": 5,
    "season": 10.1,
    "total": 70.35,
-   "projected": 70.35,
-   "live_delta": 0.0,
-   "week_delta": 0.2,
+   "projected": 70.55,
+   "live_delta": 0.2,
+   "week_delta": 0.4,
    "played_week": true,
    "rank": 6,
    "rank_confirmed": 6,
@@ -240,9 +240,9 @@
    "clubs": 5,
    "season": 9.7,
    "total": 54.875,
-   "projected": 54.875,
-   "live_delta": 0.0,
-   "week_delta": 0.2,
+   "projected": 55.075,
+   "live_delta": 0.2,
+   "week_delta": 0.4,
    "played_week": true,
    "rank": 9,
    "rank_confirmed": 9,
@@ -283,7 +283,7 @@
    "time": "21:00",
    "competition": "UCL",
    "status": "live",
-   "clock": "1'",
+   "clock": "2'",
    "match": "PSV Eindhoven 0-0 Atlético Madrid",
    "club": "PSV Eindhoven",
    "delta": 0.166
@@ -334,7 +334,15 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "1'",
+   "clock": "3'",
+   "match": "LASK Linz 0-0 Fenerbahce",
+   "assocs": [
+    "TUR"
+   ]
+  },
+  {
+   "competition": "UCL",
+   "clock": "3'",
    "match": "VfB Stuttgart 0-0 Lille",
    "assocs": [
     "FRA",
@@ -343,11 +351,46 @@
   },
   {
    "competition": "UCL",
-   "clock": "1'",
+   "clock": "2'",
    "match": "PSV Eindhoven 0-0 Atlético Madrid",
    "assocs": [
     "ESP",
     "NED"
+   ]
+  },
+  {
+   "competition": "UCL",
+   "clock": "2'",
+   "match": "Arsenal 0-0 Real Madrid",
+   "assocs": [
+    "ENG",
+    "ESP"
+   ]
+  },
+  {
+   "competition": "UCL",
+   "clock": "2'",
+   "match": "Borussia Dortmund 0-0 Internazionale",
+   "assocs": [
+    "GER",
+    "ITA"
+   ]
+  },
+  {
+   "competition": "UCL",
+   "clock": "2'",
+   "match": "Liverpool 0-0 FC Porto",
+   "assocs": [
+    "ENG",
+    "POR"
+   ]
+  },
+  {
+   "competition": "UCL",
+   "clock": "3'",
+   "match": "Lens 0-0 Bodo/Glimt",
+   "assocs": [
+    "FRA"
    ]
   }
  ],
@@ -358,9 +401,9 @@
    "clubs": 9,
    "season": 10.722,
    "total": 109.241,
-   "projected": 109.241,
-   "live_delta": 0.0,
-   "week_delta": 0.222,
+   "projected": 109.463,
+   "live_delta": 0.222,
+   "week_delta": 0.444,
    "played_week": true,
    "rank": 1,
    "rank_confirmed": 1,
@@ -374,9 +417,9 @@
    "clubs": 7,
    "season": 9.785,
    "total": 94.017,
-   "projected": 94.017,
-   "live_delta": 0.0,
-   "week_delta": 0.571,
+   "projected": 94.16,
+   "live_delta": 0.142,
+   "week_delta": 0.714,
    "played_week": true,
    "rank": 2,
    "rank_confirmed": 2,
@@ -390,9 +433,9 @@
    "clubs": 8,
    "season": 9.75,
    "total": 88.368,
-   "projected": 88.493,
-   "live_delta": 0.125,
-   "week_delta": 0.75,
+   "projected": 88.618,
+   "live_delta": 0.25,
+   "week_delta": 0.875,
    "played_week": true,
    "rank": 3,
    "rank_confirmed": 3,
@@ -406,9 +449,9 @@
    "clubs": 7,
    "season": 9.713,
    "total": 86.401,
-   "projected": 86.544,
-   "live_delta": 0.142,
-   "week_delta": 0.285,
+   "projected": 86.687,
+   "live_delta": 0.285,
+   "week_delta": 0.428,
    "played_week": true,
    "rank": 4,
    "rank_confirmed": 4,
@@ -422,9 +465,9 @@
    "clubs": 7,
    "season": 8.499,
    "total": 73.581,
-   "projected": 73.724,
-   "live_delta": 0.142,
-   "week_delta": 0.285,
+   "projected": 73.867,
+   "live_delta": 0.285,
+   "week_delta": 0.428,
    "played_week": true,
    "rank": 5,
    "rank_confirmed": 5,
@@ -438,9 +481,9 @@
    "clubs": 5,
    "season": 10.1,
    "total": 70.35,
-   "projected": 70.35,
-   "live_delta": 0.0,
-   "week_delta": 0.2,
+   "projected": 70.55,
+   "live_delta": 0.2,
+   "week_delta": 0.4,
    "played_week": true,
    "rank": 6,
    "rank_confirmed": 6,
@@ -486,9 +529,9 @@
    "clubs": 5,
    "season": 9.7,
    "total": 54.875,
-   "projected": 54.875,
-   "live_delta": 0.0,
-   "week_delta": 0.2,
+   "projected": 55.075,
+   "live_delta": 0.2,
+   "week_delta": 0.4,
    "played_week": true,
    "rank": 9,
    "rank_confirmed": 9,
