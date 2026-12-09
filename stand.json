@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:39:36+00:00",
+ "generated_at": "2026-12-09T21:42:01+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-09",
@@ -20,7 +20,7 @@
   "week_delta": 0.0,
   "gap_up": 7.855,
   "gap_up_to": "België",
-  "gap_down": 2.12,
+  "gap_down": 2.32,
   "gap_down_to": "Turkije",
   "log": [
    {
@@ -192,9 +192,9 @@
    "clubs": 5,
    "season": 10.1,
    "total": 70.35,
-   "projected": 70.35,
-   "live_delta": 0.0,
-   "week_delta": 0.2,
+   "projected": 70.55,
+   "live_delta": 0.2,
+   "week_delta": 0.4,
    "played_week": true,
    "rank": 6,
    "rank_confirmed": 6,
@@ -240,9 +240,9 @@
    "clubs": 5,
    "season": 9.7,
    "total": 54.875,
-   "projected": 55.275,
-   "live_delta": 0.4,
-   "week_delta": 0.6,
+   "projected": 55.075,
+   "live_delta": 0.2,
+   "week_delta": 0.4,
    "played_week": true,
    "rank": 9,
    "rank_confirmed": 9,
@@ -283,7 +283,7 @@
    "time": "21:00",
    "competition": "UCL",
    "status": "live",
-   "clock": "79'",
+   "clock": "81'",
    "match": "PSV Eindhoven 0-1 Atlético Madrid",
    "club": "PSV Eindhoven",
    "delta": 0.0
@@ -334,15 +334,15 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "82'",
-   "match": "LASK Linz 1-2 Fenerbahce",
+   "clock": "84'",
+   "match": "LASK Linz 2-2 Fenerbahce",
    "assocs": [
     "TUR"
    ]
   },
   {
    "competition": "UCL",
-   "clock": "83'",
+   "clock": "86'",
    "match": "VfB Stuttgart 0-1 Lille",
    "assocs": [
     "FRA",
@@ -351,7 +351,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "79'",
+   "clock": "81'",
    "match": "PSV Eindhoven 0-1 Atlético Madrid",
    "assocs": [
     "ESP",
@@ -360,7 +360,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "79'",
+   "clock": "81'",
    "match": "Arsenal 2-4 Real Madrid",
    "assocs": [
     "ENG",
@@ -369,7 +369,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "77'",
+   "clock": "80'",
    "match": "Borussia Dortmund 1-1 Internazionale",
    "assocs": [
     "GER",
@@ -378,8 +378,8 @@
   },
   {
    "competition": "UCL",
-   "clock": "80'",
-   "match": "Liverpool 1-0 FC Porto",
+   "clock": "82'",
+   "match": "Liverpool 1-1 FC Porto",
    "assocs": [
     "ENG",
     "POR"
@@ -387,7 +387,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "80'",
+   "clock": "83'",
    "match": "Lens 4-0 Bodo/Glimt",
    "assocs": [
     "FRA"
@@ -401,9 +401,9 @@
    "clubs": 9,
    "season": 10.722,
    "total": 109.241,
-   "projected": 109.463,
-   "live_delta": 0.222,
-   "week_delta": 0.444,
+   "projected": 109.352,
+   "live_delta": 0.111,
+   "week_delta": 0.333,
    "played_week": true,
    "rank": 1,
    "rank_confirmed": 1,
@@ -481,9 +481,9 @@
    "clubs": 5,
    "season": 10.1,
    "total": 70.35,
-   "projected": 70.35,
-   "live_delta": 0.0,
-   "week_delta": 0.2,
+   "projected": 70.55,
+   "live_delta": 0.2,
+   "week_delta": 0.4,
    "played_week": true,
    "rank": 6,
    "rank_confirmed": 6,
@@ -529,9 +529,9 @@
    "clubs": 5,
    "season": 9.7,
    "total": 54.875,
-   "projected": 55.275,
-   "live_delta": 0.4,
-   "week_delta": 0.6,
+   "projected": 55.075,
+   "live_delta": 0.2,
+   "week_delta": 0.4,
    "played_week": true,
    "rank": 9,
    "rank_confirmed": 9,
