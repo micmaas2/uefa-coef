@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:51:41+00:00",
+ "generated_at": "2026-12-09T21:54:05+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-09",
@@ -190,10 +190,10 @@
    "assoc": "POR",
    "name": "Portugal",
    "clubs": 5,
-   "season": 10.1,
-   "total": 70.35,
+   "season": 10.5,
+   "total": 70.75,
    "projected": 70.75,
-   "live_delta": 0.4,
+   "live_delta": 0.0,
    "week_delta": 0.6,
    "played_week": true,
    "rank": 6,
@@ -283,7 +283,7 @@
    "time": "21:00",
    "competition": "UCL",
    "status": "live",
-   "clock": "90'+2'",
+   "clock": "90'+4'",
    "match": "PSV Eindhoven 1-1 Atlético Madrid",
    "club": "PSV Eindhoven",
    "delta": 0.166
@@ -334,16 +334,7 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "90'+5'",
-   "match": "VfB Stuttgart 0-1 Lille",
-   "assocs": [
-    "FRA",
-    "GER"
-   ]
-  },
-  {
-   "competition": "UCL",
-   "clock": "90'+2'",
+   "clock": "90'+4'",
    "match": "PSV Eindhoven 1-1 Atlético Madrid",
    "assocs": [
     "ESP",
@@ -352,7 +343,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "90'+1'",
+   "clock": "90'+3'",
    "match": "Arsenal 2-4 Real Madrid",
    "assocs": [
     "ENG",
@@ -361,20 +352,11 @@
   },
   {
    "competition": "UCL",
-   "clock": "90'",
+   "clock": "90'+1'",
    "match": "Borussia Dortmund 1-1 Internazionale",
    "assocs": [
     "GER",
     "ITA"
-   ]
-  },
-  {
-   "competition": "UCL",
-   "clock": "90'+3'",
-   "match": "Liverpool 1-2 FC Porto",
-   "assocs": [
-    "ENG",
-    "POR"
    ]
   }
  ],
@@ -447,10 +429,10 @@
    "assoc": "FRA",
    "name": "Frankrijk",
    "clubs": 7,
-   "season": 8.785,
-   "total": 73.867,
+   "season": 9.071,
+   "total": 74.153,
    "projected": 74.153,
-   "live_delta": 0.285,
+   "live_delta": 0.0,
    "week_delta": 0.714,
    "played_week": true,
    "rank": 5,
@@ -463,10 +445,10 @@
    "assoc": "POR",
    "name": "Portugal",
    "clubs": 5,
-   "season": 10.1,
-   "total": 70.35,
+   "season": 10.5,
+   "total": 70.75,
    "projected": 70.75,
-   "live_delta": 0.4,
+   "live_delta": 0.0,
    "week_delta": 0.6,
    "played_week": true,
    "rank": 6,
