@@ -2404,7 +2404,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "3'",
+  "clock": "4'",
   "decided_on_penalties": false
  },
  {
@@ -2444,9 +2444,9 @@
   "home": "VfB Stuttgart",
   "away": "Lille",
   "home_goals": 0,
-  "away_goals": 0,
+  "away_goals": 1,
   "status": "live",
-  "clock": "3'",
+  "clock": "5'",
   "decided_on_penalties": false
  },
  {
@@ -2460,7 +2460,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "2'",
+  "clock": "4'",
   "decided_on_penalties": false
  },
  {
@@ -2472,9 +2472,9 @@
   "home": "Arsenal",
   "away": "Real Madrid",
   "home_goals": 0,
-  "away_goals": 0,
+  "away_goals": 1,
   "status": "live",
-  "clock": "2'",
+  "clock": "4'",
   "decided_on_penalties": false
  },
  {
@@ -2488,7 +2488,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "2'",
+  "clock": "4'",
   "decided_on_penalties": false
  },
  {
@@ -2502,7 +2502,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "2'",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {
@@ -2516,7 +2516,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "3'",
+  "clock": "4'",
   "decided_on_penalties": false
  },
  {
