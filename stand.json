@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:25:03+00:00",
+ "generated_at": "2026-12-09T21:27:29+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-09",
@@ -283,7 +283,7 @@
    "time": "21:00",
    "competition": "UCL",
    "status": "live",
-   "clock": "65'",
+   "clock": "67'",
    "match": "PSV Eindhoven 0-1 Atlético Madrid",
    "club": "PSV Eindhoven",
    "delta": 0.0
@@ -334,7 +334,7 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "67'",
+   "clock": "69'",
    "match": "LASK Linz 1-1 Fenerbahce",
    "assocs": [
     "TUR"
@@ -342,7 +342,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "69'",
+   "clock": "71'",
    "match": "VfB Stuttgart 0-1 Lille",
    "assocs": [
     "FRA",
@@ -351,7 +351,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "65'",
+   "clock": "67'",
    "match": "PSV Eindhoven 0-1 Atlético Madrid",
    "assocs": [
     "ESP",
@@ -360,7 +360,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "64'",
+   "clock": "66'",
    "match": "Arsenal 2-4 Real Madrid",
    "assocs": [
     "ENG",
@@ -369,8 +369,8 @@
   },
   {
    "competition": "UCL",
-   "clock": "63'",
-   "match": "Borussia Dortmund 0-1 Internazionale",
+   "clock": "65'",
+   "match": "Borussia Dortmund 1-1 Internazionale",
    "assocs": [
     "GER",
     "ITA"
@@ -378,7 +378,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "66'",
+   "clock": "68'",
    "match": "Liverpool 1-0 FC Porto",
    "assocs": [
     "ENG",
@@ -387,7 +387,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "67'",
+   "clock": "69'",
    "match": "Lens 3-0 Bodo/Glimt",
    "assocs": [
     "FRA"
@@ -417,9 +417,9 @@
    "clubs": 7,
    "season": 9.785,
    "total": 94.017,
-   "projected": 94.303,
-   "live_delta": 0.285,
-   "week_delta": 0.857,
+   "projected": 94.16,
+   "live_delta": 0.142,
+   "week_delta": 0.714,
    "played_week": true,
    "rank": 2,
    "rank_confirmed": 2,
@@ -449,9 +449,9 @@
    "clubs": 7,
    "season": 9.713,
    "total": 86.401,
-   "projected": 86.401,
-   "live_delta": 0.0,
-   "week_delta": 0.142,
+   "projected": 86.544,
+   "live_delta": 0.142,
+   "week_delta": 0.285,
    "played_week": true,
    "rank": 4,
    "rank_confirmed": 4,

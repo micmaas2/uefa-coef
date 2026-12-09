@@ -2404,7 +2404,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "67'",
+  "clock": "69'",
   "decided_on_penalties": false
  },
  {
@@ -2446,7 +2446,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "69'",
+  "clock": "71'",
   "decided_on_penalties": false
  },
  {
@@ -2460,7 +2460,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "65'",
+  "clock": "67'",
   "decided_on_penalties": false
  },
  {
@@ -2474,7 +2474,7 @@
   "home_goals": 2,
   "away_goals": 4,
   "status": "live",
-  "clock": "64'",
+  "clock": "66'",
   "decided_on_penalties": false
  },
  {
@@ -2485,10 +2485,10 @@
   "stage": "LP",
   "home": "Borussia Dortmund",
   "away": "Internazionale",
-  "home_goals": 0,
+  "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "63'",
+  "clock": "65'",
   "decided_on_penalties": false
  },
  {
@@ -2502,7 +2502,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "66'",
+  "clock": "68'",
   "decided_on_penalties": false
  },
  {
@@ -2516,7 +2516,7 @@
   "home_goals": 3,
   "away_goals": 0,
   "status": "live",
-  "clock": "67'",
+  "clock": "69'",
   "decided_on_penalties": false
  },
  {
