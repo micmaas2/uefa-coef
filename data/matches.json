@@ -2459,8 +2459,8 @@
   "away": "Atlético Madrid",
   "home_goals": 1,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2473,8 +2473,8 @@
   "away": "Real Madrid",
   "home_goals": 2,
   "away_goals": 4,
-  "status": "live",
-  "clock": "90'+3'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2488,7 +2488,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "90'+1'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  },
  {

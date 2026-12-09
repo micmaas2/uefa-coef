@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:54:05+00:00",
+ "generated_at": "2026-12-09T21:56:30+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-09",
@@ -11,12 +11,12 @@
   "rank_confirmed": 8,
   "rank_week_start": 8,
   "rank_change": 0,
-  "total": 57.395,
+  "total": 57.562,
   "projected": 57.562,
-  "season": 8.666,
+  "season": 8.833,
   "clubs": 6,
   "week_start_total": 57.396,
-  "live_delta": 0.166,
+  "live_delta": 0.0,
   "week_delta": 0.166,
   "gap_up": 7.688,
   "gap_up_to": "België",
@@ -178,7 +178,7 @@
    {
     "date": "2026-12-09",
     "competition": "UCL",
-    "status": "live",
+    "status": "final",
     "match": "PSV Eindhoven 1-1 Atlético Madrid",
     "club": "PSV Eindhoven",
     "delta": 0.166
@@ -222,10 +222,10 @@
    "assoc": "NED",
    "name": "Nederland",
    "clubs": 6,
-   "season": 8.666,
-   "total": 57.395,
+   "season": 8.833,
+   "total": 57.562,
    "projected": 57.562,
-   "live_delta": 0.166,
+   "live_delta": 0.0,
    "week_delta": 0.166,
    "played_week": true,
    "rank": 8,
@@ -282,8 +282,8 @@
    "date": "2026-12-09",
    "time": "21:00",
    "competition": "UCL",
-   "status": "live",
-   "clock": "90'+4'",
+   "status": "final",
+   "clock": "FT",
    "match": "PSV Eindhoven 1-1 Atlético Madrid",
    "club": "PSV Eindhoven",
    "delta": 0.166
@@ -335,24 +335,6 @@
   {
    "competition": "UCL",
    "clock": "90'+4'",
-   "match": "PSV Eindhoven 1-1 Atlético Madrid",
-   "assocs": [
-    "ESP",
-    "NED"
-   ]
-  },
-  {
-   "competition": "UCL",
-   "clock": "90'+3'",
-   "match": "Arsenal 2-4 Real Madrid",
-   "assocs": [
-    "ENG",
-    "ESP"
-   ]
-  },
-  {
-   "competition": "UCL",
-   "clock": "90'+1'",
    "match": "Borussia Dortmund 1-1 Internazionale",
    "assocs": [
     "GER",
@@ -397,10 +379,10 @@
    "assoc": "ESP",
    "name": "Spanje",
    "clubs": 8,
-   "season": 9.75,
-   "total": 88.368,
+   "season": 10.125,
+   "total": 88.743,
    "projected": 88.743,
-   "live_delta": 0.375,
+   "live_delta": 0.0,
    "week_delta": 1.0,
    "played_week": true,
    "rank": 3,
@@ -477,10 +459,10 @@
    "assoc": "NED",
    "name": "Nederland",
    "clubs": 6,
-   "season": 8.666,
-   "total": 57.395,
+   "season": 8.833,
+   "total": 57.562,
    "projected": 57.562,
-   "live_delta": 0.166,
+   "live_delta": 0.0,
    "week_delta": 0.166,
    "played_week": true,
    "rank": 8,
