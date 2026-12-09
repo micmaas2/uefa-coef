@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:24:27+00:00",
+ "generated_at": "2026-12-09T20:26:51+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-09",
@@ -20,7 +20,7 @@
   "week_delta": 0.0,
   "gap_up": 7.855,
   "gap_up_to": "België",
-  "gap_down": 2.32,
+  "gap_down": 2.12,
   "gap_down_to": "Turkije",
   "log": [
    {
@@ -240,9 +240,9 @@
    "clubs": 5,
    "season": 9.7,
    "total": 54.875,
-   "projected": 55.075,
-   "live_delta": 0.2,
-   "week_delta": 0.4,
+   "projected": 55.275,
+   "live_delta": 0.4,
+   "week_delta": 0.6,
    "played_week": true,
    "rank": 9,
    "rank_confirmed": 9,
@@ -283,7 +283,7 @@
    "time": "21:00",
    "competition": "UCL",
    "status": "live",
-   "clock": "24'",
+   "clock": "26'",
    "match": "PSV Eindhoven 0-1 Atlético Madrid",
    "club": "PSV Eindhoven",
    "delta": 0.0
@@ -334,15 +334,15 @@
  "live_matches": [
   {
    "competition": "UCL",
-   "clock": "24'",
-   "match": "LASK Linz 0-0 Fenerbahce",
+   "clock": "27'",
+   "match": "LASK Linz 0-1 Fenerbahce",
    "assocs": [
     "TUR"
    ]
   },
   {
    "competition": "UCL",
-   "clock": "23'",
+   "clock": "26'",
    "match": "VfB Stuttgart 0-1 Lille",
    "assocs": [
     "FRA",
@@ -351,7 +351,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "24'",
+   "clock": "26'",
    "match": "PSV Eindhoven 0-1 Atlético Madrid",
    "assocs": [
     "ESP",
@@ -360,7 +360,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "23'",
+   "clock": "26'",
    "match": "Arsenal 1-3 Real Madrid",
    "assocs": [
     "ENG",
@@ -369,7 +369,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "22'",
+   "clock": "25'",
    "match": "Borussia Dortmund 0-0 Internazionale",
    "assocs": [
     "GER",
@@ -378,7 +378,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "22'",
+   "clock": "24'",
    "match": "Liverpool 0-0 FC Porto",
    "assocs": [
     "ENG",
@@ -387,7 +387,7 @@
   },
   {
    "competition": "UCL",
-   "clock": "24'",
+   "clock": "26'",
    "match": "Lens 1-0 Bodo/Glimt",
    "assocs": [
     "FRA"
@@ -529,9 +529,9 @@
    "clubs": 5,
    "season": 9.7,
    "total": 54.875,
-   "projected": 55.075,
-   "live_delta": 0.2,
-   "week_delta": 0.4,
+   "projected": 55.275,
+   "live_delta": 0.4,
+   "week_delta": 0.6,
    "played_week": true,
    "rank": 9,
    "rank_confirmed": 9,
