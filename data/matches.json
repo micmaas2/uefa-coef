@@ -2404,7 +2404,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "19'",
+  "clock": "21'",
   "decided_on_penalties": false
  },
  {
@@ -2446,7 +2446,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "19'",
+  "clock": "21'",
   "decided_on_penalties": false
  },
  {
@@ -2458,9 +2458,9 @@
   "home": "PSV Eindhoven",
   "away": "Atlético Madrid",
   "home_goals": 0,
-  "away_goals": 0,
+  "away_goals": 1,
   "status": "live",
-  "clock": "19'",
+  "clock": "21'",
   "decided_on_penalties": false
  },
  {
@@ -2472,9 +2472,9 @@
   "home": "Arsenal",
   "away": "Real Madrid",
   "home_goals": 1,
-  "away_goals": 2,
+  "away_goals": 3,
   "status": "live",
-  "clock": "19'",
+  "clock": "20'",
   "decided_on_penalties": false
  },
  {
@@ -2488,7 +2488,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "18'",
+  "clock": "20'",
   "decided_on_penalties": false
  },
  {
@@ -2502,7 +2502,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "18'",
+  "clock": "20'",
   "decided_on_penalties": false
  },
  {
@@ -2513,10 +2513,10 @@
   "stage": "LP",
   "home": "Lens",
   "away": "Bodo/Glimt",
-  "home_goals": 0,
+  "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "18'",
+  "clock": "21'",
   "decided_on_penalties": false
  },
  {
