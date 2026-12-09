@@ -2416,9 +2416,9 @@
   "home": "Slovan Bratislava",
   "away": "Shakhtar Donetsk",
   "home_goals": 0,
-  "away_goals": 1,
+  "away_goals": 2,
   "status": "live",
-  "clock": "55'",
+  "clock": "57'",
   "decided_on_penalties": false
  },
  {
@@ -2432,7 +2432,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "55'",
+  "clock": "56'",
   "decided_on_penalties": false
  },
  {
