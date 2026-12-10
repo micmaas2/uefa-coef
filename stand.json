@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:00:10+00:00",
+ "generated_at": "2026-12-10T22:02:32+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
@@ -365,16 +365,7 @@
  "live_matches": [
   {
    "competition": "UEL",
-   "clock": "90'+12'",
-   "match": "AFC Bournemouth 2-3 Viktoria Plzen",
-   "assocs": [
-    "CZE",
-    "ENG"
-   ]
-  },
-  {
-   "competition": "UEL",
-   "clock": "87'",
+   "clock": "89'",
    "match": "Bayer Leverkusen 3-0 Besiktas",
    "assocs": [
     "GER",
@@ -547,10 +538,10 @@
    "assoc": "CZE",
    "name": "Tsjechië",
    "clubs": 5,
-   "season": 5.7,
-   "total": 47.525,
+   "season": 6.1,
+   "total": 47.925,
    "projected": 47.925,
-   "live_delta": 0.4,
+   "live_delta": 0.0,
    "week_delta": 0.8,
    "played_week": true,
    "rank": 11,
