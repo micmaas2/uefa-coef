@@ -2558,7 +2558,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "57'",
+  "clock": "59'",
   "decided_on_penalties": false
  },
  {
@@ -2656,7 +2656,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "55'",
+  "clock": "58'",
   "decided_on_penalties": false
  },
  {
@@ -2670,7 +2670,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "54'",
+  "clock": "57'",
   "decided_on_penalties": false
  },
  {
@@ -2684,7 +2684,7 @@
   "home_goals": 2,
   "away_goals": 1,
   "status": "live",
-  "clock": "50'",
+  "clock": "53'",
   "decided_on_penalties": false
  },
  {
@@ -2698,7 +2698,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "55'",
+  "clock": "57'",
   "decided_on_penalties": false
  },
  {
@@ -2712,7 +2712,7 @@
   "home_goals": 2,
   "away_goals": 2,
   "status": "live",
-  "clock": "55'",
+  "clock": "57'",
   "decided_on_penalties": false
  },
  {
@@ -2726,7 +2726,7 @@
   "home_goals": 0,
   "away_goals": 4,
   "status": "live",
-  "clock": "54'",
+  "clock": "56'",
   "decided_on_penalties": false
  },
  {
@@ -2740,7 +2740,7 @@
   "home_goals": 2,
   "away_goals": 1,
   "status": "live",
-  "clock": "55'",
+  "clock": "57'",
   "decided_on_penalties": false
  },
  {
@@ -2766,9 +2766,9 @@
   "home": "Anderlecht",
   "away": "TSG Hoffenheim",
   "home_goals": 0,
-  "away_goals": 3,
+  "away_goals": 4,
   "status": "live",
-  "clock": "56'",
+  "clock": "59'",
   "decided_on_penalties": false
  },
  {
@@ -2838,7 +2838,7 @@
   "home_goals": 2,
   "away_goals": 1,
   "status": "live",
-  "clock": "55'",
+  "clock": "58'",
   "decided_on_penalties": false
  },
  {
@@ -2852,7 +2852,7 @@
   "home_goals": 0,
   "away_goals": 3,
   "status": "live",
-  "clock": "55'",
+  "clock": "58'",
   "decided_on_penalties": false
  },
  {
@@ -2866,7 +2866,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "57'",
+  "clock": "59'",
   "decided_on_penalties": false
  },
  {
@@ -2877,10 +2877,10 @@
   "stage": "LP",
   "home": "Getafe",
   "away": "Inter D'Escaldes",
-  "home_goals": 0,
+  "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "54'",
+  "clock": "57'",
   "decided_on_penalties": false
  },
  {
@@ -2964,7 +2964,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "53'",
+  "clock": "55'",
   "decided_on_penalties": false
  },
  {
@@ -2978,7 +2978,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "56'",
+  "clock": "58'",
   "decided_on_penalties": false
  },
  {
@@ -2992,7 +2992,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "52'",
+  "clock": "55'",
   "decided_on_penalties": false
  },
  {
@@ -3006,7 +3006,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "55'",
+  "clock": "57'",
   "decided_on_penalties": false
  },
  {
@@ -3020,7 +3020,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "55'",
+  "clock": "58'",
   "decided_on_penalties": false
  }
 ]
