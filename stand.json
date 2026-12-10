@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:12:48+00:00",
+ "generated_at": "2026-12-10T21:15:09+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
@@ -345,7 +345,7 @@
    "time": "21:00",
    "competition": "UECL",
    "status": "live",
-   "clock": "55'",
+   "clock": "57'",
    "match": "Sint-Truidense 1-0 Ajax Amsterdam",
    "club": "Ajax Amsterdam",
    "delta": 0.0
@@ -355,7 +355,7 @@
    "time": "21:00",
    "competition": "UECL",
    "status": "live",
-   "clock": "55'",
+   "clock": "57'",
    "match": "AGF 0-0 FC Twente",
    "club": "FC Twente",
    "delta": 0.166
@@ -365,7 +365,7 @@
  "live_matches": [
   {
    "competition": "UEL",
-   "clock": "53'",
+   "clock": "55'",
    "match": "Lyon 1-1 Union St.-Gilloise",
    "assocs": [
     "BEL",
@@ -374,15 +374,15 @@
   },
   {
    "competition": "UEL",
-   "clock": "55'",
-   "match": "Lech Poznan 1-1 Ferencvaros",
+   "clock": "58'",
+   "match": "Lech Poznan 2-1 Ferencvaros",
    "assocs": [
     "POL"
    ]
   },
   {
    "competition": "UEL",
-   "clock": "55'",
+   "clock": "57'",
    "match": "AFC Bournemouth 2-2 Viktoria Plzen",
    "assocs": [
     "CZE",
@@ -391,7 +391,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "54'",
+   "clock": "56'",
    "match": "RB Salzburg 1-0 Sparta Prague",
    "assocs": [
     "CZE"
@@ -399,7 +399,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "54'",
+   "clock": "56'",
    "match": "Real Sociedad 0-1 Torreense",
    "assocs": [
     "ESP",
@@ -408,7 +408,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "54'",
+   "clock": "56'",
    "match": "Benfica 5-0 OFI Crete",
    "assocs": [
     "GRE",
@@ -426,7 +426,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "50'",
+   "clock": "52'",
    "match": "AC Milan 3-0 Sunderland",
    "assocs": [
     "ENG",
@@ -435,7 +435,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "55'",
+   "clock": "57'",
    "match": "Sint-Truidense 1-0 Ajax Amsterdam",
    "assocs": [
     "BEL",
@@ -444,8 +444,8 @@
   },
   {
    "competition": "UECL",
-   "clock": "53'",
-   "match": "Brighton & Hove Albion 1-0 AS Monaco",
+   "clock": "56'",
+   "match": "Brighton & Hove Albion 2-0 AS Monaco",
    "assocs": [
     "ENG",
     "FRA"
@@ -453,7 +453,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "54'",
+   "clock": "56'",
    "match": "FC Thun 2-2 KAA Gent",
    "assocs": [
     "BEL"
@@ -461,7 +461,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "55'",
+   "clock": "57'",
    "match": "AGF 0-0 FC Twente",
    "assocs": [
     "NED"
@@ -651,9 +651,9 @@
    "clubs": 5,
    "season": 4.2,
    "total": 46.325,
-   "projected": 46.525,
-   "live_delta": 0.2,
-   "week_delta": 0.4,
+   "projected": 46.725,
+   "live_delta": 0.4,
+   "week_delta": 0.6,
    "played_week": true,
    "rank": 12,
    "rank_confirmed": 12,
