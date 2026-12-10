@@ -2558,7 +2558,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "31'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2656,7 +2656,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "31'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2670,7 +2670,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "30'",
+  "clock": "33'",
   "decided_on_penalties": false
  },
  {
@@ -2684,7 +2684,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "31'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2698,7 +2698,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "30'",
+  "clock": "33'",
   "decided_on_penalties": false
  },
  {
@@ -2712,7 +2712,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "32'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2726,7 +2726,7 @@
   "home_goals": 0,
   "away_goals": 2,
   "status": "live",
-  "clock": "30'",
+  "clock": "32'",
   "decided_on_penalties": false
  },
  {
@@ -2738,9 +2738,9 @@
   "home": "Ararat-Armenia",
   "away": "NEC Nijmegen",
   "home_goals": 1,
-  "away_goals": 0,
+  "away_goals": 1,
   "status": "live",
-  "clock": "31'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2768,7 +2768,7 @@
   "home_goals": 0,
   "away_goals": 2,
   "status": "live",
-  "clock": "32'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2836,9 +2836,9 @@
   "home": "SC Freiburg",
   "away": "Panathinaikos",
   "home_goals": 0,
-  "away_goals": 0,
+  "away_goals": 1,
   "status": "live",
-  "clock": "31'",
+  "clock": "33'",
   "decided_on_penalties": false
  },
  {
@@ -2852,7 +2852,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "30'",
+  "clock": "32'",
   "decided_on_penalties": false
  },
  {
@@ -2866,7 +2866,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "31'",
+  "clock": "33'",
   "decided_on_penalties": false
  },
  {
@@ -2880,7 +2880,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "31'",
+  "clock": "33'",
   "decided_on_penalties": false
  },
  {
@@ -2964,7 +2964,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "31'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2978,7 +2978,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "31'",
+  "clock": "33'",
   "decided_on_penalties": false
  },
  {
@@ -2992,7 +2992,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "31'",
+  "clock": "33'",
   "decided_on_penalties": false
  },
  {
@@ -3006,7 +3006,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "31'",
+  "clock": "33'",
   "decided_on_penalties": false
  },
  {
@@ -3020,7 +3020,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "31'",
+  "clock": "33'",
   "decided_on_penalties": false
  }
 ]
