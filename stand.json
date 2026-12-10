@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:47:50+00:00",
+ "generated_at": "2026-12-10T17:50:18+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
@@ -309,7 +309,7 @@
    "time": "18:45",
    "competition": "UEL",
    "status": "live",
-   "clock": "3'",
+   "clock": "5'",
    "match": "AZ Alkmaar 0-0 SK Sturm Graz",
    "club": "AZ Alkmaar",
    "delta": 0.166
@@ -319,7 +319,7 @@
    "time": "18:45",
    "competition": "UEL",
    "status": "live",
-   "clock": "2'",
+   "clock": "5'",
    "match": "Ararat-Armenia 0-0 NEC Nijmegen",
    "club": "NEC Nijmegen",
    "delta": 0.166
@@ -350,7 +350,7 @@
  "live_matches": [
   {
    "competition": "UEL",
-   "clock": "3'",
+   "clock": "5'",
    "match": "NK Celje 0-0 Olympiacos",
    "assocs": [
     "GRE"
@@ -358,7 +358,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "3'",
+   "clock": "5'",
    "match": "AZ Alkmaar 0-0 SK Sturm Graz",
    "assocs": [
     "NED"
@@ -366,7 +366,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "2'",
+   "clock": "4'",
    "match": "Marseille 0-0 Celta Vigo",
    "assocs": [
     "ESP",
@@ -375,7 +375,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "2'",
+   "clock": "5'",
    "match": "Jagiellonia Bialystok 0-0 Crystal Palace",
    "assocs": [
     "ENG",
@@ -384,7 +384,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "2'",
+   "clock": "4'",
    "match": "Stade Rennais 0-0 Dinamo Zagreb",
    "assocs": [
     "FRA"
@@ -392,15 +392,15 @@
   },
   {
    "competition": "UEL",
-   "clock": "1'",
-   "match": "Hapoel Be'er 0-0 Juventus",
+   "clock": "3'",
+   "match": "Hapoel Be'er 0-1 Juventus",
    "assocs": [
     "ITA"
    ]
   },
   {
    "competition": "UEL",
-   "clock": "2'",
+   "clock": "5'",
    "match": "Ararat-Armenia 0-0 NEC Nijmegen",
    "assocs": [
     "NED"
@@ -408,7 +408,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "2'",
+   "clock": "5'",
    "match": "Anderlecht 0-0 TSG Hoffenheim",
    "assocs": [
     "BEL",
@@ -417,7 +417,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "2'",
+   "clock": "5'",
    "match": "SC Freiburg 0-0 Panathinaikos",
    "assocs": [
     "GER",
@@ -426,7 +426,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "1'",
+   "clock": "4'",
    "match": "Riga FC 0-0 Atalanta",
    "assocs": [
     "ITA"
@@ -434,7 +434,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "2'",
+   "clock": "4'",
    "match": "Getafe 0-0 Inter D'Escaldes",
    "assocs": [
     "ESP"
@@ -442,7 +442,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "2'",
+   "clock": "4'",
    "match": "Trabzonspor 0-0 Jablonec",
    "assocs": [
     "CZE",
@@ -451,7 +451,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "2'",
+   "clock": "5'",
    "match": "SK Brann 0-0 Braga",
    "assocs": [
     "POR"
@@ -481,9 +481,9 @@
    "clubs": 7,
    "season": 9.785,
    "total": 94.017,
-   "projected": 94.303,
-   "live_delta": 0.285,
-   "week_delta": 0.857,
+   "projected": 94.446,
+   "live_delta": 0.428,
+   "week_delta": 1.0,
    "played_week": true,
    "rank": 2,
    "rank_confirmed": 2,
