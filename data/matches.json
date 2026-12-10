@@ -2530,7 +2530,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "55'",
+  "clock": "57'",
   "decided_on_penalties": false
  },
  {
@@ -2544,7 +2544,7 @@
   "home_goals": 2,
   "away_goals": 1,
   "status": "live",
-  "clock": "58'",
+  "clock": "60'",
   "decided_on_penalties": false
  },
  {
@@ -2572,7 +2572,7 @@
   "home_goals": 2,
   "away_goals": 2,
   "status": "live",
-  "clock": "57'",
+  "clock": "59'",
   "decided_on_penalties": false
  },
  {
@@ -2586,7 +2586,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "56'",
+  "clock": "58'",
   "decided_on_penalties": false
  },
  {
@@ -2600,7 +2600,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "56'",
+  "clock": "59'",
   "decided_on_penalties": false
  },
  {
@@ -2614,7 +2614,7 @@
   "home_goals": 5,
   "away_goals": 0,
   "status": "live",
-  "clock": "56'",
+  "clock": "59'",
   "decided_on_penalties": false
  },
  {
@@ -2642,7 +2642,7 @@
   "home_goals": 3,
   "away_goals": 0,
   "status": "live",
-  "clock": "52'",
+  "clock": "55'",
   "decided_on_penalties": false
  },
  {
@@ -2754,7 +2754,7 @@
   "home_goals": 2,
   "away_goals": 1,
   "status": "live",
-  "clock": "56'",
+  "clock": "59'",
   "decided_on_penalties": false
  },
  {
@@ -2782,7 +2782,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "56'",
+  "clock": "58'",
   "decided_on_penalties": false
  },
  {
@@ -2793,10 +2793,10 @@
   "stage": "LP",
   "home": "Egnatia",
   "away": "Kauno Zalgiris",
-  "home_goals": 1,
+  "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "57'",
+  "clock": "59'",
   "decided_on_penalties": false
  },
  {
@@ -2810,7 +2810,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "57'",
+  "clock": "59'",
   "decided_on_penalties": false
  },
  {
@@ -2824,7 +2824,7 @@
   "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "56'",
+  "clock": "59'",
   "decided_on_penalties": false
  },
  {
@@ -2908,7 +2908,7 @@
   "home_goals": 0,
   "away_goals": 2,
   "status": "live",
-  "clock": "54'",
+  "clock": "56'",
   "decided_on_penalties": false
  },
  {
@@ -2922,7 +2922,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "59'",
+  "clock": "61'",
   "decided_on_penalties": false
  },
  {
@@ -2936,7 +2936,7 @@
   "home_goals": 2,
   "away_goals": 2,
   "status": "live",
-  "clock": "56'",
+  "clock": "58'",
   "decided_on_penalties": false
  },
  {
@@ -2950,7 +2950,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "57'",
+  "clock": "60'",
   "decided_on_penalties": false
  },
  {
