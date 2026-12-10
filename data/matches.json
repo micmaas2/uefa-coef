@@ -2530,7 +2530,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "6'",
+  "clock": "9'",
   "decided_on_penalties": false
  },
  {
@@ -2544,7 +2544,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "7'",
+  "clock": "9'",
   "decided_on_penalties": false
  },
  {
@@ -2569,10 +2569,10 @@
   "stage": "LP",
   "home": "AFC Bournemouth",
   "away": "Viktoria Plzen",
-  "home_goals": 0,
+  "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "7'",
+  "clock": "9'",
   "decided_on_penalties": false
  },
  {
@@ -2586,7 +2586,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "6'",
+  "clock": "9'",
   "decided_on_penalties": false
  },
  {
@@ -2600,7 +2600,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "7'",
+  "clock": "9'",
   "decided_on_penalties": false
  },
  {
@@ -2611,10 +2611,10 @@
   "stage": "LP",
   "home": "Benfica",
   "away": "OFI Crete",
-  "home_goals": 0,
+  "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "6'",
+  "clock": "9'",
   "decided_on_penalties": false
  },
  {
@@ -2642,7 +2642,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "5'",
+  "clock": "7'",
   "decided_on_penalties": false
  },
  {
@@ -2751,10 +2751,10 @@
   "stage": "LP",
   "home": "Levski Sofia",
   "away": "Lillestrom",
-  "home_goals": 0,
+  "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "6'",
+  "clock": "9'",
   "decided_on_penalties": false
  },
  {
@@ -2782,7 +2782,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "5'",
+  "clock": "7'",
   "decided_on_penalties": false
  },
  {
@@ -2796,7 +2796,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "6'",
+  "clock": "9'",
   "decided_on_penalties": false
  },
  {
@@ -2810,7 +2810,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "6'",
+  "clock": "9'",
   "decided_on_penalties": false
  },
  {
@@ -2821,10 +2821,10 @@
   "stage": "LP",
   "home": "Brighton & Hove Albion",
   "away": "AS Monaco",
-  "home_goals": 0,
+  "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "7'",
+  "clock": "9'",
   "decided_on_penalties": false
  },
  {
@@ -2908,7 +2908,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "7'",
+  "clock": "9'",
   "decided_on_penalties": false
  },
  {
@@ -2922,7 +2922,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "7'",
+  "clock": "9'",
   "decided_on_penalties": false
  },
  {
@@ -2936,7 +2936,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "6'",
+  "clock": "9'",
   "decided_on_penalties": false
  },
  {
@@ -2950,7 +2950,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "6'",
+  "clock": "9'",
   "decided_on_penalties": false
  },
  {
