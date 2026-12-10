@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:38:49+00:00",
+ "generated_at": "2026-12-10T18:48:42+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
@@ -309,7 +309,7 @@
    "time": "18:45",
    "competition": "UEL",
    "status": "live",
-   "clock": "HT",
+   "clock": "46'",
    "match": "AZ Alkmaar 0-0 SK Sturm Graz",
    "club": "AZ Alkmaar",
    "delta": 0.166
@@ -350,7 +350,7 @@
  "live_matches": [
   {
    "competition": "UEL",
-   "clock": "HT",
+   "clock": "47'",
    "match": "NK Celje 1-0 Olympiacos",
    "assocs": [
     "GRE"
@@ -358,7 +358,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "HT",
+   "clock": "46'",
    "match": "AZ Alkmaar 0-0 SK Sturm Graz",
    "assocs": [
     "NED"
@@ -408,7 +408,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "HT",
+   "clock": "47'",
    "match": "Anderlecht 0-3 TSG Hoffenheim",
    "assocs": [
     "BEL",
@@ -417,7 +417,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "HT",
+   "clock": "46'",
    "match": "SC Freiburg 0-1 Panathinaikos",
    "assocs": [
     "GER",
@@ -426,7 +426,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "HT",
+   "clock": "46'",
    "match": "Riga FC 0-2 Atalanta",
    "assocs": [
     "ITA"
@@ -451,7 +451,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "HT",
+   "clock": "46'",
    "match": "SK Brann 0-0 Braga",
    "assocs": [
     "POR"
