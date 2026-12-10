@@ -2530,7 +2530,7 @@
   "home_goals": 2,
   "away_goals": 2,
   "status": "live",
-  "clock": "88'",
+  "clock": "90'+1'",
   "decided_on_penalties": false
  },
  {
@@ -2544,7 +2544,7 @@
   "home_goals": 2,
   "away_goals": 1,
   "status": "live",
-  "clock": "90'+1'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  },
  {
@@ -2572,7 +2572,7 @@
   "home_goals": 2,
   "away_goals": 3,
   "status": "live",
-  "clock": "90'",
+  "clock": "90'+2'",
   "decided_on_penalties": false
  },
  {
@@ -2586,7 +2586,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "89'",
+  "clock": "90'+2'",
   "decided_on_penalties": false
  },
  {
@@ -2597,10 +2597,10 @@
   "stage": "LP",
   "home": "Real Sociedad",
   "away": "Torreense",
-  "home_goals": 3,
+  "home_goals": 4,
   "away_goals": 2,
   "status": "live",
-  "clock": "89'",
+  "clock": "90'+2'",
   "decided_on_penalties": false
  },
  {
@@ -2614,7 +2614,7 @@
   "home_goals": 6,
   "away_goals": 1,
   "status": "live",
-  "clock": "89'",
+  "clock": "90'+2'",
   "decided_on_penalties": false
  },
  {
@@ -2628,7 +2628,7 @@
   "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "75'",
+  "clock": "77'",
   "decided_on_penalties": false
  },
  {
@@ -2642,7 +2642,7 @@
   "home_goals": 3,
   "away_goals": 0,
   "status": "live",
-  "clock": "86'",
+  "clock": "88'",
   "decided_on_penalties": false
  },
  {
@@ -2751,10 +2751,10 @@
   "stage": "LP",
   "home": "Levski Sofia",
   "away": "Lillestrom",
-  "home_goals": 2,
+  "home_goals": 3,
   "away_goals": 3,
   "status": "live",
-  "clock": "89'",
+  "clock": "90'+2'",
   "decided_on_penalties": false
  },
  {
@@ -2782,7 +2782,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "89'",
+  "clock": "90'+1'",
   "decided_on_penalties": false
  },
  {
@@ -2796,7 +2796,7 @@
   "home_goals": 2,
   "away_goals": 1,
   "status": "live",
-  "clock": "90'",
+  "clock": "90'+2'",
   "decided_on_penalties": false
  },
  {
@@ -2810,7 +2810,7 @@
   "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "90'",
+  "clock": "90'+2'",
   "decided_on_penalties": false
  },
  {
@@ -2824,7 +2824,7 @@
   "home_goals": 2,
   "away_goals": 2,
   "status": "live",
-  "clock": "89'",
+  "clock": "90'+2'",
   "decided_on_penalties": false
  },
  {
@@ -2908,7 +2908,7 @@
   "home_goals": 0,
   "away_goals": 4,
   "status": "live",
-  "clock": "86'",
+  "clock": "89'",
   "decided_on_penalties": false
  },
  {
@@ -2922,7 +2922,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "90'+2'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  },
  {
@@ -2936,7 +2936,7 @@
   "home_goals": 2,
   "away_goals": 3,
   "status": "live",
-  "clock": "89'",
+  "clock": "90'+2'",
   "decided_on_penalties": false
  },
  {
@@ -2950,7 +2950,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "90'",
+  "clock": "90'+3'",
   "decided_on_penalties": false
  },
  {
