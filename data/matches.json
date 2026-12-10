@@ -2530,7 +2530,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "36'",
+  "clock": "39'",
   "decided_on_penalties": false
  },
  {
@@ -2542,9 +2542,9 @@
   "home": "Lech Poznan",
   "away": "Ferencvaros",
   "home_goals": 1,
-  "away_goals": 0,
+  "away_goals": 1,
   "status": "live",
-  "clock": "37'",
+  "clock": "39'",
   "decided_on_penalties": false
  },
  {
@@ -2572,7 +2572,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "37'",
+  "clock": "39'",
   "decided_on_penalties": false
  },
  {
@@ -2586,7 +2586,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "37'",
+  "clock": "39'",
   "decided_on_penalties": false
  },
  {
@@ -2600,7 +2600,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "36'",
+  "clock": "39'",
   "decided_on_penalties": false
  },
  {
@@ -2614,7 +2614,7 @@
   "home_goals": 3,
   "away_goals": 0,
   "status": "live",
-  "clock": "36'",
+  "clock": "39'",
   "decided_on_penalties": false
  },
  {
@@ -2628,7 +2628,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "22'",
+  "clock": "24'",
   "decided_on_penalties": false
  },
  {
@@ -2639,10 +2639,10 @@
   "stage": "LP",
   "home": "AC Milan",
   "away": "Sunderland",
-  "home_goals": 1,
+  "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "35'",
+  "clock": "37'",
   "decided_on_penalties": false
  },
  {
@@ -2754,7 +2754,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "37'",
+  "clock": "39'",
   "decided_on_penalties": false
  },
  {
@@ -2782,7 +2782,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "36'",
+  "clock": "38'",
   "decided_on_penalties": false
  },
  {
@@ -2796,7 +2796,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "37'",
+  "clock": "39'",
   "decided_on_penalties": false
  },
  {
@@ -2810,7 +2810,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "36'",
+  "clock": "39'",
   "decided_on_penalties": false
  },
  {
@@ -2824,7 +2824,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "37'",
+  "clock": "39'",
   "decided_on_penalties": false
  },
  {
@@ -2908,7 +2908,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "37'",
+  "clock": "39'",
   "decided_on_penalties": false
  },
  {
@@ -2922,7 +2922,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "37'",
+  "clock": "39'",
   "decided_on_penalties": false
  },
  {
@@ -2936,7 +2936,7 @@
   "home_goals": 2,
   "away_goals": 2,
   "status": "live",
-  "clock": "37'",
+  "clock": "39'",
   "decided_on_penalties": false
  },
  {
@@ -2950,7 +2950,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "37'",
+  "clock": "39'",
   "decided_on_penalties": false
  },
  {
