@@ -2655,8 +2655,8 @@
   "away": "SK Sturm Graz",
   "home_goals": 1,
   "away_goals": 0,
-  "status": "live",
-  "clock": "90'+3'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2670,7 +2670,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "90'+2'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  },
  {
@@ -2684,7 +2684,7 @@
   "home_goals": 2,
   "away_goals": 2,
   "status": "live",
-  "clock": "88'",
+  "clock": "90'",
   "decided_on_penalties": false
  },
  {
@@ -2698,7 +2698,7 @@
   "home_goals": 2,
   "away_goals": 1,
   "status": "live",
-  "clock": "90'+2'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  },
  {
@@ -2711,8 +2711,8 @@
   "away": "Celtic",
   "home_goals": 2,
   "away_goals": 3,
-  "status": "live",
-  "clock": "90'+2'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2726,7 +2726,7 @@
   "home_goals": 1,
   "away_goals": 5,
   "status": "live",
-  "clock": "90'+1'",
+  "clock": "90'+3'",
   "decided_on_penalties": false
  },
  {
@@ -2740,7 +2740,7 @@
   "home_goals": 2,
   "away_goals": 3,
   "status": "live",
-  "clock": "90'+2'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  },
  {
@@ -2767,8 +2767,8 @@
   "away": "TSG Hoffenheim",
   "home_goals": 1,
   "away_goals": 4,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2837,8 +2837,8 @@
   "away": "Panathinaikos",
   "home_goals": 2,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+3'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2850,9 +2850,9 @@
   "home": "Riga FC",
   "away": "Atalanta",
   "home_goals": 1,
-  "away_goals": 5,
-  "status": "live",
-  "clock": "90'+3'",
+  "away_goals": 6,
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2866,7 +2866,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "90'+4'",
+  "clock": "90'+6'",
   "decided_on_penalties": false
  },
  {
@@ -2880,7 +2880,7 @@
   "home_goals": 4,
   "away_goals": 1,
   "status": "live",
-  "clock": "90'+1'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  },
  {
@@ -2961,10 +2961,10 @@
   "stage": "LP",
   "home": "Trabzonspor",
   "away": "Jablonec",
-  "home_goals": 1,
+  "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "90'",
+  "clock": "90'+2'",
   "decided_on_penalties": false
  },
  {
@@ -2977,8 +2977,8 @@
   "away": "Braga",
   "home_goals": 1,
   "away_goals": 0,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2992,7 +2992,7 @@
   "home_goals": 0,
   "away_goals": 4,
   "status": "live",
-  "clock": "90'",
+  "clock": "90'+2'",
   "decided_on_penalties": false
  },
  {
@@ -3006,7 +3006,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "90'+2'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  },
  {
@@ -3019,8 +3019,8 @@
   "away": "FC Lugano",
   "home_goals": 1,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+2'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  }
 ]
