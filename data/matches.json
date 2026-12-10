@@ -2529,8 +2529,8 @@
   "away": "Union St.-Gilloise",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "2'",
   "decided_on_penalties": false
  },
  {
@@ -2544,7 +2544,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "1'",
+  "clock": "4'",
   "decided_on_penalties": false
  },
  {
@@ -2572,7 +2572,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "1'",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {
@@ -2585,8 +2585,8 @@
   "away": "Sparta Prague",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {
@@ -2599,8 +2599,8 @@
   "away": "Torreense",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {
@@ -2613,8 +2613,8 @@
   "away": "OFI Crete",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {
@@ -2641,8 +2641,8 @@
   "away": "Sunderland",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "2'",
   "decided_on_penalties": false
  },
  {
@@ -2754,7 +2754,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "1'",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {
@@ -2781,8 +2781,8 @@
   "away": "Pafos",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "2'",
   "decided_on_penalties": false
  },
  {
@@ -2795,8 +2795,8 @@
   "away": "Kauno Zalgiris",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "pre",
-  "clock": "Scheduled",
+  "status": "live",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {
@@ -2810,7 +2810,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "1'",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {
@@ -2824,7 +2824,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "1'",
+  "clock": "4'",
   "decided_on_penalties": false
  },
  {
@@ -2908,7 +2908,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "1'",
+  "clock": "4'",
   "decided_on_penalties": false
  },
  {
@@ -2922,7 +2922,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "1'",
+  "clock": "4'",
   "decided_on_penalties": false
  },
  {
@@ -2936,7 +2936,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "1'",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {
@@ -2950,7 +2950,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "1'",
+  "clock": "3'",
   "decided_on_penalties": false
  },
  {
