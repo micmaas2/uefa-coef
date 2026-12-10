@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:53:09+00:00",
+ "generated_at": "2026-12-10T21:55:30+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
@@ -202,7 +202,7 @@
    {
     "date": "2026-12-10",
     "competition": "UECL",
-    "status": "live",
+    "status": "final",
     "match": "Sint-Truidense 2-0 Ajax Amsterdam",
     "club": "Ajax Amsterdam",
     "delta": 0.0
@@ -238,10 +238,10 @@
    "assoc": "BEL",
    "name": "België",
    "clubs": 5,
-   "season": 9.6,
-   "total": 65.25,
+   "season": 10.6,
+   "total": 66.25,
    "projected": 66.25,
-   "live_delta": 1.0,
+   "live_delta": 0.0,
    "week_delta": 1.0,
    "played_week": true,
    "rank": 7,
@@ -344,8 +344,8 @@
    "date": "2026-12-10",
    "time": "21:00",
    "competition": "UECL",
-   "status": "live",
-   "clock": "90'+5'",
+   "status": "final",
+   "clock": "FT",
    "match": "Sint-Truidense 2-0 Ajax Amsterdam",
    "club": "Ajax Amsterdam",
    "delta": 0.0
@@ -365,16 +365,7 @@
  "live_matches": [
   {
    "competition": "UEL",
-   "clock": "90'+3'",
-   "match": "Lyon 2-2 Union St.-Gilloise",
-   "assocs": [
-    "BEL",
-    "FRA"
-   ]
-  },
-  {
-   "competition": "UEL",
-   "clock": "90'+5'",
+   "clock": "90'+8'",
    "match": "AFC Bournemouth 2-3 Viktoria Plzen",
    "assocs": [
     "CZE",
@@ -383,24 +374,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "90'+4'",
-   "match": "RB Salzburg 1-0 Sparta Prague",
-   "assocs": [
-    "CZE"
-   ]
-  },
-  {
-   "competition": "UEL",
-   "clock": "90'+4'",
-   "match": "Real Sociedad 3-2 Torreense",
-   "assocs": [
-    "ESP",
-    "POR"
-   ]
-  },
-  {
-   "competition": "UEL",
-   "clock": "80'",
+   "clock": "83'",
    "match": "Bayer Leverkusen 2-0 Besiktas",
    "assocs": [
     "GER",
@@ -409,37 +383,11 @@
   },
   {
    "competition": "UEL",
-   "clock": "90'+1'",
+   "clock": "90'+3'",
    "match": "AC Milan 3-0 Sunderland",
    "assocs": [
     "ENG",
     "ITA"
-   ]
-  },
-  {
-   "competition": "UECL",
-   "clock": "90'+5'",
-   "match": "Sint-Truidense 2-0 Ajax Amsterdam",
-   "assocs": [
-    "BEL",
-    "NED"
-   ]
-  },
-  {
-   "competition": "UECL",
-   "clock": "90'+4'",
-   "match": "Brighton & Hove Albion 2-2 AS Monaco",
-   "assocs": [
-    "ENG",
-    "FRA"
-   ]
-  },
-  {
-   "competition": "UECL",
-   "clock": "90'+4'",
-   "match": "FC Thun 2-3 KAA Gent",
-   "assocs": [
-    "BEL"
    ]
   }
  ],
@@ -448,10 +396,10 @@
    "assoc": "ENG",
    "name": "Engeland",
    "clubs": 9,
-   "season": 10.833,
-   "total": 109.352,
+   "season": 10.944,
+   "total": 109.463,
    "projected": 109.463,
-   "live_delta": 0.111,
+   "live_delta": 0.0,
    "week_delta": 0.444,
    "played_week": true,
    "rank": 1,
@@ -480,10 +428,10 @@
    "assoc": "ESP",
    "name": "Spanje",
    "clubs": 8,
-   "season": 10.5,
-   "total": 89.118,
+   "season": 10.75,
+   "total": 89.368,
    "projected": 89.368,
-   "live_delta": 0.25,
+   "live_delta": 0.0,
    "week_delta": 1.625,
    "played_week": true,
    "rank": 3,
@@ -512,10 +460,10 @@
    "assoc": "FRA",
    "name": "Frankrijk",
    "clubs": 7,
-   "season": 9.499,
-   "total": 74.581,
+   "season": 9.785,
+   "total": 74.867,
    "projected": 74.867,
-   "live_delta": 0.285,
+   "live_delta": 0.0,
    "week_delta": 1.428,
    "played_week": true,
    "rank": 5,
@@ -544,10 +492,10 @@
    "assoc": "BEL",
    "name": "België",
    "clubs": 5,
-   "season": 9.6,
-   "total": 65.25,
+   "season": 10.6,
+   "total": 66.25,
    "projected": 66.25,
-   "live_delta": 1.0,
+   "live_delta": 0.0,
    "week_delta": 1.0,
    "played_week": true,
    "rank": 7,

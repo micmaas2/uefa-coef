@@ -2529,8 +2529,8 @@
   "away": "Union St.-Gilloise",
   "home_goals": 2,
   "away_goals": 2,
-  "status": "live",
-  "clock": "90'+3'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2572,7 +2572,7 @@
   "home_goals": 2,
   "away_goals": 3,
   "status": "live",
-  "clock": "90'+5'",
+  "clock": "90'+8'",
   "decided_on_penalties": false
  },
  {
@@ -2585,8 +2585,8 @@
   "away": "Sparta Prague",
   "home_goals": 1,
   "away_goals": 0,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2599,8 +2599,8 @@
   "away": "Torreense",
   "home_goals": 3,
   "away_goals": 2,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2628,7 +2628,7 @@
   "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "80'",
+  "clock": "83'",
   "decided_on_penalties": false
  },
  {
@@ -2642,7 +2642,7 @@
   "home_goals": 3,
   "away_goals": 0,
   "status": "live",
-  "clock": "90'+1'",
+  "clock": "90'+3'",
   "decided_on_penalties": false
  },
  {
@@ -2753,8 +2753,8 @@
   "away": "Lillestrom",
   "home_goals": 3,
   "away_goals": 3,
-  "status": "live",
-  "clock": "90'+5'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2781,8 +2781,8 @@
   "away": "Pafos",
   "home_goals": 0,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2795,8 +2795,8 @@
   "away": "Kauno Zalgiris",
   "home_goals": 3,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+5'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2809,8 +2809,8 @@
   "away": "Ajax Amsterdam",
   "home_goals": 2,
   "away_goals": 0,
-  "status": "live",
-  "clock": "90'+5'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2823,8 +2823,8 @@
   "away": "AS Monaco",
   "home_goals": 2,
   "away_goals": 2,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2907,8 +2907,8 @@
   "away": "FC Nordsjælland",
   "home_goals": 0,
   "away_goals": 4,
-  "status": "live",
-  "clock": "90'+1'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2935,8 +2935,8 @@
   "away": "KAA Gent",
   "home_goals": 2,
   "away_goals": 3,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
