@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:59:58+00:00",
+ "generated_at": "2026-12-10T18:02:23+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
@@ -309,7 +309,7 @@
    "time": "18:45",
    "competition": "UEL",
    "status": "live",
-   "clock": "15'",
+   "clock": "17'",
    "match": "AZ Alkmaar 0-0 SK Sturm Graz",
    "club": "AZ Alkmaar",
    "delta": 0.166
@@ -319,7 +319,7 @@
    "time": "18:45",
    "competition": "UEL",
    "status": "live",
-   "clock": "14'",
+   "clock": "17'",
    "match": "Ararat-Armenia 1-0 NEC Nijmegen",
    "club": "NEC Nijmegen",
    "delta": 0.0
@@ -350,7 +350,7 @@
  "live_matches": [
   {
    "competition": "UEL",
-   "clock": "15'",
+   "clock": "17'",
    "match": "NK Celje 0-0 Olympiacos",
    "assocs": [
     "GRE"
@@ -358,7 +358,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "15'",
+   "clock": "17'",
    "match": "AZ Alkmaar 0-0 SK Sturm Graz",
    "assocs": [
     "NED"
@@ -366,7 +366,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "14'",
+   "clock": "16'",
    "match": "Marseille 0-0 Celta Vigo",
    "assocs": [
     "ESP",
@@ -375,8 +375,8 @@
   },
   {
    "competition": "UEL",
-   "clock": "14'",
-   "match": "Jagiellonia Bialystok 0-0 Crystal Palace",
+   "clock": "17'",
+   "match": "Jagiellonia Bialystok 0-1 Crystal Palace",
    "assocs": [
     "ENG",
     "POL"
@@ -384,15 +384,15 @@
   },
   {
    "competition": "UEL",
-   "clock": "14'",
-   "match": "Stade Rennais 0-0 Dinamo Zagreb",
+   "clock": "16'",
+   "match": "Stade Rennais 0-1 Dinamo Zagreb",
    "assocs": [
     "FRA"
    ]
   },
   {
    "competition": "UEL",
-   "clock": "12'",
+   "clock": "15'",
    "match": "Hapoel Be'er 0-2 Juventus",
    "assocs": [
     "ITA"
@@ -400,7 +400,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "14'",
+   "clock": "17'",
    "match": "Ararat-Armenia 1-0 NEC Nijmegen",
    "assocs": [
     "NED"
@@ -408,7 +408,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "14'",
+   "clock": "17'",
    "match": "Anderlecht 0-0 TSG Hoffenheim",
    "assocs": [
     "BEL",
@@ -417,7 +417,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "14'",
+   "clock": "17'",
    "match": "SC Freiburg 0-0 Panathinaikos",
    "assocs": [
     "GER",
@@ -426,15 +426,15 @@
   },
   {
    "competition": "UECL",
-   "clock": "13'",
-   "match": "Riga FC 0-0 Atalanta",
+   "clock": "16'",
+   "match": "Riga FC 0-1 Atalanta",
    "assocs": [
     "ITA"
    ]
   },
   {
    "competition": "UECL",
-   "clock": "14'",
+   "clock": "16'",
    "match": "Getafe 0-0 Inter D'Escaldes",
    "assocs": [
     "ESP"
@@ -442,7 +442,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "14'",
+   "clock": "16'",
    "match": "Trabzonspor 0-0 Jablonec",
    "assocs": [
     "CZE",
@@ -451,7 +451,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "14'",
+   "clock": "17'",
    "match": "SK Brann 0-0 Braga",
    "assocs": [
     "POR"
@@ -465,9 +465,9 @@
    "clubs": 9,
    "season": 10.722,
    "total": 109.241,
-   "projected": 109.352,
-   "live_delta": 0.111,
-   "week_delta": 0.333,
+   "projected": 109.463,
+   "live_delta": 0.222,
+   "week_delta": 0.444,
    "played_week": true,
    "rank": 1,
    "rank_confirmed": 1,
@@ -481,9 +481,9 @@
    "clubs": 7,
    "season": 9.785,
    "total": 94.017,
-   "projected": 94.446,
-   "live_delta": 0.428,
-   "week_delta": 1.0,
+   "projected": 94.588,
+   "live_delta": 0.571,
+   "week_delta": 1.142,
    "played_week": true,
    "rank": 2,
    "rank_confirmed": 2,
@@ -529,13 +529,13 @@
    "clubs": 7,
    "season": 9.071,
    "total": 74.153,
-   "projected": 74.438,
-   "live_delta": 0.285,
-   "week_delta": 1.0,
+   "projected": 74.296,
+   "live_delta": 0.142,
+   "week_delta": 0.857,
    "played_week": true,
    "rank": 5,
    "rank_confirmed": 5,
-   "week_start_total": 73.438,
+   "week_start_total": 73.439,
    "rank_week_start": 5,
    "rank_change": 0
   },
@@ -641,9 +641,9 @@
    "clubs": 5,
    "season": 4.0,
    "total": 46.125,
-   "projected": 46.325,
-   "live_delta": 0.2,
-   "week_delta": 0.2,
+   "projected": 46.125,
+   "live_delta": 0.0,
+   "week_delta": 0.0,
    "played_week": true,
    "rank": 12,
    "rank_confirmed": 12,
