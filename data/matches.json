@@ -2572,7 +2572,7 @@
   "home_goals": 2,
   "away_goals": 3,
   "status": "live",
-  "clock": "90'+8'",
+  "clock": "90'+10'",
   "decided_on_penalties": false
  },
  {
@@ -2628,7 +2628,7 @@
   "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "83'",
+  "clock": "85'",
   "decided_on_penalties": false
  },
  {
@@ -2641,8 +2641,8 @@
   "away": "Sunderland",
   "home_goals": 3,
   "away_goals": 0,
-  "status": "live",
-  "clock": "90'+3'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
