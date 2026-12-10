@@ -2683,8 +2683,8 @@
   "away": "Crystal Palace",
   "home_goals": 2,
   "away_goals": 2,
-  "status": "live",
-  "clock": "90'+2'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2697,8 +2697,8 @@
   "away": "Dinamo Zagreb",
   "home_goals": 2,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+7'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
