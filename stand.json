@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:37:51+00:00",
+ "generated_at": "2026-12-10T19:40:11+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
@@ -11,12 +11,12 @@
   "rank_confirmed": 8,
   "rank_week_start": 8,
   "rank_change": 0,
-  "total": 57.895,
+  "total": 58.229,
   "projected": 58.229,
-  "season": 9.166,
+  "season": 9.5,
   "clubs": 6,
   "week_start_total": 57.396,
-  "live_delta": 0.333,
+  "live_delta": 0.0,
   "week_delta": 0.833,
   "gap_up": 7.021,
   "gap_up_to": "België",
@@ -194,7 +194,7 @@
    {
     "date": "2026-12-10",
     "competition": "UEL",
-    "status": "live",
+    "status": "final",
     "match": "Ararat-Armenia 2-3 NEC Nijmegen",
     "club": "NEC Nijmegen",
     "delta": 0.333
@@ -238,10 +238,10 @@
    "assoc": "NED",
    "name": "Nederland",
    "clubs": 6,
-   "season": 9.166,
-   "total": 57.895,
+   "season": 9.5,
+   "total": 58.229,
    "projected": 58.229,
-   "live_delta": 0.333,
+   "live_delta": 0.0,
    "week_delta": 0.833,
    "played_week": true,
    "rank": 8,
@@ -254,10 +254,10 @@
    "assoc": "TUR",
    "name": "Turkije",
    "clubs": 5,
-   "season": 9.9,
-   "total": 55.075,
+   "season": 10.3,
+   "total": 55.475,
    "projected": 55.475,
-   "live_delta": 0.4,
+   "live_delta": 0.0,
    "week_delta": 0.8,
    "played_week": true,
    "rank": 9,
@@ -318,8 +318,8 @@
    "date": "2026-12-10",
    "time": "18:45",
    "competition": "UEL",
-   "status": "live",
-   "clock": "90'+4'",
+   "status": "final",
+   "clock": "FT",
    "match": "Ararat-Armenia 2-3 NEC Nijmegen",
    "club": "NEC Nijmegen",
    "delta": 0.333
@@ -350,16 +350,7 @@
  "live_matches": [
   {
    "competition": "UEL",
-   "clock": "90'+4'",
-   "match": "Marseille 1-1 Celta Vigo",
-   "assocs": [
-    "ESP",
-    "FRA"
-   ]
-  },
-  {
-   "competition": "UEL",
-   "clock": "90'",
+   "clock": "90'+2'",
    "match": "Jagiellonia Bialystok 2-2 Crystal Palace",
    "assocs": [
     "ENG",
@@ -368,43 +359,10 @@
   },
   {
    "competition": "UEL",
-   "clock": "90'+4'",
+   "clock": "90'+7'",
    "match": "Stade Rennais 2-1 Dinamo Zagreb",
    "assocs": [
     "FRA"
-   ]
-  },
-  {
-   "competition": "UEL",
-   "clock": "90'+3'",
-   "match": "Hapoel Be'er 1-5 Juventus",
-   "assocs": [
-    "ITA"
-   ]
-  },
-  {
-   "competition": "UEL",
-   "clock": "90'+4'",
-   "match": "Ararat-Armenia 2-3 NEC Nijmegen",
-   "assocs": [
-    "NED"
-   ]
-  },
-  {
-   "competition": "UECL",
-   "clock": "90'+4'",
-   "match": "Getafe 4-1 Inter D'Escaldes",
-   "assocs": [
-    "ESP"
-   ]
-  },
-  {
-   "competition": "UECL",
-   "clock": "90'+2'",
-   "match": "Trabzonspor 2-0 Jablonec",
-   "assocs": [
-    "CZE",
-    "TUR"
    ]
   }
  ],
@@ -429,10 +387,10 @@
    "assoc": "ITA",
    "name": "Italië",
    "clubs": 7,
-   "season": 10.071,
-   "total": 94.303,
+   "season": 10.356,
+   "total": 94.588,
    "projected": 94.588,
-   "live_delta": 0.285,
+   "live_delta": 0.0,
    "week_delta": 1.142,
    "played_week": true,
    "rank": 2,
@@ -445,10 +403,10 @@
    "assoc": "ESP",
    "name": "Spanje",
    "clubs": 8,
-   "season": 10.125,
-   "total": 88.743,
+   "season": 10.5,
+   "total": 89.118,
    "projected": 89.118,
-   "live_delta": 0.375,
+   "live_delta": 0.0,
    "week_delta": 1.375,
    "played_week": true,
    "rank": 3,
@@ -477,10 +435,10 @@
    "assoc": "FRA",
    "name": "Frankrijk",
    "clubs": 7,
-   "season": 9.071,
-   "total": 74.153,
+   "season": 9.214,
+   "total": 74.296,
    "projected": 74.581,
-   "live_delta": 0.428,
+   "live_delta": 0.285,
    "week_delta": 1.142,
    "played_week": true,
    "rank": 5,
@@ -525,10 +483,10 @@
    "assoc": "NED",
    "name": "Nederland",
    "clubs": 6,
-   "season": 9.166,
-   "total": 57.895,
+   "season": 9.5,
+   "total": 58.229,
    "projected": 58.229,
-   "live_delta": 0.333,
+   "live_delta": 0.0,
    "week_delta": 0.833,
    "played_week": true,
    "rank": 8,
@@ -541,10 +499,10 @@
    "assoc": "TUR",
    "name": "Turkije",
    "clubs": 5,
-   "season": 9.9,
-   "total": 55.075,
+   "season": 10.3,
+   "total": 55.475,
    "projected": 55.475,
-   "live_delta": 0.4,
+   "live_delta": 0.0,
    "week_delta": 0.8,
    "played_week": true,
    "rank": 9,

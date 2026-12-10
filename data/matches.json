@@ -2669,8 +2669,8 @@
   "away": "Celta Vigo",
   "home_goals": 1,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2684,7 +2684,7 @@
   "home_goals": 2,
   "away_goals": 2,
   "status": "live",
-  "clock": "90'",
+  "clock": "90'+2'",
   "decided_on_penalties": false
  },
  {
@@ -2698,7 +2698,7 @@
   "home_goals": 2,
   "away_goals": 1,
   "status": "live",
-  "clock": "90'+4'",
+  "clock": "90'+7'",
   "decided_on_penalties": false
  },
  {
@@ -2725,8 +2725,8 @@
   "away": "Juventus",
   "home_goals": 1,
   "away_goals": 5,
-  "status": "live",
-  "clock": "90'+3'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2739,8 +2739,8 @@
   "away": "NEC Nijmegen",
   "home_goals": 2,
   "away_goals": 3,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2865,8 +2865,8 @@
   "away": "CSKA Sofia",
   "home_goals": 0,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+6'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2879,8 +2879,8 @@
   "away": "Inter D'Escaldes",
   "home_goals": 4,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2963,8 +2963,8 @@
   "away": "Jablonec",
   "home_goals": 2,
   "away_goals": 0,
-  "status": "live",
-  "clock": "90'+2'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2991,8 +2991,8 @@
   "away": "FC Midtjylland",
   "home_goals": 0,
   "away_goals": 4,
-  "status": "live",
-  "clock": "90'+2'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -3005,8 +3005,8 @@
   "away": "Red Star Belgrade",
   "home_goals": 0,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
