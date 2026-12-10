@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:28:38+00:00",
+ "generated_at": "2026-12-10T19:30:53+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
@@ -309,7 +309,7 @@
    "time": "18:45",
    "competition": "UEL",
    "status": "live",
-   "clock": "86'",
+   "clock": "88'",
    "match": "AZ Alkmaar 1-0 SK Sturm Graz",
    "club": "AZ Alkmaar",
    "delta": 0.333
@@ -319,7 +319,7 @@
    "time": "18:45",
    "competition": "UEL",
    "status": "live",
-   "clock": "85'",
+   "clock": "88'",
    "match": "Ararat-Armenia 2-2 NEC Nijmegen",
    "club": "NEC Nijmegen",
    "delta": 0.166
@@ -350,7 +350,7 @@
  "live_matches": [
   {
    "competition": "UEL",
-   "clock": "87'",
+   "clock": "89'",
    "match": "NK Celje 1-1 Olympiacos",
    "assocs": [
     "GRE"
@@ -358,7 +358,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "86'",
+   "clock": "88'",
    "match": "AZ Alkmaar 1-0 SK Sturm Graz",
    "assocs": [
     "NED"
@@ -366,7 +366,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "85'",
+   "clock": "87'",
    "match": "Marseille 1-1 Celta Vigo",
    "assocs": [
     "ESP",
@@ -375,7 +375,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "81'",
+   "clock": "83'",
    "match": "Jagiellonia Bialystok 2-2 Crystal Palace",
    "assocs": [
     "ENG",
@@ -384,15 +384,15 @@
   },
   {
    "competition": "UEL",
-   "clock": "85'",
-   "match": "Stade Rennais 3-1 Dinamo Zagreb",
+   "clock": "88'",
+   "match": "Stade Rennais 2-1 Dinamo Zagreb",
    "assocs": [
     "FRA"
    ]
   },
   {
    "competition": "UEL",
-   "clock": "84'",
+   "clock": "86'",
    "match": "Hapoel Be'er 0-5 Juventus",
    "assocs": [
     "ITA"
@@ -400,7 +400,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "85'",
+   "clock": "88'",
    "match": "Ararat-Armenia 2-2 NEC Nijmegen",
    "assocs": [
     "NED"
@@ -408,7 +408,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "87'",
+   "clock": "89'",
    "match": "Anderlecht 0-4 TSG Hoffenheim",
    "assocs": [
     "BEL",
@@ -417,7 +417,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "86'",
+   "clock": "89'",
    "match": "SC Freiburg 2-1 Panathinaikos",
    "assocs": [
     "GER",
@@ -426,7 +426,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "86'",
+   "clock": "88'",
    "match": "Riga FC 0-5 Atalanta",
    "assocs": [
     "ITA"
@@ -434,7 +434,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "85'",
+   "clock": "87'",
    "match": "Getafe 4-1 Inter D'Escaldes",
    "assocs": [
     "ESP"
@@ -442,7 +442,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "83'",
+   "clock": "86'",
    "match": "Trabzonspor 1-0 Jablonec",
    "assocs": [
     "CZE",
@@ -451,7 +451,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "87'",
+   "clock": "89'",
    "match": "SK Brann 1-0 Braga",
    "assocs": [
     "POR"
