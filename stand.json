@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:01:03+00:00",
+ "generated_at": "2026-12-10T21:03:23+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
@@ -374,7 +374,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "HT",
+   "clock": "46'",
    "match": "Lech Poznan 1-1 Ferencvaros",
    "assocs": [
     "POL"
@@ -417,7 +417,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "45'+1'",
+   "clock": "HT",
    "match": "Bayer Leverkusen 1-0 Besiktas",
    "assocs": [
     "GER",
