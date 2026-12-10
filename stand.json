@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T21:19:52+00:00",
+ "generated_at": "2026-12-10T21:22:12+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
@@ -18,7 +18,7 @@
   "week_start_total": 57.395,
   "live_delta": 0.166,
   "week_delta": 1.0,
-  "gap_up": 7.655,
+  "gap_up": 7.455,
   "gap_up_to": "België",
   "gap_down": 2.92,
   "gap_down_to": "Turkije",
@@ -240,9 +240,9 @@
    "clubs": 5,
    "season": 9.6,
    "total": 65.25,
-   "projected": 66.05,
-   "live_delta": 0.8,
-   "week_delta": 0.8,
+   "projected": 65.85,
+   "live_delta": 0.6,
+   "week_delta": 0.6,
    "played_week": true,
    "rank": 7,
    "rank_confirmed": 7,
@@ -345,7 +345,7 @@
    "time": "21:00",
    "competition": "UECL",
    "status": "live",
-   "clock": "62'",
+   "clock": "64'",
    "match": "Sint-Truidense 1-0 Ajax Amsterdam",
    "club": "Ajax Amsterdam",
    "delta": 0.0
@@ -355,7 +355,7 @@
    "time": "21:00",
    "competition": "UECL",
    "status": "live",
-   "clock": "62'",
+   "clock": "65'",
    "match": "AGF 0-0 FC Twente",
    "club": "FC Twente",
    "delta": 0.166
@@ -365,8 +365,8 @@
  "live_matches": [
   {
    "competition": "UEL",
-   "clock": "60'",
-   "match": "Lyon 1-1 Union St.-Gilloise",
+   "clock": "62'",
+   "match": "Lyon 2-1 Union St.-Gilloise",
    "assocs": [
     "BEL",
     "FRA"
@@ -374,7 +374,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "62'",
+   "clock": "65'",
    "match": "Lech Poznan 2-1 Ferencvaros",
    "assocs": [
     "POL"
@@ -382,7 +382,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "62'",
+   "clock": "64'",
    "match": "AFC Bournemouth 2-2 Viktoria Plzen",
    "assocs": [
     "CZE",
@@ -391,7 +391,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "61'",
+   "clock": "63'",
    "match": "RB Salzburg 1-0 Sparta Prague",
    "assocs": [
     "CZE"
@@ -399,7 +399,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "61'",
+   "clock": "63'",
    "match": "Real Sociedad 0-1 Torreense",
    "assocs": [
     "ESP",
@@ -408,7 +408,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "61'",
+   "clock": "63'",
    "match": "Benfica 5-0 OFI Crete",
    "assocs": [
     "GRE",
@@ -417,7 +417,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "47'",
+   "clock": "49'",
    "match": "Bayer Leverkusen 1-0 Besiktas",
    "assocs": [
     "GER",
@@ -426,7 +426,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "57'",
+   "clock": "59'",
    "match": "AC Milan 3-0 Sunderland",
    "assocs": [
     "ENG",
@@ -435,7 +435,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "62'",
+   "clock": "64'",
    "match": "Sint-Truidense 1-0 Ajax Amsterdam",
    "assocs": [
     "BEL",
@@ -444,7 +444,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "61'",
+   "clock": "63'",
    "match": "Brighton & Hove Albion 2-0 AS Monaco",
    "assocs": [
     "ENG",
@@ -453,7 +453,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "61'",
+   "clock": "63'",
    "match": "FC Thun 2-2 KAA Gent",
    "assocs": [
     "BEL"
@@ -461,7 +461,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "62'",
+   "clock": "65'",
    "match": "AGF 0-0 FC Twente",
    "assocs": [
     "NED"
@@ -539,9 +539,9 @@
    "clubs": 7,
    "season": 9.499,
    "total": 74.581,
-   "projected": 74.724,
-   "live_delta": 0.142,
-   "week_delta": 1.285,
+   "projected": 74.867,
+   "live_delta": 0.285,
+   "week_delta": 1.428,
    "played_week": true,
    "rank": 5,
    "rank_confirmed": 5,
@@ -571,9 +571,9 @@
    "clubs": 5,
    "season": 9.6,
    "total": 65.25,
-   "projected": 66.05,
-   "live_delta": 0.8,
-   "week_delta": 0.8,
+   "projected": 65.85,
+   "live_delta": 0.6,
+   "week_delta": 0.6,
    "played_week": true,
    "rank": 7,
    "rank_confirmed": 7,
