@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T17:21:29+00:00",
+ "generated_at": "2026-12-10T17:47:50+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
  "week": "7 dec – 13 dec",
- "live": false,
+ "live": true,
  "focus": {
   "assoc": "NED",
   "rank": 8,
@@ -12,15 +12,15 @@
   "rank_week_start": 8,
   "rank_change": 0,
   "total": 57.562,
-  "projected": 57.562,
+  "projected": 57.895,
   "season": 8.833,
   "clubs": 6,
-  "week_start_total": 57.396,
-  "live_delta": 0.0,
-  "week_delta": 0.166,
-  "gap_up": 7.688,
+  "week_start_total": 57.395,
+  "live_delta": 0.333,
+  "week_delta": 0.5,
+  "gap_up": 7.555,
   "gap_up_to": "België",
-  "gap_down": 2.487,
+  "gap_down": 2.62,
   "gap_down_to": "Turkije",
   "log": [
    {
@@ -182,6 +182,22 @@
     "match": "PSV Eindhoven 1-1 Atlético Madrid",
     "club": "PSV Eindhoven",
     "delta": 0.166
+   },
+   {
+    "date": "2026-12-10",
+    "competition": "UEL",
+    "status": "live",
+    "match": "AZ Alkmaar 0-0 SK Sturm Graz",
+    "club": "AZ Alkmaar",
+    "delta": 0.166
+   },
+   {
+    "date": "2026-12-10",
+    "competition": "UEL",
+    "status": "live",
+    "match": "Ararat-Armenia 0-0 NEC Nijmegen",
+    "club": "NEC Nijmegen",
+    "delta": 0.166
    }
   ]
  },
@@ -192,9 +208,9 @@
    "clubs": 5,
    "season": 10.5,
    "total": 70.75,
-   "projected": 70.75,
-   "live_delta": 0.0,
-   "week_delta": 0.6,
+   "projected": 70.95,
+   "live_delta": 0.2,
+   "week_delta": 0.8,
    "played_week": true,
    "rank": 6,
    "rank_confirmed": 6,
@@ -208,9 +224,9 @@
    "clubs": 5,
    "season": 9.6,
    "total": 65.25,
-   "projected": 65.25,
-   "live_delta": 0.0,
-   "week_delta": 0.0,
+   "projected": 65.45,
+   "live_delta": 0.2,
+   "week_delta": 0.2,
    "played_week": true,
    "rank": 7,
    "rank_confirmed": 7,
@@ -224,13 +240,13 @@
    "clubs": 6,
    "season": 8.833,
    "total": 57.562,
-   "projected": 57.562,
-   "live_delta": 0.0,
-   "week_delta": 0.166,
+   "projected": 57.895,
+   "live_delta": 0.333,
+   "week_delta": 0.5,
    "played_week": true,
    "rank": 8,
    "rank_confirmed": 8,
-   "week_start_total": 57.396,
+   "week_start_total": 57.395,
    "rank_week_start": 8,
    "rank_change": 0
   },
@@ -240,9 +256,9 @@
    "clubs": 5,
    "season": 9.9,
    "total": 55.075,
-   "projected": 55.075,
-   "live_delta": 0.0,
-   "week_delta": 0.4,
+   "projected": 55.275,
+   "live_delta": 0.2,
+   "week_delta": 0.6,
    "played_week": true,
    "rank": 9,
    "rank_confirmed": 9,
@@ -256,9 +272,9 @@
    "clubs": 5,
    "season": 7.4,
    "total": 47.812,
-   "projected": 47.812,
-   "live_delta": 0.0,
-   "week_delta": 0.2,
+   "projected": 48.212,
+   "live_delta": 0.4,
+   "week_delta": 0.6,
    "played_week": true,
    "rank": 10,
    "rank_confirmed": 10,
@@ -287,29 +303,29 @@
    "match": "PSV Eindhoven 1-1 Atlético Madrid",
    "club": "PSV Eindhoven",
    "delta": 0.166
+  },
+  {
+   "date": "2026-12-10",
+   "time": "18:45",
+   "competition": "UEL",
+   "status": "live",
+   "clock": "3'",
+   "match": "AZ Alkmaar 0-0 SK Sturm Graz",
+   "club": "AZ Alkmaar",
+   "delta": 0.166
+  },
+  {
+   "date": "2026-12-10",
+   "time": "18:45",
+   "competition": "UEL",
+   "status": "live",
+   "clock": "2'",
+   "match": "Ararat-Armenia 0-0 NEC Nijmegen",
+   "club": "NEC Nijmegen",
+   "delta": 0.166
   }
  ],
  "next_matches": [
-  {
-   "date": "2026-12-10",
-   "time": "18:45",
-   "competition": "UEL",
-   "status": "pre",
-   "clock": "Scheduled",
-   "match": "AZ Alkmaar 0-0 SK Sturm Graz",
-   "club": "AZ Alkmaar",
-   "delta": 0.0
-  },
-  {
-   "date": "2026-12-10",
-   "time": "18:45",
-   "competition": "UEL",
-   "status": "pre",
-   "clock": "Scheduled",
-   "match": "Ararat-Armenia 0-0 NEC Nijmegen",
-   "club": "NEC Nijmegen",
-   "delta": 0.0
-  },
   {
    "date": "2026-12-10",
    "time": "21:00",
@@ -331,7 +347,117 @@
    "delta": 0.0
   }
  ],
- "live_matches": [],
+ "live_matches": [
+  {
+   "competition": "UEL",
+   "clock": "3'",
+   "match": "NK Celje 0-0 Olympiacos",
+   "assocs": [
+    "GRE"
+   ]
+  },
+  {
+   "competition": "UEL",
+   "clock": "3'",
+   "match": "AZ Alkmaar 0-0 SK Sturm Graz",
+   "assocs": [
+    "NED"
+   ]
+  },
+  {
+   "competition": "UEL",
+   "clock": "2'",
+   "match": "Marseille 0-0 Celta Vigo",
+   "assocs": [
+    "ESP",
+    "FRA"
+   ]
+  },
+  {
+   "competition": "UEL",
+   "clock": "2'",
+   "match": "Jagiellonia Bialystok 0-0 Crystal Palace",
+   "assocs": [
+    "ENG",
+    "POL"
+   ]
+  },
+  {
+   "competition": "UEL",
+   "clock": "2'",
+   "match": "Stade Rennais 0-0 Dinamo Zagreb",
+   "assocs": [
+    "FRA"
+   ]
+  },
+  {
+   "competition": "UEL",
+   "clock": "1'",
+   "match": "Hapoel Be'er 0-0 Juventus",
+   "assocs": [
+    "ITA"
+   ]
+  },
+  {
+   "competition": "UEL",
+   "clock": "2'",
+   "match": "Ararat-Armenia 0-0 NEC Nijmegen",
+   "assocs": [
+    "NED"
+   ]
+  },
+  {
+   "competition": "UEL",
+   "clock": "2'",
+   "match": "Anderlecht 0-0 TSG Hoffenheim",
+   "assocs": [
+    "BEL",
+    "GER"
+   ]
+  },
+  {
+   "competition": "UECL",
+   "clock": "2'",
+   "match": "SC Freiburg 0-0 Panathinaikos",
+   "assocs": [
+    "GER",
+    "GRE"
+   ]
+  },
+  {
+   "competition": "UECL",
+   "clock": "1'",
+   "match": "Riga FC 0-0 Atalanta",
+   "assocs": [
+    "ITA"
+   ]
+  },
+  {
+   "competition": "UECL",
+   "clock": "2'",
+   "match": "Getafe 0-0 Inter D'Escaldes",
+   "assocs": [
+    "ESP"
+   ]
+  },
+  {
+   "competition": "UECL",
+   "clock": "2'",
+   "match": "Trabzonspor 0-0 Jablonec",
+   "assocs": [
+    "CZE",
+    "TUR"
+   ]
+  },
+  {
+   "competition": "UECL",
+   "clock": "2'",
+   "match": "SK Brann 0-0 Braga",
+   "assocs": [
+    "POR"
+   ]
+  }
+ ],
  "ranking": [
   {
    "assoc": "ENG",
@@ -339,9 +465,9 @@
    "clubs": 9,
    "season": 10.722,
    "total": 109.241,
-   "projected": 109.241,
-   "live_delta": 0.0,
-   "week_delta": 0.222,
+   "projected": 109.352,
+   "live_delta": 0.111,
+   "week_delta": 0.333,
    "played_week": true,
    "rank": 1,
    "rank_confirmed": 1,
@@ -355,9 +481,9 @@
    "clubs": 7,
    "season": 9.785,
    "total": 94.017,
-   "projected": 94.017,
-   "live_delta": 0.0,
-   "week_delta": 0.571,
+   "projected": 94.303,
+   "live_delta": 0.285,
+   "week_delta": 0.857,
    "played_week": true,
    "rank": 2,
    "rank_confirmed": 2,
@@ -371,9 +497,9 @@
    "clubs": 8,
    "season": 10.125,
    "total": 88.743,
-   "projected": 88.743,
-   "live_delta": 0.0,
-   "week_delta": 1.0,
+   "projected": 88.993,
+   "live_delta": 0.25,
+   "week_delta": 1.25,
    "played_week": true,
    "rank": 3,
    "rank_confirmed": 3,
@@ -387,13 +513,13 @@
    "clubs": 7,
    "season": 9.999,
    "total": 86.687,
-   "projected": 86.687,
-   "live_delta": 0.0,
-   "week_delta": 0.428,
+   "projected": 86.972,
+   "live_delta": 0.285,
+   "week_delta": 0.714,
    "played_week": true,
    "rank": 4,
    "rank_confirmed": 4,
-   "week_start_total": 86.259,
+   "week_start_total": 86.258,
    "rank_week_start": 4,
    "rank_change": 0
   },
@@ -403,13 +529,13 @@
    "clubs": 7,
    "season": 9.071,
    "total": 74.153,
-   "projected": 74.153,
-   "live_delta": 0.0,
-   "week_delta": 0.714,
+   "projected": 74.438,
+   "live_delta": 0.285,
+   "week_delta": 1.0,
    "played_week": true,
    "rank": 5,
    "rank_confirmed": 5,
-   "week_start_total": 73.439,
+   "week_start_total": 73.438,
    "rank_week_start": 5,
    "rank_change": 0
   },
@@ -419,9 +545,9 @@
    "clubs": 5,
    "season": 10.5,
    "total": 70.75,
-   "projected": 70.75,
-   "live_delta": 0.0,
-   "week_delta": 0.6,
+   "projected": 70.95,
+   "live_delta": 0.2,
+   "week_delta": 0.8,
    "played_week": true,
    "rank": 6,
    "rank_confirmed": 6,
@@ -435,9 +561,9 @@
    "clubs": 5,
    "season": 9.6,
    "total": 65.25,
-   "projected": 65.25,
-   "live_delta": 0.0,
-   "week_delta": 0.0,
+   "projected": 65.45,
+   "live_delta": 0.2,
+   "week_delta": 0.2,
    "played_week": true,
    "rank": 7,
    "rank_confirmed": 7,
@@ -451,13 +577,13 @@
    "clubs": 6,
    "season": 8.833,
    "total": 57.562,
-   "projected": 57.562,
-   "live_delta": 0.0,
-   "week_delta": 0.166,
+   "projected": 57.895,
+   "live_delta": 0.333,
+   "week_delta": 0.5,
    "played_week": true,
    "rank": 8,
    "rank_confirmed": 8,
-   "week_start_total": 57.396,
+   "week_start_total": 57.395,
    "rank_week_start": 8,
    "rank_change": 0
   },
@@ -467,9 +593,9 @@
    "clubs": 5,
    "season": 9.9,
    "total": 55.075,
-   "projected": 55.075,
-   "live_delta": 0.0,
-   "week_delta": 0.4,
+   "projected": 55.275,
+   "live_delta": 0.2,
+   "week_delta": 0.6,
    "played_week": true,
    "rank": 9,
    "rank_confirmed": 9,
@@ -483,9 +609,9 @@
    "clubs": 5,
    "season": 7.4,
    "total": 47.812,
-   "projected": 47.812,
-   "live_delta": 0.0,
-   "week_delta": 0.2,
+   "projected": 48.212,
+   "live_delta": 0.4,
+   "week_delta": 0.6,
    "played_week": true,
    "rank": 10,
    "rank_confirmed": 10,
@@ -499,9 +625,9 @@
    "clubs": 5,
    "season": 5.7,
    "total": 47.525,
-   "projected": 47.525,
-   "live_delta": 0.0,
-   "week_delta": 0.4,
+   "projected": 47.725,
+   "live_delta": 0.2,
+   "week_delta": 0.6,
    "played_week": true,
    "rank": 11,
    "rank_confirmed": 11,
@@ -515,10 +641,10 @@
    "clubs": 5,
    "season": 4.0,
    "total": 46.125,
-   "projected": 46.125,
-   "live_delta": 0.0,
-   "week_delta": 0.0,
-   "played_week": false,
+   "projected": 46.325,
+   "live_delta": 0.2,
+   "week_delta": 0.2,
+   "played_week": true,
    "rank": 12,
    "rank_confirmed": 12,
    "week_start_total": 46.125,
