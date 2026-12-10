@@ -2527,10 +2527,10 @@
   "stage": "LP",
   "home": "Lyon",
   "away": "Union St.-Gilloise",
-  "home_goals": 0,
+  "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "32'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2544,7 +2544,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "32'",
+  "clock": "35'",
   "decided_on_penalties": false
  },
  {
@@ -2572,7 +2572,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "33'",
+  "clock": "35'",
   "decided_on_penalties": false
  },
  {
@@ -2586,7 +2586,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "32'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2600,7 +2600,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "32'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2614,7 +2614,7 @@
   "home_goals": 3,
   "away_goals": 0,
   "status": "live",
-  "clock": "32'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2625,10 +2625,10 @@
   "stage": "LP",
   "home": "Bayer Leverkusen",
   "away": "Besiktas",
-  "home_goals": 0,
+  "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "18'",
+  "clock": "20'",
   "decided_on_penalties": false
  },
  {
@@ -2642,7 +2642,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "31'",
+  "clock": "33'",
   "decided_on_penalties": false
  },
  {
@@ -2754,7 +2754,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "32'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2782,7 +2782,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "30'",
+  "clock": "33'",
   "decided_on_penalties": false
  },
  {
@@ -2796,7 +2796,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "32'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2810,7 +2810,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "32'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2824,7 +2824,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "32'",
+  "clock": "35'",
   "decided_on_penalties": false
  },
  {
@@ -2906,9 +2906,9 @@
   "home": "Hajduk Split",
   "away": "FC Nordsjælland",
   "home_goals": 0,
-  "away_goals": 0,
+  "away_goals": 1,
   "status": "live",
-  "clock": "33'",
+  "clock": "35'",
   "decided_on_penalties": false
  },
  {
@@ -2922,7 +2922,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "33'",
+  "clock": "35'",
   "decided_on_penalties": false
  },
  {
@@ -2936,7 +2936,7 @@
   "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "32'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
@@ -2950,7 +2950,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "32'",
+  "clock": "34'",
   "decided_on_penalties": false
  },
  {
