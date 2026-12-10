@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:49:20+00:00",
+ "generated_at": "2026-12-10T20:51:42+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
@@ -365,7 +365,7 @@
  "live_matches": [
   {
    "competition": "UEL",
-   "clock": "45'+3'",
+   "clock": "HT",
    "match": "Lyon 1-1 Union St.-Gilloise",
    "assocs": [
     "BEL",
@@ -391,7 +391,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "45'+3'",
+   "clock": "HT",
    "match": "RB Salzburg 1-0 Sparta Prague",
    "assocs": [
     "CZE"
@@ -417,7 +417,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "34'",
+   "clock": "36'",
    "match": "Bayer Leverkusen 1-0 Besiktas",
    "assocs": [
     "GER",
@@ -426,7 +426,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "45'+2'",
+   "clock": "HT",
    "match": "AC Milan 3-0 Sunderland",
    "assocs": [
     "ENG",

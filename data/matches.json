@@ -2530,7 +2530,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "45'+3'",
+  "clock": "HT",
   "decided_on_penalties": false
  },
  {
@@ -2586,7 +2586,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "45'+3'",
+  "clock": "HT",
   "decided_on_penalties": false
  },
  {
@@ -2628,7 +2628,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "34'",
+  "clock": "36'",
   "decided_on_penalties": false
  },
  {
@@ -2642,7 +2642,7 @@
   "home_goals": 3,
   "away_goals": 0,
   "status": "live",
-  "clock": "45'+2'",
+  "clock": "HT",
   "decided_on_penalties": false
  },
  {
@@ -2906,9 +2906,9 @@
   "home": "Hajduk Split",
   "away": "FC Nordsjælland",
   "home_goals": 0,
-  "away_goals": 1,
+  "away_goals": 2,
   "status": "live",
-  "clock": "45'+4'",
+  "clock": "HT",
   "decided_on_penalties": false
  },
  {
