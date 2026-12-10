@@ -2530,7 +2530,7 @@
   "home_goals": 2,
   "away_goals": 2,
   "status": "live",
-  "clock": "90'+1'",
+  "clock": "90'+3'",
   "decided_on_penalties": false
  },
  {
@@ -2543,8 +2543,8 @@
   "away": "Ferencvaros",
   "home_goals": 2,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2572,7 +2572,7 @@
   "home_goals": 2,
   "away_goals": 3,
   "status": "live",
-  "clock": "90'+2'",
+  "clock": "90'+5'",
   "decided_on_penalties": false
  },
  {
@@ -2586,7 +2586,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "90'+2'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  },
  {
@@ -2597,10 +2597,10 @@
   "stage": "LP",
   "home": "Real Sociedad",
   "away": "Torreense",
-  "home_goals": 4,
+  "home_goals": 3,
   "away_goals": 2,
   "status": "live",
-  "clock": "90'+2'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  },
  {
@@ -2613,8 +2613,8 @@
   "away": "OFI Crete",
   "home_goals": 6,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+2'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2628,7 +2628,7 @@
   "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "77'",
+  "clock": "80'",
   "decided_on_penalties": false
  },
  {
@@ -2642,7 +2642,7 @@
   "home_goals": 3,
   "away_goals": 0,
   "status": "live",
-  "clock": "88'",
+  "clock": "90'+1'",
   "decided_on_penalties": false
  },
  {
@@ -2754,7 +2754,7 @@
   "home_goals": 3,
   "away_goals": 3,
   "status": "live",
-  "clock": "90'+2'",
+  "clock": "90'+5'",
   "decided_on_penalties": false
  },
  {
@@ -2782,7 +2782,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "90'+1'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  },
  {
@@ -2793,10 +2793,10 @@
   "stage": "LP",
   "home": "Egnatia",
   "away": "Kauno Zalgiris",
-  "home_goals": 2,
+  "home_goals": 3,
   "away_goals": 1,
   "status": "live",
-  "clock": "90'+2'",
+  "clock": "90'+5'",
   "decided_on_penalties": false
  },
  {
@@ -2810,7 +2810,7 @@
   "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "90'+2'",
+  "clock": "90'+5'",
   "decided_on_penalties": false
  },
  {
@@ -2824,7 +2824,7 @@
   "home_goals": 2,
   "away_goals": 2,
   "status": "live",
-  "clock": "90'+2'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  },
  {
@@ -2908,7 +2908,7 @@
   "home_goals": 0,
   "away_goals": 4,
   "status": "live",
-  "clock": "89'",
+  "clock": "90'+1'",
   "decided_on_penalties": false
  },
  {
@@ -2919,10 +2919,10 @@
   "stage": "LP",
   "home": "Heart of Midlothian",
   "away": "Borac Banja Luka",
-  "home_goals": 0,
+  "home_goals": 1,
   "away_goals": 0,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -2936,7 +2936,7 @@
   "home_goals": 2,
   "away_goals": 3,
   "status": "live",
-  "clock": "90'+2'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  },
  {
@@ -2949,8 +2949,8 @@
   "away": "FC Twente",
   "home_goals": 1,
   "away_goals": 0,
-  "status": "live",
-  "clock": "90'+3'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
