@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:23:58+00:00",
+ "generated_at": "2026-12-10T19:26:17+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
@@ -12,15 +12,15 @@
   "rank_week_start": 8,
   "rank_change": 0,
   "total": 57.562,
-  "projected": 57.895,
+  "projected": 58.062,
   "season": 8.833,
   "clubs": 6,
-  "week_start_total": 57.395,
-  "live_delta": 0.333,
-  "week_delta": 0.5,
-  "gap_up": 7.355,
+  "week_start_total": 57.396,
+  "live_delta": 0.5,
+  "week_delta": 0.666,
+  "gap_up": 7.188,
   "gap_up_to": "België",
-  "gap_down": 2.42,
+  "gap_down": 2.587,
   "gap_down_to": "Turkije",
   "log": [
    {
@@ -187,9 +187,9 @@
     "date": "2026-12-10",
     "competition": "UEL",
     "status": "live",
-    "match": "AZ Alkmaar 0-0 SK Sturm Graz",
+    "match": "AZ Alkmaar 1-0 SK Sturm Graz",
     "club": "AZ Alkmaar",
-    "delta": 0.166
+    "delta": 0.333
    },
    {
     "date": "2026-12-10",
@@ -240,13 +240,13 @@
    "clubs": 6,
    "season": 8.833,
    "total": 57.562,
-   "projected": 57.895,
-   "live_delta": 0.333,
-   "week_delta": 0.5,
+   "projected": 58.062,
+   "live_delta": 0.5,
+   "week_delta": 0.666,
    "played_week": true,
    "rank": 8,
    "rank_confirmed": 8,
-   "week_start_total": 57.395,
+   "week_start_total": 57.396,
    "rank_week_start": 8,
    "rank_change": 0
   },
@@ -309,17 +309,17 @@
    "time": "18:45",
    "competition": "UEL",
    "status": "live",
-   "clock": "82'",
-   "match": "AZ Alkmaar 0-0 SK Sturm Graz",
+   "clock": "84'",
+   "match": "AZ Alkmaar 1-0 SK Sturm Graz",
    "club": "AZ Alkmaar",
-   "delta": 0.166
+   "delta": 0.333
   },
   {
    "date": "2026-12-10",
    "time": "18:45",
    "competition": "UEL",
    "status": "live",
-   "clock": "81'",
+   "clock": "83'",
    "match": "Ararat-Armenia 2-2 NEC Nijmegen",
    "club": "NEC Nijmegen",
    "delta": 0.166
@@ -350,7 +350,7 @@
  "live_matches": [
   {
    "competition": "UEL",
-   "clock": "82'",
+   "clock": "84'",
    "match": "NK Celje 1-1 Olympiacos",
    "assocs": [
     "GRE"
@@ -358,15 +358,15 @@
   },
   {
    "competition": "UEL",
-   "clock": "82'",
-   "match": "AZ Alkmaar 0-0 SK Sturm Graz",
+   "clock": "84'",
+   "match": "AZ Alkmaar 1-0 SK Sturm Graz",
    "assocs": [
     "NED"
    ]
   },
   {
    "competition": "UEL",
-   "clock": "80'",
+   "clock": "82'",
    "match": "Marseille 1-1 Celta Vigo",
    "assocs": [
     "ESP",
@@ -375,7 +375,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "76'",
+   "clock": "79'",
    "match": "Jagiellonia Bialystok 2-2 Crystal Palace",
    "assocs": [
     "ENG",
@@ -384,7 +384,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "81'",
+   "clock": "83'",
    "match": "Stade Rennais 2-1 Dinamo Zagreb",
    "assocs": [
     "FRA"
@@ -392,15 +392,15 @@
   },
   {
    "competition": "UEL",
-   "clock": "80'",
-   "match": "Hapoel Be'er 0-4 Juventus",
+   "clock": "82'",
+   "match": "Hapoel Be'er 0-5 Juventus",
    "assocs": [
     "ITA"
    ]
   },
   {
    "competition": "UEL",
-   "clock": "81'",
+   "clock": "83'",
    "match": "Ararat-Armenia 2-2 NEC Nijmegen",
    "assocs": [
     "NED"
@@ -408,7 +408,7 @@
   },
   {
    "competition": "UEL",
-   "clock": "82'",
+   "clock": "85'",
    "match": "Anderlecht 0-4 TSG Hoffenheim",
    "assocs": [
     "BEL",
@@ -417,7 +417,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "82'",
+   "clock": "84'",
    "match": "SC Freiburg 2-1 Panathinaikos",
    "assocs": [
     "GER",
@@ -426,7 +426,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "81'",
+   "clock": "84'",
    "match": "Riga FC 0-5 Atalanta",
    "assocs": [
     "ITA"
@@ -434,7 +434,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "80'",
+   "clock": "82'",
    "match": "Getafe 4-1 Inter D'Escaldes",
    "assocs": [
     "ESP"
@@ -442,7 +442,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "79'",
+   "clock": "81'",
    "match": "Trabzonspor 1-0 Jablonec",
    "assocs": [
     "CZE",
@@ -451,7 +451,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "82'",
+   "clock": "84'",
    "match": "SK Brann 1-0 Braga",
    "assocs": [
     "POR"
@@ -577,13 +577,13 @@
    "clubs": 6,
    "season": 8.833,
    "total": 57.562,
-   "projected": 57.895,
-   "live_delta": 0.333,
-   "week_delta": 0.5,
+   "projected": 58.062,
+   "live_delta": 0.5,
+   "week_delta": 0.666,
    "played_week": true,
    "rank": 8,
    "rank_confirmed": 8,
-   "week_start_total": 57.395,
+   "week_start_total": 57.396,
    "rank_week_start": 8,
    "rank_change": 0
   },
