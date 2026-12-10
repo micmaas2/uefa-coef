@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T22:04:53+00:00",
+ "generated_at": "2026-12-10T22:07:15+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
  "week": "7 dec – 13 dec",
- "live": true,
+ "live": false,
  "focus": {
   "assoc": "NED",
   "rank": 8,
@@ -362,17 +362,7 @@
   }
  ],
  "next_matches": [],
- "live_matches": [
-  {
-   "competition": "UEL",
-   "clock": "90'+2'",
-   "match": "Bayer Leverkusen 4-0 Besiktas",
-   "assocs": [
-    "GER",
-    "TUR"
-   ]
-  }
- ],
+ "live_matches": [],
  "ranking": [
   {
    "assoc": "ENG",
@@ -426,10 +416,10 @@
    "assoc": "GER",
    "name": "Duitsland",
    "clubs": 7,
-   "season": 10.57,
-   "total": 87.258,
+   "season": 10.856,
+   "total": 87.544,
    "projected": 87.544,
-   "live_delta": 0.285,
+   "live_delta": 0.0,
    "week_delta": 1.285,
    "played_week": true,
    "rank": 4,

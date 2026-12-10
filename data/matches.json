@@ -2627,8 +2627,8 @@
   "away": "Besiktas",
   "home_goals": 4,
   "away_goals": 0,
-  "status": "live",
-  "clock": "90'+2'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
