@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10T19:42:29+00:00",
+ "generated_at": "2026-12-10T20:01:37+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-10",
  "week": "7 dec – 13 dec",
- "live": false,
+ "live": true,
  "focus": {
   "assoc": "NED",
   "rank": 8,
@@ -12,15 +12,15 @@
   "rank_week_start": 8,
   "rank_change": 0,
   "total": 58.229,
-  "projected": 58.229,
+  "projected": 58.562,
   "season": 9.5,
   "clubs": 6,
   "week_start_total": 57.396,
-  "live_delta": 0.0,
-  "week_delta": 0.833,
-  "gap_up": 7.021,
+  "live_delta": 0.333,
+  "week_delta": 1.166,
+  "gap_up": 7.088,
   "gap_up_to": "België",
-  "gap_down": 2.754,
+  "gap_down": 3.087,
   "gap_down_to": "Turkije",
   "log": [
    {
@@ -198,6 +198,22 @@
     "match": "Ararat-Armenia 2-3 NEC Nijmegen",
     "club": "NEC Nijmegen",
     "delta": 0.333
+   },
+   {
+    "date": "2026-12-10",
+    "competition": "UECL",
+    "status": "live",
+    "match": "Sint-Truidense 0-0 Ajax Amsterdam",
+    "club": "Ajax Amsterdam",
+    "delta": 0.166
+   },
+   {
+    "date": "2026-12-10",
+    "competition": "UECL",
+    "status": "live",
+    "match": "AGF 0-0 FC Twente",
+    "club": "FC Twente",
+    "delta": 0.166
    }
   ]
  },
@@ -224,9 +240,9 @@
    "clubs": 5,
    "season": 9.6,
    "total": 65.25,
-   "projected": 65.25,
-   "live_delta": 0.0,
-   "week_delta": 0.0,
+   "projected": 65.65,
+   "live_delta": 0.4,
+   "week_delta": 0.4,
    "played_week": true,
    "rank": 7,
    "rank_confirmed": 7,
@@ -240,9 +256,9 @@
    "clubs": 6,
    "season": 9.5,
    "total": 58.229,
-   "projected": 58.229,
-   "live_delta": 0.0,
-   "week_delta": 0.833,
+   "projected": 58.562,
+   "live_delta": 0.333,
+   "week_delta": 1.166,
    "played_week": true,
    "rank": 8,
    "rank_confirmed": 8,
@@ -323,31 +339,82 @@
    "match": "Ararat-Armenia 2-3 NEC Nijmegen",
    "club": "NEC Nijmegen",
    "delta": 0.333
-  }
- ],
- "next_matches": [
-  {
-   "date": "2026-12-10",
-   "time": "21:00",
-   "competition": "UECL",
-   "status": "pre",
-   "clock": "Scheduled",
-   "match": "Sint-Truidense 0-0 Ajax Amsterdam",
-   "club": "Ajax Amsterdam",
-   "delta": 0.0
   },
   {
    "date": "2026-12-10",
    "time": "21:00",
    "competition": "UECL",
-   "status": "pre",
-   "clock": "Scheduled",
+   "status": "live",
+   "clock": "1'",
+   "match": "Sint-Truidense 0-0 Ajax Amsterdam",
+   "club": "Ajax Amsterdam",
+   "delta": 0.166
+  },
+  {
+   "date": "2026-12-10",
+   "time": "21:00",
+   "competition": "UECL",
+   "status": "live",
+   "clock": "1'",
    "match": "AGF 0-0 FC Twente",
    "club": "FC Twente",
-   "delta": 0.0
+   "delta": 0.166
   }
  ],
- "live_matches": [],
+ "next_matches": [],
+ "live_matches": [
+  {
+   "competition": "UEL",
+   "clock": "1'",
+   "match": "Lech Poznan 0-0 Ferencvaros",
+   "assocs": [
+    "POL"
+   ]
+  },
+  {
+   "competition": "UEL",
+   "clock": "1'",
+   "match": "AFC Bournemouth 0-0 Viktoria Plzen",
+   "assocs": [
+    "CZE",
+    "ENG"
+   ]
+  },
+  {
+   "competition": "UECL",
+   "clock": "1'",
+   "match": "Sint-Truidense 0-0 Ajax Amsterdam",
+   "assocs": [
+    "BEL",
+    "NED"
+   ]
+  },
+  {
+   "competition": "UECL",
+   "clock": "1'",
+   "match": "Brighton & Hove Albion 0-0 AS Monaco",
+   "assocs": [
+    "ENG",
+    "FRA"
+   ]
+  },
+  {
+   "competition": "UECL",
+   "clock": "1'",
+   "match": "FC Thun 0-0 KAA Gent",
+   "assocs": [
+    "BEL"
+   ]
+  },
+  {
+   "competition": "UECL",
+   "clock": "1'",
+   "match": "AGF 0-0 FC Twente",
+   "assocs": [
+    "NED"
+   ]
+  }
+ ],
  "ranking": [
   {
    "assoc": "ENG",
@@ -355,9 +422,9 @@
    "clubs": 9,
    "season": 10.833,
    "total": 109.352,
-   "projected": 109.352,
-   "live_delta": 0.0,
-   "week_delta": 0.333,
+   "projected": 109.574,
+   "live_delta": 0.222,
+   "week_delta": 0.555,
    "played_week": true,
    "rank": 1,
    "rank_confirmed": 1,
@@ -419,9 +486,9 @@
    "clubs": 7,
    "season": 9.499,
    "total": 74.581,
-   "projected": 74.581,
-   "live_delta": 0.0,
-   "week_delta": 1.142,
+   "projected": 74.724,
+   "live_delta": 0.142,
+   "week_delta": 1.285,
    "played_week": true,
    "rank": 5,
    "rank_confirmed": 5,
@@ -451,9 +518,9 @@
    "clubs": 5,
    "season": 9.6,
    "total": 65.25,
-   "projected": 65.25,
-   "live_delta": 0.0,
-   "week_delta": 0.0,
+   "projected": 65.65,
+   "live_delta": 0.4,
+   "week_delta": 0.4,
    "played_week": true,
    "rank": 7,
    "rank_confirmed": 7,
@@ -467,9 +534,9 @@
    "clubs": 6,
    "season": 9.5,
    "total": 58.229,
-   "projected": 58.229,
-   "live_delta": 0.0,
-   "week_delta": 0.833,
+   "projected": 58.562,
+   "live_delta": 0.333,
+   "week_delta": 1.166,
    "played_week": true,
    "rank": 8,
    "rank_confirmed": 8,
@@ -515,9 +582,9 @@
    "clubs": 5,
    "season": 5.7,
    "total": 47.525,
-   "projected": 47.525,
-   "live_delta": 0.0,
-   "week_delta": 0.4,
+   "projected": 47.725,
+   "live_delta": 0.2,
+   "week_delta": 0.6,
    "played_week": true,
    "rank": 11,
    "rank_confirmed": 11,
@@ -531,9 +598,9 @@
    "clubs": 5,
    "season": 4.2,
    "total": 46.325,
-   "projected": 46.325,
-   "live_delta": 0.0,
-   "week_delta": 0.2,
+   "projected": 46.525,
+   "live_delta": 0.2,
+   "week_delta": 0.4,
    "played_week": true,
    "rank": 12,
    "rank_confirmed": 12,
