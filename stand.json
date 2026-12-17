@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:53:05+00:00",
+ "generated_at": "2026-12-17T20:55:36+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-17",
@@ -358,7 +358,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "45'+7'",
+   "clock": "HT",
    "match": "KAA Gent 1-0 SK Brann",
    "assocs": [
     "BEL"
@@ -366,7 +366,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "45'+7'",
+   "clock": "HT",
    "match": "Kauno Zalgiris 0-2 SC Freiburg",
    "assocs": [
     "GER"
