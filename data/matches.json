@@ -3034,7 +3034,7 @@
   "home_goals": 0,
   "away_goals": 2,
   "status": "live",
-  "clock": "63'",
+  "clock": "66'",
   "decided_on_penalties": false
  },
  {
@@ -3048,7 +3048,7 @@
   "home_goals": 3,
   "away_goals": 2,
   "status": "live",
-  "clock": "65'",
+  "clock": "68'",
   "decided_on_penalties": false
  },
  {
@@ -3059,10 +3059,10 @@
   "stage": "LP",
   "home": "CSKA Sofia",
   "away": "FC Thun",
-  "home_goals": 2,
+  "home_goals": 3,
   "away_goals": 0,
   "status": "live",
-  "clock": "63'",
+  "clock": "65'",
   "decided_on_penalties": false
  },
  {
@@ -3076,7 +3076,7 @@
   "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "63'",
+  "clock": "66'",
   "decided_on_penalties": false
  },
  {
@@ -3090,7 +3090,7 @@
   "home_goals": 0,
   "away_goals": 1,
   "status": "live",
-  "clock": "63'",
+  "clock": "66'",
   "decided_on_penalties": false
  },
  {
@@ -3104,7 +3104,7 @@
   "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "60'",
+  "clock": "62'",
   "decided_on_penalties": false
  },
  {
@@ -3118,7 +3118,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "62'",
+  "clock": "65'",
   "decided_on_penalties": false
  },
  {
@@ -3132,7 +3132,7 @@
   "home_goals": 0,
   "away_goals": 2,
   "status": "live",
-  "clock": "58'",
+  "clock": "61'",
   "decided_on_penalties": false
  },
  {
@@ -3146,7 +3146,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "61'",
+  "clock": "64'",
   "decided_on_penalties": false
  },
  {
@@ -3157,10 +3157,10 @@
   "stage": "LP",
   "home": "Red Star Belgrade",
   "away": "Trabzonspor",
-  "home_goals": 0,
+  "home_goals": 1,
   "away_goals": 1,
   "status": "live",
-  "clock": "64'",
+  "clock": "67'",
   "decided_on_penalties": false
  },
  {
@@ -3174,7 +3174,7 @@
   "home_goals": 0,
   "away_goals": 4,
   "status": "live",
-  "clock": "64'",
+  "clock": "66'",
   "decided_on_penalties": false
  },
  {
@@ -3188,7 +3188,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "64'",
+  "clock": "66'",
   "decided_on_penalties": false
  },
  {
@@ -3202,7 +3202,7 @@
   "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "62'",
+  "clock": "65'",
   "decided_on_penalties": false
  },
  {
@@ -3216,7 +3216,7 @@
   "home_goals": 3,
   "away_goals": 0,
   "status": "live",
-  "clock": "62'",
+  "clock": "65'",
   "decided_on_penalties": false
  },
  {
@@ -3230,7 +3230,7 @@
   "home_goals": 5,
   "away_goals": 0,
   "status": "live",
-  "clock": "64'",
+  "clock": "67'",
   "decided_on_penalties": false
  },
  {
@@ -3244,7 +3244,7 @@
   "home_goals": 3,
   "away_goals": 0,
   "status": "live",
-  "clock": "64'",
+  "clock": "67'",
   "decided_on_penalties": false
  },
  {
@@ -3258,7 +3258,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "62'",
+  "clock": "65'",
   "decided_on_penalties": false
  },
  {
@@ -3272,7 +3272,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "61'",
+  "clock": "64'",
   "decided_on_penalties": false
  }
 ]
