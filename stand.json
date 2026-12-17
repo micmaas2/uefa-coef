@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17T21:58:18+00:00",
+ "generated_at": "2026-12-17T22:00:39+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-17",
  "week": "14 dec – 20 dec",
- "live": true,
+ "live": false,
  "focus": {
   "assoc": "NED",
   "rank": 8,
@@ -338,16 +338,7 @@
   }
  ],
  "next_matches": [],
- "live_matches": [
-  {
-   "competition": "UECL",
-   "clock": "90'+3'",
-   "match": "Kauno Zalgiris 0-2 SC Freiburg",
-   "assocs": [
-    "GER"
-   ]
-  }
- ],
+ "live_matches": [],
  "ranking": [
   {
    "assoc": "ENG",
@@ -401,10 +392,10 @@
    "assoc": "GER",
    "name": "Duitsland",
    "clubs": 7,
-   "season": 10.856,
-   "total": 87.544,
+   "season": 11.142,
+   "total": 87.83,
    "projected": 87.83,
-   "live_delta": 0.285,
+   "live_delta": 0.0,
    "week_delta": 0.285,
    "played_week": true,
    "rank": 4,
