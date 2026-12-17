@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:50:35+00:00",
+ "generated_at": "2026-12-17T20:53:05+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-17",
@@ -331,7 +331,7 @@
    "time": "21:00",
    "competition": "UECL",
    "status": "live",
-   "clock": "45'+4'",
+   "clock": "HT",
    "match": "Ajax Amsterdam 1-0 Getafe",
    "club": "Ajax Amsterdam",
    "delta": 0.333
@@ -358,7 +358,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "45'+5'",
+   "clock": "45'+7'",
    "match": "KAA Gent 1-0 SK Brann",
    "assocs": [
     "BEL"
@@ -366,15 +366,15 @@
   },
   {
    "competition": "UECL",
-   "clock": "45'+5'",
-   "match": "Kauno Zalgiris 0-1 SC Freiburg",
+   "clock": "45'+7'",
+   "match": "Kauno Zalgiris 0-2 SC Freiburg",
    "assocs": [
     "GER"
    ]
   },
   {
    "competition": "UECL",
-   "clock": "45'+4'",
+   "clock": "HT",
    "match": "Jablonec 0-0 Iberia 1999",
    "assocs": [
     "CZE"
@@ -422,7 +422,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "45'+4'",
+   "clock": "HT",
    "match": "Ajax Amsterdam 1-0 Getafe",
    "assocs": [
     "ESP",

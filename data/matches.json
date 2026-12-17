@@ -3104,7 +3104,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "45'+5'",
+  "clock": "45'+7'",
   "decided_on_penalties": false
  },
  {
@@ -3130,9 +3130,9 @@
   "home": "Kauno Zalgiris",
   "away": "SC Freiburg",
   "home_goals": 0,
-  "away_goals": 1,
+  "away_goals": 2,
   "status": "live",
-  "clock": "45'+5'",
+  "clock": "45'+7'",
   "decided_on_penalties": false
  },
  {
@@ -3146,7 +3146,7 @@
   "home_goals": 0,
   "away_goals": 0,
   "status": "live",
-  "clock": "45'+4'",
+  "clock": "HT",
   "decided_on_penalties": false
  },
  {
@@ -3272,7 +3272,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "45'+4'",
+  "clock": "HT",
   "decided_on_penalties": false
  }
 ]
