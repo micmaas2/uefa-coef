@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:55:56+00:00",
+ "generated_at": "2026-12-17T21:58:18+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-17",
@@ -226,7 +226,7 @@
    {
     "date": "2026-12-17",
     "competition": "UECL",
-    "status": "live",
+    "status": "final",
     "match": "Ajax Amsterdam 1-2 Getafe",
     "club": "Ajax Amsterdam",
     "delta": 0.0
@@ -254,10 +254,10 @@
    "assoc": "BEL",
    "name": "België",
    "clubs": 5,
-   "season": 10.6,
-   "total": 66.25,
+   "season": 11.0,
+   "total": 66.65,
    "projected": 66.65,
-   "live_delta": 0.4,
+   "live_delta": 0.0,
    "week_delta": 0.4,
    "played_week": true,
    "rank": 7,
@@ -302,14 +302,14 @@
    "assoc": "CZE",
    "name": "Tsjechië",
    "clubs": 5,
-   "season": 6.1,
-   "total": 47.925,
+   "season": 6.5,
+   "total": 48.325,
    "projected": 48.325,
-   "live_delta": 0.4,
+   "live_delta": 0.0,
    "week_delta": 0.4,
    "played_week": true,
    "rank": 10,
-   "rank_confirmed": 11,
+   "rank_confirmed": 10,
    "week_start_total": 47.925,
    "rank_week_start": 11,
    "rank_change": 1
@@ -330,8 +330,8 @@
    "date": "2026-12-17",
    "time": "21:00",
    "competition": "UECL",
-   "status": "live",
-   "clock": "90'+4'",
+   "status": "final",
+   "clock": "FT",
    "match": "Ajax Amsterdam 1-2 Getafe",
    "club": "Ajax Amsterdam",
    "delta": 0.0
@@ -342,34 +342,9 @@
   {
    "competition": "UECL",
    "clock": "90'+3'",
-   "match": "KAA Gent 2-0 SK Brann",
-   "assocs": [
-    "BEL"
-   ]
-  },
-  {
-   "competition": "UECL",
-   "clock": "90'+1'",
    "match": "Kauno Zalgiris 0-2 SC Freiburg",
    "assocs": [
     "GER"
-   ]
-  },
-  {
-   "competition": "UECL",
-   "clock": "90'+4'",
-   "match": "Jablonec 1-0 Iberia 1999",
-   "assocs": [
-    "CZE"
-   ]
-  },
-  {
-   "competition": "UECL",
-   "clock": "90'+4'",
-   "match": "Ajax Amsterdam 1-2 Getafe",
-   "assocs": [
-    "ESP",
-    "NED"
    ]
   }
  ],
@@ -410,10 +385,10 @@
    "assoc": "ESP",
    "name": "Spanje",
    "clubs": 8,
-   "season": 10.75,
-   "total": 89.368,
+   "season": 11.0,
+   "total": 89.618,
    "projected": 89.618,
-   "live_delta": 0.25,
+   "live_delta": 0.0,
    "week_delta": 0.25,
    "played_week": true,
    "rank": 3,
@@ -474,10 +449,10 @@
    "assoc": "BEL",
    "name": "België",
    "clubs": 5,
-   "season": 10.6,
-   "total": 66.25,
+   "season": 11.0,
+   "total": 66.65,
    "projected": 66.65,
-   "live_delta": 0.4,
+   "live_delta": 0.0,
    "week_delta": 0.4,
    "played_week": true,
    "rank": 7,
@@ -522,14 +497,14 @@
    "assoc": "CZE",
    "name": "Tsjechië",
    "clubs": 5,
-   "season": 6.1,
-   "total": 47.925,
+   "season": 6.5,
+   "total": 48.325,
    "projected": 48.325,
-   "live_delta": 0.4,
+   "live_delta": 0.0,
    "week_delta": 0.4,
    "played_week": true,
    "rank": 10,
-   "rank_confirmed": 11,
+   "rank_confirmed": 10,
    "week_start_total": 47.925,
    "rank_week_start": 11,
    "rank_change": 1
@@ -545,7 +520,7 @@
    "week_delta": 0.2,
    "played_week": true,
    "rank": 11,
-   "rank_confirmed": 10,
+   "rank_confirmed": 11,
    "week_start_total": 48.012,
    "rank_week_start": 10,
    "rank_change": -1
