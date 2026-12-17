@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:43:04+00:00",
+ "generated_at": "2026-12-17T20:45:33+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-17",
@@ -20,7 +20,7 @@
   "week_delta": 0.666,
   "gap_up": 7.755,
   "gap_up_to": "België",
-  "gap_down": 3.22,
+  "gap_down": 3.02,
   "gap_down_to": "Turkije",
   "log": [
    {
@@ -288,9 +288,9 @@
    "clubs": 5,
    "season": 10.3,
    "total": 55.475,
-   "projected": 55.675,
-   "live_delta": 0.2,
-   "week_delta": 0.2,
+   "projected": 55.875,
+   "live_delta": 0.4,
+   "week_delta": 0.4,
    "played_week": true,
    "rank": 9,
    "rank_confirmed": 9,
@@ -321,7 +321,7 @@
    "time": "21:00",
    "competition": "UECL",
    "status": "live",
-   "clock": "42'",
+   "clock": "45'",
    "match": "FC Twente 1-0 Kairat Almaty",
    "club": "FC Twente",
    "delta": 0.333
@@ -331,7 +331,7 @@
    "time": "21:00",
    "competition": "UECL",
    "status": "live",
-   "clock": "42'",
+   "clock": "44'",
    "match": "Ajax Amsterdam 1-0 Getafe",
    "club": "Ajax Amsterdam",
    "delta": 0.333
@@ -341,7 +341,7 @@
  "live_matches": [
   {
    "competition": "UECL",
-   "clock": "43'",
+   "clock": "45'",
    "match": "Braga 2-2 Egnatia",
    "assocs": [
     "POR"
@@ -349,7 +349,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "42'",
+   "clock": "44'",
    "match": "Panathinaikos 0-1 Brighton & Hove Albion",
    "assocs": [
     "ENG",
@@ -358,7 +358,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "42'",
+   "clock": "45'",
    "match": "KAA Gent 1-0 SK Brann",
    "assocs": [
     "BEL"
@@ -366,15 +366,15 @@
   },
   {
    "competition": "UECL",
-   "clock": "42'",
-   "match": "Kauno Zalgiris 0-0 SC Freiburg",
+   "clock": "44'",
+   "match": "Kauno Zalgiris 0-1 SC Freiburg",
    "assocs": [
     "GER"
    ]
   },
   {
    "competition": "UECL",
-   "clock": "42'",
+   "clock": "44'",
    "match": "Jablonec 0-0 Iberia 1999",
    "assocs": [
     "CZE"
@@ -382,15 +382,15 @@
   },
   {
    "competition": "UECL",
-   "clock": "42'",
-   "match": "Red Star Belgrade 0-0 Trabzonspor",
+   "clock": "45'",
+   "match": "Red Star Belgrade 0-1 Trabzonspor",
    "assocs": [
     "TUR"
    ]
   },
   {
    "competition": "UECL",
-   "clock": "42'",
+   "clock": "45'",
    "match": "FC Twente 1-0 Kairat Almaty",
    "assocs": [
     "NED"
@@ -398,7 +398,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "42'",
+   "clock": "45'",
    "match": "FC Lugano 2-0 Sint-Truidense",
    "assocs": [
     "BEL"
@@ -406,7 +406,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "41'",
+   "clock": "43'",
    "match": "Atalanta 2-0 Mjällby AIF",
    "assocs": [
     "ITA"
@@ -414,7 +414,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "42'",
+   "clock": "45'",
    "match": "AS Monaco 4-0 Lincoln Red Imps",
    "assocs": [
     "FRA"
@@ -422,7 +422,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "42'",
+   "clock": "44'",
    "match": "Ajax Amsterdam 1-0 Getafe",
    "assocs": [
     "ESP",
@@ -485,9 +485,9 @@
    "clubs": 7,
    "season": 10.856,
    "total": 87.544,
-   "projected": 87.687,
-   "live_delta": 0.142,
-   "week_delta": 0.142,
+   "projected": 87.83,
+   "live_delta": 0.285,
+   "week_delta": 0.285,
    "played_week": true,
    "rank": 4,
    "rank_confirmed": 4,
@@ -565,9 +565,9 @@
    "clubs": 5,
    "season": 10.3,
    "total": 55.475,
-   "projected": 55.675,
-   "live_delta": 0.2,
-   "week_delta": 0.2,
+   "projected": 55.875,
+   "live_delta": 0.4,
+   "week_delta": 0.4,
    "played_week": true,
    "rank": 9,
    "rank_confirmed": 9,
