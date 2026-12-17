@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:48:03+00:00",
+ "generated_at": "2026-12-17T20:50:35+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-17",
@@ -331,7 +331,7 @@
    "time": "21:00",
    "competition": "UECL",
    "status": "live",
-   "clock": "45'+2'",
+   "clock": "45'+4'",
    "match": "Ajax Amsterdam 1-0 Getafe",
    "club": "Ajax Amsterdam",
    "delta": 0.333
@@ -358,7 +358,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "45'+2'",
+   "clock": "45'+5'",
    "match": "KAA Gent 1-0 SK Brann",
    "assocs": [
     "BEL"
@@ -366,7 +366,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "45'+2'",
+   "clock": "45'+5'",
    "match": "Kauno Zalgiris 0-1 SC Freiburg",
    "assocs": [
     "GER"
@@ -374,7 +374,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "45'+2'",
+   "clock": "45'+4'",
    "match": "Jablonec 0-0 Iberia 1999",
    "assocs": [
     "CZE"
@@ -398,7 +398,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "45'+2'",
+   "clock": "HT",
    "match": "FC Lugano 2-0 Sint-Truidense",
    "assocs": [
     "BEL"
@@ -406,7 +406,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "45'+1'",
+   "clock": "HT",
    "match": "Atalanta 3-0 Mjällby AIF",
    "assocs": [
     "ITA"
@@ -414,15 +414,15 @@
   },
   {
    "competition": "UECL",
-   "clock": "45'+2'",
-   "match": "AS Monaco 4-0 Lincoln Red Imps",
+   "clock": "HT",
+   "match": "AS Monaco 5-0 Lincoln Red Imps",
    "assocs": [
     "FRA"
    ]
   },
   {
    "competition": "UECL",
-   "clock": "45'+2'",
+   "clock": "45'+4'",
    "match": "Ajax Amsterdam 1-0 Getafe",
    "assocs": [
     "ESP",
