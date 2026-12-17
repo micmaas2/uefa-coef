@@ -3061,8 +3061,8 @@
   "away": "FC Thun",
   "home_goals": 4,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+3'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -3075,8 +3075,8 @@
   "away": "Brighton & Hove Albion",
   "home_goals": 1,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -3089,8 +3089,8 @@
   "away": "Heart of Midlothian",
   "home_goals": 0,
   "away_goals": 2,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -3104,7 +3104,7 @@
   "home_goals": 2,
   "away_goals": 0,
   "status": "live",
-  "clock": "90'",
+  "clock": "90'+3'",
   "decided_on_penalties": false
  },
  {
@@ -3117,8 +3117,8 @@
   "away": "AGF",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "live",
-  "clock": "90'+3'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -3132,7 +3132,7 @@
   "home_goals": 0,
   "away_goals": 2,
   "status": "live",
-  "clock": "89'",
+  "clock": "90'+1'",
   "decided_on_penalties": false
  },
  {
@@ -3146,7 +3146,7 @@
   "home_goals": 1,
   "away_goals": 0,
   "status": "live",
-  "clock": "90'+1'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  },
  {
@@ -3159,8 +3159,8 @@
   "away": "Trabzonspor",
   "home_goals": 2,
   "away_goals": 1,
-  "status": "live",
-  "clock": "90'+5'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -3173,8 +3173,8 @@
   "away": "Riga FC",
   "home_goals": 0,
   "away_goals": 6,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -3187,8 +3187,8 @@
   "away": "Kairat Almaty",
   "home_goals": 1,
   "away_goals": 0,
-  "status": "live",
-  "clock": "90'+4'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -3201,8 +3201,8 @@
   "away": "Sint-Truidense",
   "home_goals": 2,
   "away_goals": 0,
-  "status": "live",
-  "clock": "90'+3'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -3215,8 +3215,8 @@
   "away": "Mjällby AIF",
   "home_goals": 4,
   "away_goals": 0,
-  "status": "live",
-  "clock": "90'+3'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -3257,8 +3257,8 @@
   "away": "Hajduk Split",
   "home_goals": 0,
   "away_goals": 0,
-  "status": "live",
-  "clock": "90'+3'",
+  "status": "final",
+  "clock": "FT",
   "decided_on_penalties": false
  },
  {
@@ -3272,7 +3272,7 @@
   "home_goals": 1,
   "away_goals": 2,
   "status": "live",
-  "clock": "90'+1'",
+  "clock": "90'+4'",
   "decided_on_penalties": false
  }
 ]

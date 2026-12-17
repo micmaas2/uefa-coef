@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:53:37+00:00",
+ "generated_at": "2026-12-17T21:55:56+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-17",
@@ -11,12 +11,12 @@
   "rank_confirmed": 8,
   "rank_week_start": 8,
   "rank_change": 0,
-  "total": 58.229,
+  "total": 58.562,
   "projected": 58.562,
-  "season": 9.5,
+  "season": 9.833,
   "clubs": 6,
   "week_start_total": 58.229,
-  "live_delta": 0.333,
+  "live_delta": 0.0,
   "week_delta": 0.333,
   "gap_up": 8.088,
   "gap_up_to": "België",
@@ -218,7 +218,7 @@
    {
     "date": "2026-12-17",
     "competition": "UECL",
-    "status": "live",
+    "status": "final",
     "match": "FC Twente 1-0 Kairat Almaty",
     "club": "FC Twente",
     "delta": 0.333
@@ -270,10 +270,10 @@
    "assoc": "NED",
    "name": "Nederland",
    "clubs": 6,
-   "season": 9.5,
-   "total": 58.229,
+   "season": 9.833,
+   "total": 58.562,
    "projected": 58.562,
-   "live_delta": 0.333,
+   "live_delta": 0.0,
    "week_delta": 0.333,
    "played_week": true,
    "rank": 8,
@@ -320,8 +320,8 @@
    "date": "2026-12-17",
    "time": "21:00",
    "competition": "UECL",
-   "status": "live",
-   "clock": "90'+4'",
+   "status": "final",
+   "clock": "FT",
    "match": "FC Twente 1-0 Kairat Almaty",
    "club": "FC Twente",
    "delta": 0.333
@@ -331,7 +331,7 @@
    "time": "21:00",
    "competition": "UECL",
    "status": "live",
-   "clock": "90'+1'",
+   "clock": "90'+4'",
    "match": "Ajax Amsterdam 1-2 Getafe",
    "club": "Ajax Amsterdam",
    "delta": 0.0
@@ -341,16 +341,7 @@
  "live_matches": [
   {
    "competition": "UECL",
-   "clock": "90'+4'",
-   "match": "Panathinaikos 1-1 Brighton & Hove Albion",
-   "assocs": [
-    "ENG",
-    "GRE"
-   ]
-  },
-  {
-   "competition": "UECL",
-   "clock": "90'",
+   "clock": "90'+3'",
    "match": "KAA Gent 2-0 SK Brann",
    "assocs": [
     "BEL"
@@ -358,7 +349,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "89'",
+   "clock": "90'+1'",
    "match": "Kauno Zalgiris 0-2 SC Freiburg",
    "assocs": [
     "GER"
@@ -366,7 +357,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "90'+1'",
+   "clock": "90'+4'",
    "match": "Jablonec 1-0 Iberia 1999",
    "assocs": [
     "CZE"
@@ -374,39 +365,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "90'+5'",
-   "match": "Red Star Belgrade 2-1 Trabzonspor",
-   "assocs": [
-    "TUR"
-   ]
-  },
-  {
-   "competition": "UECL",
    "clock": "90'+4'",
-   "match": "FC Twente 1-0 Kairat Almaty",
-   "assocs": [
-    "NED"
-   ]
-  },
-  {
-   "competition": "UECL",
-   "clock": "90'+3'",
-   "match": "FC Lugano 2-0 Sint-Truidense",
-   "assocs": [
-    "BEL"
-   ]
-  },
-  {
-   "competition": "UECL",
-   "clock": "90'+3'",
-   "match": "Atalanta 4-0 Mjällby AIF",
-   "assocs": [
-    "ITA"
-   ]
-  },
-  {
-   "competition": "UECL",
-   "clock": "90'+1'",
    "match": "Ajax Amsterdam 1-2 Getafe",
    "assocs": [
     "ESP",
@@ -419,10 +378,10 @@
    "assoc": "ENG",
    "name": "Engeland",
    "clubs": 9,
-   "season": 10.944,
-   "total": 109.463,
+   "season": 11.055,
+   "total": 109.574,
    "projected": 109.574,
-   "live_delta": 0.111,
+   "live_delta": 0.0,
    "week_delta": 0.111,
    "played_week": true,
    "rank": 1,
@@ -435,10 +394,10 @@
    "assoc": "ITA",
    "name": "Italië",
    "clubs": 7,
-   "season": 10.642,
-   "total": 94.874,
+   "season": 10.928,
+   "total": 95.16,
    "projected": 95.16,
-   "live_delta": 0.285,
+   "live_delta": 0.0,
    "week_delta": 0.285,
    "played_week": true,
    "rank": 2,
@@ -531,10 +490,10 @@
    "assoc": "NED",
    "name": "Nederland",
    "clubs": 6,
-   "season": 9.5,
-   "total": 58.229,
+   "season": 9.833,
+   "total": 58.562,
    "projected": 58.562,
-   "live_delta": 0.333,
+   "live_delta": 0.0,
    "week_delta": 0.333,
    "played_week": true,
    "rank": 8,
@@ -579,10 +538,10 @@
    "assoc": "GRE",
    "name": "Griekenland",
    "clubs": 5,
-   "season": 7.6,
-   "total": 48.012,
+   "season": 7.8,
+   "total": 48.212,
    "projected": 48.212,
-   "live_delta": 0.2,
+   "live_delta": 0.0,
    "week_delta": 0.2,
    "played_week": true,
    "rank": 11,
