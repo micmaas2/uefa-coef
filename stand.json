@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:55:36+00:00",
+ "generated_at": "2026-12-17T21:05:38+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-17",
@@ -321,7 +321,7 @@
    "time": "21:00",
    "competition": "UECL",
    "status": "live",
-   "clock": "HT",
+   "clock": "46'",
    "match": "FC Twente 1-0 Kairat Almaty",
    "club": "FC Twente",
    "delta": 0.333
@@ -341,7 +341,7 @@
  "live_matches": [
   {
    "competition": "UECL",
-   "clock": "HT",
+   "clock": "47'",
    "match": "Braga 2-2 Egnatia",
    "assocs": [
     "POR"
@@ -349,7 +349,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "HT",
+   "clock": "46'",
    "match": "Panathinaikos 0-1 Brighton & Hove Albion",
    "assocs": [
     "ENG",
@@ -382,7 +382,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "HT",
+   "clock": "47'",
    "match": "Red Star Belgrade 0-1 Trabzonspor",
    "assocs": [
     "TUR"
@@ -390,7 +390,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "HT",
+   "clock": "46'",
    "match": "FC Twente 1-0 Kairat Almaty",
    "assocs": [
     "NED"
@@ -414,7 +414,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "HT",
+   "clock": "47'",
    "match": "AS Monaco 5-0 Lincoln Red Imps",
    "assocs": [
     "FRA"
