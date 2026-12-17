@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:05:08+00:00",
+ "generated_at": "2026-12-17T20:07:47+00:00",
  "snapshot_date": "2026-10-15",
  "cycle": "2022/23 – 2026/27 (bepaalt tickets 2028/29)",
  "last_match_date": "2026-12-17",
@@ -321,7 +321,7 @@
    "time": "21:00",
    "competition": "UECL",
    "status": "live",
-   "clock": "4'",
+   "clock": "7'",
    "match": "FC Twente 0-0 Kairat Almaty",
    "club": "FC Twente",
    "delta": 0.166
@@ -331,7 +331,7 @@
    "time": "21:00",
    "competition": "UECL",
    "status": "live",
-   "clock": "4'",
+   "clock": "7'",
    "match": "Ajax Amsterdam 0-0 Getafe",
    "club": "Ajax Amsterdam",
    "delta": 0.166
@@ -341,7 +341,7 @@
  "live_matches": [
   {
    "competition": "UECL",
-   "clock": "5'",
+   "clock": "7'",
    "match": "Braga 0-0 Egnatia",
    "assocs": [
     "POR"
@@ -349,7 +349,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "4'",
+   "clock": "7'",
    "match": "Panathinaikos 0-0 Brighton & Hove Albion",
    "assocs": [
     "ENG",
@@ -358,7 +358,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "4'",
+   "clock": "7'",
    "match": "KAA Gent 0-0 SK Brann",
    "assocs": [
     "BEL"
@@ -366,7 +366,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "4'",
+   "clock": "7'",
    "match": "Kauno Zalgiris 0-0 SC Freiburg",
    "assocs": [
     "GER"
@@ -374,7 +374,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "5'",
+   "clock": "7'",
    "match": "Jablonec 0-0 Iberia 1999",
    "assocs": [
     "CZE"
@@ -382,7 +382,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "4'",
+   "clock": "7'",
    "match": "Red Star Belgrade 0-0 Trabzonspor",
    "assocs": [
     "TUR"
@@ -390,7 +390,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "4'",
+   "clock": "7'",
    "match": "FC Twente 0-0 Kairat Almaty",
    "assocs": [
     "NED"
@@ -398,7 +398,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "4'",
+   "clock": "7'",
    "match": "FC Lugano 0-0 Sint-Truidense",
    "assocs": [
     "BEL"
@@ -406,7 +406,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "3'",
+   "clock": "6'",
    "match": "Atalanta 0-0 Mjällby AIF",
    "assocs": [
     "ITA"
@@ -414,7 +414,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "4'",
+   "clock": "7'",
    "match": "AS Monaco 0-0 Lincoln Red Imps",
    "assocs": [
     "FRA"
@@ -422,7 +422,7 @@
   },
   {
    "competition": "UECL",
-   "clock": "4'",
+   "clock": "7'",
    "match": "Ajax Amsterdam 0-0 Getafe",
    "assocs": [
     "ESP",
