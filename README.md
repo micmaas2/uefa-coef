@@ -9,6 +9,7 @@ uefa_coef/fetch.py    haalt uitslagen + live scores (ESPN-scorebord, geen key) �
 uefa_coef/engine.py   snapshot + delta → stand.json (confirmed + projected, venster NL ±2, live-lijst)
 data/baseline.json    UEFA-snapshot 15-10-2026 (4 vorige seizoenen + lopend seizoen, #clubs)
 data/clubs.json       clubnaam (zoals de feed hem spelt) → land; onbekende clubs komen in data/unmapped.json
+data/standings.json   eindstand van de groepsfase per toernooi, zodra die compleet is (auto-beheerd)
 data/matches.json     wedstrijden sinds de snapshot, status pre | live | final (auto-beheerd)
 widget/UEFA_Coefficient.js   Scriptable-widget: tabel NL ±2, live-delta, ● LIVE
 .github/workflows/update.yml  zelfstartende job: polt elke 2 min tijdens wedstrijden, slaapt tot de volgende aftrap
@@ -16,7 +17,8 @@ widget/UEFA_Coefficient.js   Scriptable-widget: tabel NL ±2, live-delta, ● LI
 
 ## Draaien
 ```
-python3 -m uefa_coef.fetch       # uitslagen sinds baseline.since ophalen (of: fetch 20261022)
+python3 -m unittest discover -s tests -t .   # tests, ook op GitHub bij elke pull request
+python3 -m uefa_coef.fetch       # maanden ophalen die nog kunnen veranderen (of: fetch 202610 202611)
 python3 -m uefa_coef.engine      # schrijft stand.json, print venster NL ±2
 ```
 Live: een wedstrijd met status `live` telt mee in `projected` op basis van de huidige stand,
@@ -24,8 +26,12 @@ Live: een wedstrijd met status `live` telt mee in `projected` op basis van de hu
 begin van de ISO-week (ma 0:00 Europe/Amsterdam) — één Europese speelronde = één week; de widget
 toont die delta per land en ▲/▼ bij een rangwissel.
 
-Stage wordt uit de datum afgeleid (LP t/m januari). Correctie: zet in matches.json
-`"stage": "PO", "stage_override": true` of `"decided_on_penalties": true`; fetch bewaart dat.
+De ronde komt uit de feed. Correctie: zet in matches.json `"stage": "PO", "stage_override": true`; fetch bewaart dat.
+Strafschoppen tellen niet mee: de stand na verlenging bepaalt winst of gelijkspel.
+
+**Bonuspunten** worden toegevoegd zoals UEFA dat doet: voor de eindplek in de groepsfase zodra die compleet is (plek 1–8
+krijgt dan ook meteen de bonus voor de achtste finale), en daarna per knock-outronde die een club haalt.
+Gecontroleerd op 29-12-2026: alle 12 landen gelijk aan UEFA's stand van 17-12-2026 (`tests/test_engine.py`).
 
 ## Pushmeldingen (ntfy)
 `uefa_coef/notify.py` vergelijkt de stand vóór en na elke run en stuurt via ntfy.sh een melding
@@ -45,6 +51,4 @@ Widget cachet de laatste goede versie en toont ⚠︎ als de fetch mislukt.
 - ESPN-feed is onofficieel; bij wijziging van het JSON-formaat breekt fetch.py (engine en widget niet).
 - iOS bepaalt zelf hoe vaak een widget ververst (vaak 15–30 min, soms langer). Echt live op je
   scherm = Live Activity / Dynamic Island, en dat is precies waar de SwiftUI-stap voor is.
-- Bonuspunten (league-phase-ranking, knockout-rondes) zitten in `rules.py` maar worden nog niet
-  automatisch toegepast; dat hoort bij seizoenseinde / na de league phase.
 - Daarna: SwiftUI-app + WidgetKit op dezelfde `stand.json` (Codable-struct is 1-op-1 het JSON-schema).
