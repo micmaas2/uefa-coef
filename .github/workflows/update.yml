@@ -55,8 +55,8 @@ jobs:
             timeout 120 python3 -m uefa_coef.fetch || echo "fetch failed/timeout"
             timeout 60 python3 -m uefa_coef.engine || echo "engine failed"
             timeout 60 python3 -m uefa_coef.notify /tmp/stand_before.json stand.json || true
-            if ! git diff --quiet -- data/matches.json data/unmapped.json; then
-              git add data/matches.json data/unmapped.json stand.json
+            git add data/matches.json data/unmapped.json data/standings.json stand.json
+            if ! git diff --cached --quiet; then   # also a new week, without a new result
               git commit -q -m "auto: update stand $(date -u +'%Y-%m-%d %H:%M')" || true
               timeout 60 git push -q origin HEAD:main || echo "push failed (next iteration re-syncs)"
             fi
