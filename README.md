@@ -33,6 +33,10 @@ Strafschoppen tellen niet mee: de stand na verlenging bepaalt winst of gelijkspe
 krijgt dan ook meteen de bonus voor de achtste finale), en daarna per knock-outronde die een club haalt.
 Gecontroleerd op 29-12-2026: alle 12 landen gelijk aan UEFA's stand van 17-12-2026 (`tests/test_engine.py`).
 
+## Na een wijziging
+Er hoeft niets gestart te worden: de lopende job haalt nieuwe code zelf op, en een gewijzigde `update.yml` geldt vanaf de
+volgende run (hooguit zo'n 6 uur later). Sneller: op GitHub Actions → *Update stand.json* → *Run workflow*.
+
 ## Pushmeldingen (ntfy)
 `uefa_coef/notify.py` vergelijkt de stand vóór en na elke run en stuurt via ntfy.sh een melding
 bij aftrap, goal, eindsignaal en rangwissel van NL. Topic staat in GitHub-secret `NTFY_TOPIC`.
