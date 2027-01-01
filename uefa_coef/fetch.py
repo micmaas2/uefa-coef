@@ -103,7 +103,8 @@ def main(month_list: list[str] | None = None):
                     continue                  # already in the snapshot
                 old = existing.get(m["id"])
                 if old and old.get("stage_override"):
-                    m["stage"] = old["stage"]; m["stage_override"] = True
+                    m["stage"] = old["stage"]
+                    m["stage_override"] = True
                 if old and old.get("decided_on_penalties"):
                     m["decided_on_penalties"] = True
                 existing[m["id"]] = m
