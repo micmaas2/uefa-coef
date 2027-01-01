@@ -18,6 +18,7 @@ widget/UEFA_Coefficient.js   Scriptable-widget: tabel NL ±2, live-delta, ● LI
 ## Draaien
 ```
 python3 -m unittest discover -s tests -t .   # tests, ook op GitHub bij elke pull request
+ruff check .                                 # codecontrole, ook op GitHub
 python3 -m uefa_coef.fetch       # maanden ophalen die nog kunnen veranderen (of: fetch 202610 202611)
 python3 -m uefa_coef.engine      # schrijft stand.json, print venster NL ±2
 ```
